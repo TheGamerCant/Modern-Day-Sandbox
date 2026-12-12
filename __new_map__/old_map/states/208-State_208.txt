@@ -1,0 +1,33 @@
+state={
+	id=208
+	name="STATE_208"
+	history = {
+		owner = SOV
+		add_core_of = SOV 
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 220 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 58332.52 }
+		victory_points = { 126 1 }
+		victory_points = { 3140 1 }
+		victory_points = { 6095 1 }
+		victory_points = { 9097 1 }
+		victory_points = { 9098 1 }
+		victory_points = { 9190 1 }
+		victory_points = { 9197 1 }
+		victory_points = { 11059 1 }
+		victory_points = { 11080 1 }
+	}
+	provinces={
+		57 70 79 104 126 152 172 181 3120 3140 3142 6057 6095 6106 6131 6139 6174 6197 9082 9097 9098 9107 9164 9184 9190 9197 11032 11059 11068 11080 11139 11153 11174 11186 
+	}
+	manpower=1526716
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.500
+}

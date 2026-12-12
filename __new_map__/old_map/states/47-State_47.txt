@@ -1,0 +1,29 @@
+state={
+	id=47
+	name="STATE_47"
+	history = {
+		owner = GRC
+		add_core_of = GRC
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 323 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 31903.52 }
+		victory_points = { 966 1 }
+		victory_points = { 3914 1 }
+		victory_points = { 3973 2 }
+		victory_points = { 6930 2 }
+		victory_points = { 11786 1 }
+	}
+	provinces={
+		841 863 966 3914 3973 3980 6930 9805 9837 9916 11786 
+	}
+	manpower= 1403307
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=city
+}

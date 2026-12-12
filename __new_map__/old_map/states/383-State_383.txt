@@ -1,0 +1,27 @@
+state={
+	id=383
+	name="STATE_383"
+	history={
+		owner = USA
+		add_core_of = USA
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 247 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 211754 }
+		victory_points = { 1352 3 }
+		victory_points = { 10532 1 }
+		victory_points = { 14483 4 }
+	}
+	provinces={
+		1352 1753 4586 4740 4757 4811 4814 4871 7834 7892 9802 10340 10532 12024 12513 13437 13438 14483 14484 
+	}
+	manpower= 2853118
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=city
+}

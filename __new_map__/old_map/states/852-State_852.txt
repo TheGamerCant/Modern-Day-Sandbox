@@ -1,0 +1,25 @@
+state={
+	id=852
+	name="STATE_852"
+	history={
+		owner = CRO
+		add_core_of = CRO
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 65 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 2813 }
+		victory_points = { 11735 1 }
+	}
+	provinces={
+		11735 
+	}
+	manpower= 213968
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=town
+}

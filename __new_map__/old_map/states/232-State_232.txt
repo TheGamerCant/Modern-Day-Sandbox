@@ -1,0 +1,39 @@
+state={
+	id=232
+	name="STATE_232"
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = DAG
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 296 }
+		set_variable = { culture_value_array^0 = 91.3 }
+		
+		set_variable = { culture_index_array^1 = 0 }
+		set_variable = { culture_value_array^1 = 8.7 }
+		
+		set_variable = { sq_km = 48501 }
+		
+		buildings = {
+			air_base = 2
+		}
+		victory_points = { 728 1 }
+		victory_points = { 1450 1 }
+		victory_points = { 3682 2 }
+		victory_points = { 6730 1 }
+		victory_points = { 7624 1 }
+		victory_points = { 14177 8 }
+		victory_points = { 14180 1 }
+	}
+	provinces={
+		700 712 728 1450 1455 3668 3682 3711 4463 6701 6730 6748 7554 7624 9645 14176 14177 14179 14180 
+	}
+	manpower= 2910249
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=rural
+}

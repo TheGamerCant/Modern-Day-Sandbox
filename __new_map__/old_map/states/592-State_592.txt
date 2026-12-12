@@ -1,0 +1,32 @@
+state={
+	id=592
+	name="STATE_592"
+	history={
+		owner = ROK
+		add_core_of = ROK
+		add_claim_by = ROK
+		
+		
+		set_variable = { sq_km = 32275.1 }
+		
+		buildings = {
+			air_base = 6
+		}
+		victory_points = { 1054 7 }
+		victory_points = { 1081 8 }
+		victory_points = { 4056 63 }
+		victory_points = { 4103 2 }
+		victory_points = { 12060 13 }
+		victory_points = { 14616 1 }
+		victory_points = { 14617 17 }
+		victory_points = { 14618 5 }
+		victory_points = { 14619 44 }
+	}
+	provinces={
+		1054 1081 4056 4086 4103 7121 10085 10115 11912 12060 12089 14616 14617 14618 14619 14620 
+	}
+	manpower=12704121
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0.5
+}

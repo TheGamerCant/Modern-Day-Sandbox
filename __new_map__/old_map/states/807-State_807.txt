@@ -1,0 +1,28 @@
+state={
+	id=807
+	name="STATE_807"
+	history={
+		owner = POL
+		add_core_of = POL
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 28 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 17971 }
+		victory_points = { 243 1 }
+		victory_points = { 13947 1 }
+		victory_points = { 13948 3 }
+		victory_points = { 13949 4 }
+	}
+	provinces={
+		243 279 3295 3324 3381 6321 6401 13947 13948 13949 13950 
+	}
+	manpower= 2091414
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=city
+}

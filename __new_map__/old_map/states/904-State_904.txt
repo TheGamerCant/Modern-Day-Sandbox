@@ -1,0 +1,27 @@
+state={
+	id=904
+	name="STATE_904"
+	history = {
+		owner = MRC
+		add_core_of = MRC
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 325 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 19160.7 }
+		victory_points = { 7100 1 }
+		victory_points = { 15273 17 }
+		victory_points = { 15274 8 }
+	}
+	provinces={
+		1194 7100 10070 15273 15274 15275  
+	}
+	manpower=4348136
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

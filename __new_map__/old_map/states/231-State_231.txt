@@ -1,0 +1,33 @@
+state={
+	id=231
+	name="STATE_231"
+	history={
+		owner = GEO
+		add_core_of = GEO
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 329 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 56925.41 }
+		
+		buildings = { air_base = 5 }
+		victory_points = { 772 1 }
+		victory_points = { 3658 2 }
+		victory_points = { 6671 1 }
+		victory_points = { 12309 2 }
+		victory_points = { 13131 1 }
+		victory_points = { 13171 1 }
+		victory_points = { 13172 12 }
+	}
+	provinces = {
+		654 672 772 1599 2205 3653 3656 3658 3667 4534 4605 6436 6669 6671 6674 9702 12309 13131 13171 13172
+	}
+	manpower= 3647818
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=town
+}

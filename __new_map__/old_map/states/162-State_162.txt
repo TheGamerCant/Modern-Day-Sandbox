@@ -1,0 +1,29 @@
+state={
+	id=162
+	name="STATE_162"
+	history={
+		owner = ITA
+		add_core_of = ITA
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 137 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 22987 }
+		victory_points = { 910 1 }
+		victory_points = { 6875 1 }
+		victory_points = { 6946 1 }
+		victory_points = { 9907 14 }
+		victory_points = { 14119 4 }
+	}
+	provinces={
+		910 1616 6875 6946 6973 9750 9879 9907 11833 14119 14120 
+	}
+	manpower= 3659752
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_city
+}

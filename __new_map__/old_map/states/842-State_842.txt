@@ -1,0 +1,29 @@
+state={
+	id=842
+	name="STATE_842"
+	history={
+		owner = USA
+		add_core_of = USA
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 241 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 114345.96 }
+		victory_points = { 610 1 }
+		victory_points = { 768 2 }
+		victory_points = { 9697 2 }
+		victory_points = { 9730 1 }
+		victory_points = { 10159 1 }
+	}
+	provinces={
+		610 710 766 768 781 3588 3644 4331 6482 6665 6681 6745 6757 6772 9697 9730 10159 11698 
+	}
+	manpower=2607777
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.500
+}

@@ -1,0 +1,29 @@
+state={
+	id=153
+	name="STATE_153"
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 220 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 28757 }
+		victory_points = { 214 1 }
+		victory_points = { 3268 1 }
+		victory_points = { 6231 1 }
+		victory_points = { 9278 1 }
+		victory_points = { 14426 3 }
+	}
+	provinces={
+		214 280 357 378 3202 3268 3339 3370 6231 6316 6362 6392 9278 9311 9356 11295 11362 14426 14427 
+	}
+	manpower=1443693
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.500
+}

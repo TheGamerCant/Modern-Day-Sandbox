@@ -1,0 +1,24 @@
+state={
+	id=908
+	name="STATE_908"
+	history={
+		owner = AUS
+		add_core_of = AUS
+		
+		
+		set_variable = { sq_km = 343484.56 }
+		victory_points = { 1478 3 }
+		victory_points = { 4441 1 }
+		victory_points = { 4462 2 }
+		victory_points = { 4487 1 }
+		victory_points = { 4632 1 }
+		victory_points = { 12424 1 }
+	}
+	provinces = {
+		1478 1644 2139 4441 4462 4487 4505 4520 4560 4632 4648 7506 7525 7566 7610 10338 10350 10365 10378 10460 10475 10487 12367 12382 12411 12424
+	}
+	manpower=793352
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

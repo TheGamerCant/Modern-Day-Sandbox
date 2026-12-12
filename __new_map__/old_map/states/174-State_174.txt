@@ -1,0 +1,34 @@
+state={
+	id=174
+	name="STATE_174"
+	history = {
+		owner = SPA
+		add_core_of = SPA
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 318 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 94225 }
+		victory_points = { 726 2 }
+		victory_points = { 857 1 }
+		victory_points = { 885 2 }
+		victory_points = { 918 1 }
+		victory_points = { 939 1 }
+		victory_points = { 6867 2 }
+		victory_points = { 6936 1 }
+		victory_points = { 11843 1 }
+		victory_points = { 13227 1 }
+		victory_points = { 14500 4 }
+	}
+	provinces={
+		726 794 857 874 884 885 903 918 920 939 3725 3727 3729 3744 3820 3845 3859 3874 3887 3918 3920 4024 6746 6867 6907 6936 9699 9700 9770 9800 9827 9846 9870 9872 11684 11766 11806 11809 11825 11843 11852 11854 13219 13220 13221 13226 13227 13232 14500 
+	}
+	manpower=2540251
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.500
+}

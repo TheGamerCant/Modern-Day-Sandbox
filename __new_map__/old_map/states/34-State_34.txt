@@ -1,0 +1,30 @@
+state={
+	id=34
+	name="STATE_34"
+	history={
+		owner = BLG
+		add_core_of = BLG
+		add_core_of = WAL
+		
+
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+
+		set_variable = { culture_index_array^0 = 101 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 16047 }
+		victory_points = { 9536 2 }
+		victory_points = { 11407 1 }
+		victory_points = { 13081 4 }
+		victory_points = { 14057 1 }
+		victory_points = { 14064 7 }
+	}
+	provinces={
+		3516 6537 9418 9444 9536 11407 11519 13081 14057 14063 14064 14065
+	}
+	manpower= 3418384
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_city
+}

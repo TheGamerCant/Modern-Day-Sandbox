@@ -1,0 +1,43 @@
+state={
+	id=20
+	name="STATE_20"
+	history={
+		owner = FRA
+		add_core_of = FRA
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 186 }
+		set_variable = { culture_value_array^0 = 86.5 }
+		
+		set_variable = { culture_index_array^1 = 185 }
+		set_variable = { culture_value_array^1 = 13.5 }
+		
+		set_variable = { sq_km = 69711 }
+		
+		buildings = {
+			air_base = 6
+		}
+		victory_points = { 762 1 }
+		victory_points = { 769 1 }
+		victory_points = { 3768 7 }
+		victory_points = { 6613 23 }
+		victory_points = { 6773 1 }
+		victory_points = { 9607 1 }
+		victory_points = { 9732 1 }
+		victory_points = { 11573 2 }
+		victory_points = { 11713 1 }
+		victory_points = { 14041 2 }
+		victory_points = { 14044 3 }
+		victory_points = { 14045 4 }
+	}
+	provinces={
+		641 3770 6613 6639 6786 9590 9728 9732 11593 11716 590 769 3594 6644 6773 6789 9593 9607 9748 11576 14037 762 780 3589 3768 6784 11713 6609 9745 778 9603 11573 14040 14041 14042 14043 14044 14045
+	}
+	manpower= 7522029
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=city
+}

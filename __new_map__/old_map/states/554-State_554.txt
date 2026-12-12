@@ -1,0 +1,24 @@
+state={
+	id=554
+	name="STATE_554"
+	history={
+		owner = SYR
+		add_core_of = SYR
+		
+		
+		set_variable = { sq_km = 18137 }
+		
+		buildings = { air_base = 5 }
+		victory_points = { 4111 36 }
+		victory_points = { 15482 1 }
+		victory_points = { 15483 1 }
+		victory_points = { 15485 1 }
+	}
+	provinces={
+		4111 7184 10383 15480 15481 15482 15483 15484 15485 15486 15487 
+	}
+	manpower= 4534068
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=rural
+}

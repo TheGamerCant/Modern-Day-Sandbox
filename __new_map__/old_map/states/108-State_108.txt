@@ -1,0 +1,28 @@
+state={
+	id=108
+	name="STATE_108"
+	history={
+		owner = SRB
+		add_core_of = SRB
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 174 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 27306.51 }
+		victory_points = { 6634 1 }
+		victory_points = { 9906 1 }
+		victory_points = { 11832 1 }
+		victory_points = { 11887 3 }
+	}
+	provinces={
+		630 6634 9602 9756 9906 11887 11832 11857 11868 
+	}
+	manpower= 1454060
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=town
+}

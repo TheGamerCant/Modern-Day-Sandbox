@@ -1,0 +1,30 @@
+state={
+	id=102
+	name="STATE_102"
+	history={
+		owner = SLV
+		add_core_of = SLV
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 311 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 20271 }
+		victory_points = { 596 1 }
+		victory_points = { 3631 1 }
+		victory_points = { 6672 1 }
+		victory_points = { 9596 1 }
+		victory_points = { 13851 4 }
+		victory_points = { 13855 1 }
+	}
+	provinces={
+		596 599 665 3631 3654 6672 9596 6650 9627 11595 13851 13852 13853 13854 13855
+	}
+	manpower= 2044612
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_town
+}

@@ -1,0 +1,46 @@
+state={
+	id=350
+	name="STATE_350"
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 1 }
+		set_variable = { culture_value_array^0 = 64.0 }
+		
+		set_variable = { culture_index_array^1 = 119 }
+		set_variable = { culture_value_array^1 = 36.0 }
+		
+		set_variable = { sq_km = 28680.33 }
+		
+		buildings = { air_base = 3 }
+		victory_points = { 1498 7 }
+		victory_points = { 5170 1 }
+		victory_points = { 7530 5 }
+		victory_points = { 7620 1 }
+		victory_points = { 9823 1 }
+		victory_points = { 9912 2 }
+		victory_points = { 10497 2 }
+		victory_points = { 10979 1 }
+		victory_points = { 11759 2 }
+		victory_points = { 12387 1 }
+		victory_points = { 12416 1 }
+		victory_points = { 12476 2 }
+		victory_points = { 12915 1 }
+		victory_points = { 12936 1 }
+		victory_points = { 12992 6 }
+		victory_points = { 15413 17 }
+		victory_points = { 15414 1 }
+	}
+	provinces = {
+		1498 2223 3889 4512 5170 7530 7579 7620 9823 9893 9912 10497 10950 10979 11739 11759 11871 12387 12416 12476 12915 12936 12992 15413 15414 15415
+	}
+	manpower=7462893
+	buildings_max_level_factor=1
+	state_category=town
+	local_supplies=0.5
+}

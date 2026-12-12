@@ -1,0 +1,28 @@
+state={
+	id=476
+	name="STATE_476"
+	history={
+		owner = MEX
+		add_core_of = MEX
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 156 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 93793 }
+		victory_points = { 8236 1 }
+		victory_points = { 10773 1 }
+		victory_points = { 15315 1 }
+		victory_points = { 15317 5 }
+	}
+	provinces={
+		8236 10773 12712 15315 15316 15317 15318 
+	}
+	manpower= 3801962
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=rural
+}

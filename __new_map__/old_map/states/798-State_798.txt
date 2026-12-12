@@ -1,0 +1,27 @@
+state={
+	id = 798
+	name="STATE_798"
+	history = {
+		owner = MEX
+		add_core_of = MEX
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 155 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 32530 }
+		victory_points = { 7913 3 }
+		victory_points = { 10715 9 }
+		victory_points = { 13162 1 }
+	}
+	provinces = {
+		1657 2011 6740 7913 10715 13162
+	}
+	manpower=4492955
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

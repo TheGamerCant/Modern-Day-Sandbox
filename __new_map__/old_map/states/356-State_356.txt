@@ -1,0 +1,28 @@
+state={
+	id = 356
+	name="STATE_356"
+	history = {
+		owner = MEX
+		add_core_of = MEX
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 155 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 60983 }
+		victory_points = { 1952 1 }
+		victory_points = { 15337 1 }
+		victory_points = { 15339 10 }
+		victory_points = { 15342 1 }
+	}
+	provinces = {
+		1952 4956 15337 15338 15339 15340 15341 15342 15343
+	}
+	manpower=2585518
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

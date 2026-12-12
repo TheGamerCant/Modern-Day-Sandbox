@@ -1,0 +1,29 @@
+state={
+	id=203
+	name="STATE_203"
+	history={
+		owner = UKR
+		add_core_of = UKR
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 191 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 45504 }
+		victory_points = { 488 1 }
+		victory_points = { 3452 3 }
+		victory_points = { 3468 1 }
+		victory_points = { 11424 1 }
+		victory_points = { 13818 3 }
+	}
+	provinces={
+		409 434 458 488 3403 3452 3468 6451 6478 9451 9491 9573 11409 11424 11438 11454 11530 13725 13818 
+	}
+	manpower= 2306280
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_town
+}

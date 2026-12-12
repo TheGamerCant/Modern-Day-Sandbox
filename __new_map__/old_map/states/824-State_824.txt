@@ -1,0 +1,32 @@
+state={
+	id=824
+	name="STATE_824"
+	history={
+		owner = SOV
+		add_core_of = SOV
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 224 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 94808 }
+		victory_points = { 1369 2 }
+		victory_points = { 4789 1 }
+		victory_points = { 7757 1 }
+		victory_points = { 7822 1 }
+		victory_points = { 7886 1 }
+		victory_points = { 14268 5 }
+		victory_points = { 14271 3 }
+		victory_points = { 14274 1 }
+	}
+	provinces={
+		7886 4793 4789 12631 7757 4665 1369 1685 7822 14268 14269 14270 14271 14272 14273 14274 14275 14316 14317 
+	}
+	manpower= 2763135
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=pastoral
+}

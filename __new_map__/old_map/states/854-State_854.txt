@@ -1,0 +1,20 @@
+state={
+	id=854
+	name="STATE_854"
+	history={
+		owner = KSA
+		add_core_of = KSA
+		
+		
+		set_variable = { sq_km = 85212 }
+		victory_points = { 8101 1 }
+		victory_points = { 15850 2 }
+	}
+	provinces={
+		8101 10901 15850 15851 
+	}
+	manpower= 439160
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=pastoral
+}

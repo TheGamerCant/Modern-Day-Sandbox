@@ -1,0 +1,40 @@
+state={
+	id=589
+	name="STATE_589"
+	history = {
+		owner = KAZ
+		add_core_of = KAZ
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 55 }
+		set_variable = { culture_value_array^0 = 76.0 }
+		
+		set_variable = { culture_index_array^1 = 228 }
+		set_variable = { culture_value_array^1 = 24.0 }
+		
+		set_variable = { sq_km = 222453.65 }
+		
+		buildings = {
+			air_base = 5
+		}
+		victory_points = { 1840 1 }
+		victory_points = { 4845 1 }
+		victory_points = { 10146 1 }
+		victory_points = { 10547 1 }
+		victory_points = { 10550 1 }
+		victory_points = { 12529 1 }
+		victory_points = { 15206 22 }
+		victory_points = { 15207 1 }
+		victory_points = { 15208 1 }
+	}
+	provinces={
+		1591 1840 4651 4845 7711 7795 7856 10146 10547 10550 10619 12529 13148 13149 13197 15145 15205 15206 15207 15208 15209 15210 15211 15212 
+	}
+	manpower=3193526
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

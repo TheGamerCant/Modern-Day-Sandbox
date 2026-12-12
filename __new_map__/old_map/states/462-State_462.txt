@@ -1,0 +1,27 @@
+state={
+	id=462
+	name="STATE_462"
+	history={
+		owner = MRC
+		add_core_of = MRC
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 325 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 94117.6 }
+		victory_points = { 1152 1 }
+		victory_points = { 4933 1 }
+		victory_points = { 10107 1 }
+	}
+	provinces={
+		1152 1989 4933 7908 8046 10107 
+	}
+	manpower= 1551942
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=wasteland
+}

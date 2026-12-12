@@ -1,0 +1,19 @@
+state={
+	id=959
+	name="STATE_959"
+	history={
+		owner = KEN
+		add_core_of = KEN
+		
+		
+		set_variable = { sq_km = 8304 }
+		victory_points = { 16001 1 }
+	}
+	provinces={
+		16001
+	}
+	manpower=4334282
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0.5
+}

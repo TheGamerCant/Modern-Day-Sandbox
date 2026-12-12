@@ -1,0 +1,29 @@
+state={
+	id=323
+	name="STATE_323"
+	history={
+		owner = NPL
+		add_core_of = NPL
+		
+		
+		set_variable = { sq_km = 143350 }
+		
+		buildings = { air_base = 5 }
+		victory_points = { 4386 1 }
+		victory_points = { 4987 1 }
+		victory_points = { 5310 1 }
+		victory_points = { 7374 1 }
+		victory_points = { 12892 7 }
+		victory_points = { 15493 27 }
+		victory_points = { 15495 1 }
+		victory_points = { 15499 1 }
+		victory_points = { 15502 1 }
+	}
+	provinces={
+		4386 4987 5310 7374 10825 10910 12892 15493 15494 15495 15496 15497 15498 15499 15500 15501 15502 
+	}
+	manpower= 26494504
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=town
+}

@@ -1,0 +1,30 @@
+state={
+	id=42
+	name="STATE_42"
+	history={
+		owner = GER
+		add_core_of = GER
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 146 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 19858 }
+		victory_points = { 3558 34 }
+		victory_points = { 9575 2 }
+		victory_points = { 11547 2 }
+		victory_points = { 11560 9 }
+		victory_points = { 13934 1 }
+		victory_points = { 14108 3 }
+	}
+	provinces={
+		529 563 3423 3558 9486 9575 11435 11470 11494 11547 11560 13934 14098 14108 
+	}
+	manpower= 3989808
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=metropolis
+}

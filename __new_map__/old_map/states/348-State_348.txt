@@ -1,0 +1,27 @@
+state={
+	id = 348
+	name="STATE_348"
+	history = {
+		owner = GRC
+		add_core_of = GRC
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 323 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 20484.65 }
+		victory_points = { 976 1 }
+		victory_points = { 1109 1 }
+		victory_points = { 1205 1 }
+	}
+	provinces = {
+		976 1109 1205 3864 7127 11895 12001
+	}
+	manpower=758192
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0.5
+}

@@ -1,0 +1,34 @@
+state={
+	id=358
+	name="STATE_358"
+	history={
+		owner = USA
+		add_core_of = USA
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 250 }
+		set_variable = { culture_value_array^0 = 86.5 }
+		
+		set_variable = { culture_index_array^1 = 249 }
+		set_variable = { culture_value_array^1 = 13.5 }
+		
+		set_variable = { sq_km = 116616.62 }
+		victory_points = { 68 14 }
+		victory_points = { 607 2 }
+		victory_points = { 3747 1 }
+		victory_points = { 11650 1 }
+		victory_points = { 11662 1 }
+		victory_points = { 13602 19 }
+		victory_points = { 13901 3 }
+	}
+	provinces={
+		68 598 607 692 706 734 1436 3602 3702 3733 3747 3806 3894 6707 6717 6778 6795 6911 6916 9664 9673 9693 9708 9721 9754 9774 10381 11650 11654 11660 11662 11665 11680 11722 13599 13600 13602 13603 13901 14062 
+	}
+	manpower= 8103378
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=megalopolis
+}

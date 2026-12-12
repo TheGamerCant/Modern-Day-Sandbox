@@ -1,0 +1,33 @@
+state={
+	id=460
+	name="STATE_460"
+	history = {
+		owner = ALG
+		add_core_of = ALG
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 327 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 84896.6 }
+		victory_points = { 1160 2 }
+		victory_points = { 7033 2 }
+		victory_points = { 7065 2 }
+		victory_points = { 7166 2 }
+		victory_points = { 12051 2 }
+		victory_points = { 15238 3 }
+		victory_points = { 15239 5 }
+		victory_points = { 15241 4 }
+		victory_points = { 15242 3 }
+	}
+	provinces={
+		1160 4046 7033 7065 7081 7166 9976 10059 10078 11953 12051 13077 15238 15239 15240 15241 15242  
+	}
+	manpower=10123575
+	buildings_max_level_factor=1
+	state_category=town
+	local_supplies=0.5
+}

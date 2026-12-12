@@ -1,0 +1,26 @@
+state={
+	id=446
+	name="STATE_446"
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 321 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 5559.12 }
+		victory_points = { 4073 4 }
+		victory_points = { 12049 6 }
+	}
+	provinces={
+		4073 12049 14538 
+	}
+	manpower=1936485
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.500
+}

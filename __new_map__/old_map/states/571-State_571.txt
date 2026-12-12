@@ -1,0 +1,34 @@
+state={
+	id=571
+	name="STATE_571"
+	history={
+		owner = SOV
+		add_core_of = SOV
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 224 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 138242 }
+		
+		buildings = {
+			air_base = 3
+		}
+		victory_points = { 12546 1 }
+		victory_points = { 14286 1 }
+		victory_points = { 14288 10 }
+		victory_points = { 14291 1 }
+		victory_points = { 14292 1 }
+		victory_points = { 14294 1 }
+	}
+	provinces={
+		1709 1800 1835 4700 7681 7800 10568 10626 10696 12546 12580 12652 14286 14287 14288 14289 14290 14291 14292 14293 14294 14295 14296 
+	}
+	manpower= 1977665
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=town
+}

@@ -1,0 +1,38 @@
+state={
+	id=109
+	name="STATE_109"
+	history={
+		owner = CRO
+		add_core_of = CRO
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 65 }
+		set_variable = { culture_value_array^0 = 98.0 }
+		
+		set_variable = { culture_index_array^1 = 173 }
+		set_variable = { culture_value_array^1 = 2.0 }
+		
+		set_variable = { sq_km = 29080.78 }
+		
+		buildings = {
+			air_base = 5
+		}
+		victory_points = { 3601 1 }
+		victory_points = { 6611 1 }
+		victory_points = { 9611 1 }
+		victory_points = { 11564 2 }
+		victory_points = { 13252 1 }
+		victory_points = { 13846 10 }
+		victory_points = { 13848 1 }
+	}
+	provinces={
+		591 624 984 3592 3596 3601 6611 9611 11564 11581 11594 13252 13846 13847 13848 13849 13850 
+	}
+	manpower= 2428202
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_town
+}

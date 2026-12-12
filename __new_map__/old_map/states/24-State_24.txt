@@ -1,0 +1,33 @@
+state={
+	id=24
+	name="STATE_24"
+	history={
+		owner = FRA
+		add_core_of = FRA
+		
+		
+		resize_array = { array = culture_index_array size = 2 value = 0 }
+		resize_array = { array = culture_value_array size = 2 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 184 }
+		set_variable = { culture_value_array^0 = 60.0 }
+		
+		set_variable = { culture_index_array^1 = 185 }
+		set_variable = { culture_value_array^1 = 40.0 }
+		
+		set_variable = { sq_km = 39151 }
+		victory_points = { 3655 1 }
+		victory_points = { 6533 1 }
+		victory_points = { 6547 1 }
+		victory_points = { 9629 1 }
+		victory_points = { 14020 4 }
+		victory_points = { 14022 4 }
+	}
+	provinces={
+		512 3493 3671 6518 6533 6547 6688 9492 9507 11611 11631 651 669 3655 6651 9629 14020 14021 14022 14023 
+	}
+	manpower= 2622204
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=large_town
+}

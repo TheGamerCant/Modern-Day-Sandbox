@@ -1,0 +1,19 @@
+state={
+	id=952
+	name="STATE_952"
+	history={
+		owner = GBR
+		add_core_of = GBR
+		
+		
+		set_variable = { sq_km = 264 }
+		victory_points = { 15931 1 }
+	}
+	provinces={
+		15931 
+	}
+	manpower=55456
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0.5
+}

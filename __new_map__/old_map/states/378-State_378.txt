@@ -1,0 +1,39 @@
+state={
+	id=378
+	name="STATE_378"
+	history={
+		owner = USA
+		add_core_of = USA
+		
+		
+		resize_array = { array = culture_index_array size = 1 value = 0 }
+		resize_array = { array = culture_value_array size = 1 value = 0 }
+		
+		set_variable = { culture_index_array^0 = 241 }
+		set_variable = { culture_value_array^0 = 100.0 }
+		
+		set_variable = { sq_km = 168834.58 }
+		
+		buildings = {
+			air_base = 3
+		}
+		victory_points = { 986 1 }
+		victory_points = { 6694 6 }
+		victory_points = { 9637 2 }
+		victory_points = { 9671 88 }
+		victory_points = { 13368 1 }
+		victory_points = { 13369 34 }
+		victory_points = { 13370 32 }
+		victory_points = { 13374 1 }
+		victory_points = { 14459 14 }
+		victory_points = { 14462 12 }
+		victory_points = { 14464 8 }
+	}
+	provinces={
+		677 941 986 1432 1601 1651 3677 3678 3784 3840 4518 6694 6699 6861 6876 6881 7667 9637 9671 9713 9911 11658 11763 11876 13367 13368 13369 13370 13371 13372 13373 13374 14459 14460 14461 14462 14463 14464 14465 14466 14467 
+	}
+	manpower=14666345
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.500
+}

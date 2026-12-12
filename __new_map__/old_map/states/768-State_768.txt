@@ -1,0 +1,20 @@
+state={
+	id=768
+	name="STATE_768"
+	history={
+		owner = RWA
+		add_core_of = RWA
+		
+		
+		set_variable = { sq_km = 24670 }
+		victory_points = { 13364 1 }
+		victory_points = { 15943 10 }
+	}
+	provinces={
+		9962 13364 15943 15944 
+	}
+	manpower= 10117990
+	buildings_max_level_factor=1.000
+	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
+	state_category=pastoral
+}
