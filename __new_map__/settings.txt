@@ -30,12 +30,12 @@ LAKE_COLOUR                  = 0x5AB4E6   # 90, 180, 230
 
 # Output colours: land and lake provinces get a random colour within +-STATE_COLOUR_VARIATION of their
 # state's colour (per channel), sea provinces get a random colour within the fixed range below
-STATE_COLOUR_VARIATION       = 20
+STATE_COLOUR_VARIATION       = 255		# For coloured states, pick 20
 SEA_RED_MIN                  = 20
 SEA_RED_MAX                  = 80
 SEA_GREEN_MIN                = 0
-SEA_GREEN_MAX                = 35
-SEA_BLUE_MIN                 = 95
+SEA_GREEN_MAX                = 40
+SEA_BLUE_MIN                 = 110
 SEA_BLUE_MAX                 = 240
 
 # Province density is calculated by summing it's rgb values (0-765) and normalising them
@@ -43,13 +43,13 @@ SEA_BLUE_MAX                 = 240
 # DENSITY_PER_PROVINCE is how much density a single province should aim for
 # (a province on all-black pixels is DENSITY_PER_PROVINCE / MIN_DENSITY pixels big). The density map is
 # black over all of the sea, so SEA_DENSITY_PER_PROVINCE / SEA_MIN_DENSITY is the sea province size.
-LAND_DENSITY_PER_PROVINCE    = 160.0
+LAND_DENSITY_PER_PROVINCE    = 185.0
 SEA_DENSITY_PER_PROVINCE     = 435.0
 LAKE_DENSITY_PER_PROVINCE    = 250.0
-LAND_MIN_DENSITY             = 0.1
+LAND_MIN_DENSITY             = 0.01
 SEA_MIN_DENSITY              = 0.1
 LAKE_MIN_DENSITY             = 0.2
-LAND_MAX_DENSITY             = 1.0
+LAND_MAX_DENSITY             = 2.0
 SEA_MAX_DENSITY              = 1.0
 LAKE_MAX_DENSITY             = 1.0
 
@@ -70,8 +70,8 @@ LAND_MIN_RIVER_POCKET_SHARE  = 0.5
 
 # Total flip attempts per state = ITERATIONS_PER_PIXEL * state pixel count
 # Higher = more normal shapes but slower
-LAND_ITERATIONS_PER_PIXEL    = 10
-SEA_ITERATIONS_PER_PIXEL     = 10
+LAND_ITERATIONS_PER_PIXEL    = 30
+SEA_ITERATIONS_PER_PIXEL     = 12
 LAKE_ITERATIONS_PER_PIXEL    = 10
 
 # A flip that makes the map worse is sometimes kept, but the likelihood of being kept goes down
@@ -80,7 +80,7 @@ TEMPERATURE_START            = 3.0
 TEMPERATURE_END              = 0.12
 
 # How strongly pixels far from their province centre are favoured for flipping
-DISTANCE_WEIGHT              = 1.0
+DISTANCE_WEIGHT              = 1.2
 DISTANCE_WEIGHT_RATIO_CAP    = 3.0
 
 # Each province is given a random size to aim for (based on normal distribution)
