@@ -1,42 +1,12 @@
 state={
 	id=339
 	name="STATE_339"
-	history = {
-		owner = TUR
-		add_core_of = TUR
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 118 }
-		set_variable = { culture_value_array^0 = 90.0 }
-		
-		set_variable = { culture_index_array^1 = 119 }
-		set_variable = { culture_value_array^1 = 10.0 }
-		
-		set_variable = { sq_km = 84288.03 }
-		victory_points = { 856 1 }
-		victory_points = { 928 4 }
-		victory_points = { 981 1 }
-		victory_points = { 3983 1 }
-		victory_points = { 4112 1 }
-		victory_points = { 7130 1 }
-		victory_points = { 9921 1 }
-		victory_points = { 9941 1 }
-		victory_points = { 10038 2 }
-		victory_points = { 10122 1 }
-		victory_points = { 11796 2 }
-		victory_points = { 11831 2 }
-		victory_points = { 11848 1 }
-		victory_points = { 15392 24 }
-		victory_points = { 15394 5 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		856 928 981 3856 3927 3983 4112 6877 6945 6992 7130 9878 9921 9929 9941 10038 10041 10122 11796 11831 11848 11898 11907 11917 12096 15391 15392 15393 15394 
+		4831 4858 4877 4978 5018 5054 5068 5081 5082 5098 5141 5170 5208 5248 5281 5305 5318 5336 5414 5439 5455 5500 5516 5526 5564 5575 5602 5729 5742 5836 
 	}
-	manpower=9517153
-	buildings_max_level_factor=1
-	state_category=large_town
-	local_supplies=0.5
 }

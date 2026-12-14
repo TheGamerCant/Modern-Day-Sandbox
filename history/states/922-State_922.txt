@@ -1,20 +1,12 @@
 state={
 	id=922
 	name="STATE_922"
-	history = {
-		owner = NCP
-		add_core_of = NCP
-		add_claim_by = CYP
-		
-		
-		set_variable = { sq_km = 3355 }
-		victory_points = { 11984 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		11984 15492 
+		12168 12240 12295 12367 
 	}
-	manpower=286257
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

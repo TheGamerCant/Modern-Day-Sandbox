@@ -1,26 +1,12 @@
 state={
 	id=784
 	name="STATE_784"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = UKR
-		add_core_of = UKR
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 193 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 6679.62 }
-		victory_points = { 11715 1 }
-		victory_points = { 13737 3 }
+		owner = ZZZ
 	}
 	provinces={
-		11715 13737 13738 13739 
+		10530 10531 10568 10618 10625 10626 10627 10639 10651 10674 10729 10751 10762 10763 10776 10777 10803 10820 10826 10841 10842 10853 10854 10904 10916 10923 10934 10946 10951 10952 10964 10993 10994 11004 11008 11036 11037 11038 11053 11061 11074 11096 11102 11133 11138 11150 11158 11173 11185 11196 11209 11223 11262 
 	}
-	manpower=545492
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
 }

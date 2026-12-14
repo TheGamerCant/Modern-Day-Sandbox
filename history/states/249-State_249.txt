@@ -1,46 +1,12 @@
 state={
 	id=249
 	name="STATE_249"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = SOV
-		add_core_of = SOV
-		add_core_of = TTR
-		
-		
-		resize_array = { array = culture_index_array size = 3 value = 0 }
-		resize_array = { array = culture_value_array size = 3 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 291 }
-		set_variable = { culture_value_array^0 = 54.7 }
-		
-		set_variable = { culture_index_array^1 = 225 }
-		set_variable = { culture_value_array^1 = 41.8 }
-		
-		set_variable = { culture_index_array^2 = 294 }
-		set_variable = { culture_value_array^2 = 3.5 }
-		
-		set_variable = { sq_km = 63329 }
-		
-		buildings = {
-			air_base = 5
-		}
-		victory_points = { 260 1 }
-		victory_points = { 6323 1 }
-		victory_points = { 6338 1 }
-		victory_points = { 9354 1 }
-		victory_points = { 11339 1 }
-		victory_points = { 11389 1 }
-		victory_points = { 11496 1 }
-		victory_points = { 14402 1 }
-		victory_points = { 14403 13 }
-		victory_points = { 14405 6 }
-		victory_points = { 14406 2 }
+		owner = ZZZ
 	}
 	provinces={
-		228 260 292 355 372 403 404 3214 3328 3348 3365 6308 6323 6338 6352 6368 9244 9336 9354 9385 9401 9514 10301 11243 11292 11339 11389 11496 14401 14402 14403 14404 14405 14406 14407 
+		3495 3538 3560 3578 3579 3633 3712 3762 3763 3764 3808 3860 3912 3932 3994 4035 4166 4187 4218 4442 
 	}
-	manpower= 3786488
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
 }

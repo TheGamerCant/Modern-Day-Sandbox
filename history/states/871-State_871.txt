@@ -1,29 +1,12 @@
 state={
-	id = 871
+	id=871
 	name="STATE_871"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = AKH
-		add_core_of = AKH
-		add_claim_by = AZJ
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 331 }
-		set_variable = { culture_value_array^0 = 97.5 }
-		
-		set_variable = { culture_index_array^1 = 332 }
-		set_variable = { culture_value_array^1 = 2.5 }
-		
-		set_variable = { sq_km = 10198.19 }
-		victory_points = { 12904 1 }
+		owner = ZZZ
 	}
-	provinces = {
-		1467 9715 12904 12912
+	provinces={
+		11668 11700 11718 11771 11807 11815 11871 
 	}
-	manpower=141400
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

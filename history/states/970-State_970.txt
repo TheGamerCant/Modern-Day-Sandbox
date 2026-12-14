@@ -1,22 +1,12 @@
 state={
 	id=970
 	name="STATE_970"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = IRQ
-		add_core_of = IRQ
-		
-		set_variable = { sq_km = 5603 }
-		
-		buildings = { air_base = 6 }
-		
-		victory_points = { 16039 2 }
-		victory_points = { 16040 4 }
+		owner = ZZZ
 	}
 	provinces={
-		12046 16038 16039 16040 
+		12840 13081 13153 13275 13283 13387 13391 13460 13556 
 	}
-	manpower=1590593
-	buildings_max_level_factor=1
-	state_category=city
-	local_supplies=0.5
 }

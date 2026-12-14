@@ -1,28 +1,12 @@
 state={
 	id=426
 	name="STATE_426"
-	history = {
-		owner = IND
-		add_core_of = IND
-		
-		
-		set_variable = { sq_km = 143561.9 }
-		victory_points = { 1538 1 }
-		victory_points = { 4104 1 }
-		victory_points = { 9946 1 }
-		victory_points = { 10428 2 }
-		victory_points = { 12063 2 }
-		victory_points = { 12241 1 }
-		victory_points = { 12462 4 }
-		victory_points = { 15755 6 }
-		victory_points = { 15756 8 }
-		victory_points = { 15757 5 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		1059 1101 1538 1579 4104 4513 7090 7372 9946 10060 10088 10116 10428 10469 11924 11978 12063 12241 12462 15755 15756 15757 
+		6050 6207 6233 6284 6373 6447 6448 6476 6530 6579 6608 6645 6655 6698 6769 6811 6812 6827 6858 6916 6926 6954 6955 6971 6996 7104 7105 7183 7184 7388 7406 7502 7529 7568 7587 7636 7667 7723 7724 7750 7825 7826 7840 7881 7882 7890 7891 7944 7959 7987 8003 8021 8030 8102 8128 8142 8156 8236 8281 8318 8319 8320 8453 8501 8547 
 	}
-	manpower=41974218
-	buildings_max_level_factor=1
-	state_category=rural
-	local_supplies=0.5
 }

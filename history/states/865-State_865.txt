@@ -1,27 +1,12 @@
 state={
 	id=865
 	name="STATE_865"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = USA
-		add_core_of = USA
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 236 }
-		set_variable = { culture_value_array^0 = 82.5 }
-
-		set_variable = { culture_index_array^1 = 253 }
-		set_variable = { culture_value_array^1 = 17.5 }
-		
-		set_variable = { sq_km = 815777 }
+		owner = ZZZ
 	}
 	provinces={
-		13069 13530 
+		11598 11908 12010 12097 12129 
 	}
-	manpower=230000
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
-	impassable = yes
 }

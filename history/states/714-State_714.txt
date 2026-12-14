@@ -1,38 +1,12 @@
 state={
 	id=714
 	name="STATE_714"
-	history = {
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 199 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 305133 }
-		victory_points = { 1732 7 }
-		victory_points = { 4592 4 }
-		victory_points = { 7767 3 }
-		victory_points = { 7832 2 }
-		victory_points = { 10698 5 }
-		victory_points = { 12618 3 }
-		victory_points = { 14870 2 }
-		victory_points = { 14900 16 }
-		victory_points = { 14901 12 }
-		victory_points = { 14902 1 }
-		victory_points = { 14904 4 }
-		victory_points = { 14905 3 }
-		victory_points = { 14907 2 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		1588 1645 1693 1732 4506 4592 4809 7582 7613 7767 7832 7848 7897 10368 10675 10698 12485 12548 12618 14870 14900 14901 14902 14903 14904 14905 14906 14907 14908 
+		9460 9488 9502 9511 9540 9567 9601 9627 9646 9662 9663 9691 9703 9714 9715 9753 9754 9755 9804 9837 9848 9863 9864 9882 9891 9892 9913 9939 9955 10001 10037 10064 10107 10132 10210 10230 10271 10284 10325 10342 10438 
 	}
-	manpower=18381938
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

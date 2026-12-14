@@ -1,0 +1,22 @@
+strategic_region={
+	id=288
+	name="STRATEGICREGION_288"
+	provinces={
+		14464 14469 14489 14652 14706 14741 14872 14982 
+	}
+	weather={
+		period={
+			between={ 0.0 30.11 }
+			temperature={ 5.0 20.0 }
+			no_phenomenon=1.000
+			rain_light=0.000
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

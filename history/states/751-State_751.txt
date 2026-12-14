@@ -1,26 +1,12 @@
 state={
 	id=751
 	name="STATE_751"
-	history = {
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		add_claim_by = UYG
-		add_claim_by = IND
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 200 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 38000 }		#34k Xinjiang, 4k Tibet
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		5042 14698 
+		9996 10091 10115 10128 10179 10203 10204 10240 10250 10277 10294 10306 10320 10321 10362 10363 10372 10373 10395 10396 10411 10434 10470 10488 10532 
 	}
-	manpower=4238
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

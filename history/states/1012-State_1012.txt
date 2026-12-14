@@ -1,0 +1,12 @@
+state={
+	id=1012
+	name="STATE_1012"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
+	}
+	provinces={
+		13346 13621 
+	}
+}

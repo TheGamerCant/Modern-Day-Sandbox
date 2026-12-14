@@ -1,27 +1,12 @@
 state={
 	id=753
 	name="STATE_753"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = ISR
-		add_core_of = ISR
-		add_claim_by = SYR
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 257 }
-		set_variable = { culture_value_array^0 = 59.2 }
-
-		set_variable = { culture_index_array^1 = 259 }
-		set_variable = { culture_value_array^1 = 40.8 }
-		
-		set_variable = { sq_km = 1800 }
+		owner = ZZZ
 	}
 	provinces={
-		14187 
+		10018 10148 10228 10376 10425 10490 10556 10597 10643 10718 10747 10779 10831 10885 10984 10985 11049 
 	}
-	manpower= 48000
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=pastoral
 }

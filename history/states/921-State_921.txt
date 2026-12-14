@@ -1,17 +1,12 @@
 state={
 	id=921
 	name="STATE_921"
-	history = {
-		owner = SYR
-		add_core_of = SYR
-		
-		set_variable = { sq_km = 685 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		15451 
+		12163 12164 12216 12268 12288 12297 12308 12351 12356 12378 12423 12469 12509 12519 12560 
 	}
-	manpower=88903
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

@@ -1,16 +1,12 @@
 state={
-	id = 353
+	id=353
 	name="STATE_353"
-	history = {
+	manpower=1000
+	state_category=rural
+	history={
 		owner = ZZZ
-		add_core_of = ZZZ
 	}
-	provinces = {
-		15314
+	provinces={
+		4980 5004 5086 5127 5161 5196 5222 5234 5337 
 	}
-	manpower=1
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
-	impassable = yes
 }

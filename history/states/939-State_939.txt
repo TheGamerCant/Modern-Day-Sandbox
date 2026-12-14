@@ -1,17 +1,12 @@
 state={
 	id=939
 	name="STATE_939"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = OMA
-		add_core_of = OMA
-		
-		set_variable = { sq_km = 82471 }
+		owner = ZZZ
 	}
 	provinces={
-		2018 8002 15806 
+		12386 12431 12454 12483 12549 12563 12568 12569 12570 12584 12596 12605 12621 12631 12668 12705 12706 12781 
 	}
-	manpower=42111
-	buildings_max_level_factor=1
-	state_category=city
-	local_supplies=0.5
 }

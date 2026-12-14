@@ -1,21 +1,12 @@
 state={
 	id=582
 	name="STATE_582"
-	history = {
-		owner = KEN
-		add_core_of = KEN
-		
-		
-		set_variable = { sq_km = 82382 }
-		victory_points = { 16006 1 }
-		victory_points = { 16008 10 }
-		victory_points = { 16010 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		5210 6020 16005 16006 16007 16008 16009 16010 16011 
+		8065 8535 8753 8754 8779 8809 8848 8926 9000 9102 9114 9128 9174 9208 9220 9237 9262 9305 9306 9352 9364 9365 9366 9367 9410 9426 9499 9500 9518 9519 9537 9538 9551 9575 9576 9584 9610 9625 9633 9698 9726 9736 9746 9747 9775 
 	}
-	manpower=3325307
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
 }

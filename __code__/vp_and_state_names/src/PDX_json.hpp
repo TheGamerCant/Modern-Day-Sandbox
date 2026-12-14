@@ -1,11 +1,14 @@
 #pragma once
 
+#include <cmath>
 #include <cstdint>
+#include <limits>
 #include <map>
 #include <ostream>
 #include <sstream>
 #include <stdexcept>
 #include <string>
+#include <type_traits>
 #include <variant>
 #include <vector>
 
@@ -34,6 +37,78 @@ using ValueVariant = std::variant<
 // Helper for building overloaded visitors (used by std::visit).
 template <class... Ts> struct overloaded : Ts... { using Ts::operator()...; };
 template <class... Ts> overloaded(Ts...) -> overloaded<Ts...>;
+
+namespace detail {
+
+// True when T is one of ValueVariant's alternatives, i.e. when std::get<T> is a
+// valid thing to ask for. Everything else has to go through a conversion.
+template <class T, class V> struct IsAlternative;
+template <class T, class... Ts>
+struct IsAlternative<T, std::variant<Ts...>> : std::bool_constant<(std::is_same_v<T, Ts> || ...)> {};
+
+template <class T>
+inline constexpr bool isAlternative = IsAlternative<T, ValueVariant>::value;
+
+// A number the variant does not store natively, so it has to be converted on the
+// way out: every integer and floating point type except bool, std::int64_t and
+// double, which take the strict std::get path instead.
+template <class T>
+inline constexpr bool isConvertibleNumber = std::is_arithmetic_v<T> && !isAlternative<T>;
+
+// Used only to build readable error messages, so no <typeinfo> dependency.
+template <class T>
+inline std::string NumberName() {
+    if constexpr (std::is_same_v<T, bool>) { return "bool"; }
+    else if constexpr (std::is_floating_point_v<T>) { return std::to_string(sizeof(T) * 8) + " bit float"; }
+    else { return std::string(std::is_signed_v<T> ? "signed " : "unsigned ") + std::to_string(sizeof(T) * 8) + " bit integer"; }
+}
+
+// std::int64_t -> T, refusing any conversion that would change the value. This is
+// the whole point of the exercise: a province id of 70000 must not quietly become
+// 4464 because the target happened to be sixteen bits wide.
+template <class T>
+bool TryFromInt(const std::int64_t value, T& out) {
+    if constexpr (std::is_floating_point_v<T>) {
+        out = static_cast<T>(value);
+        return true;
+    }
+    else if constexpr (std::is_signed_v<T>) {
+        if (value < static_cast<std::int64_t>(std::numeric_limits<T>::lowest())) { return false; }
+        if (value > static_cast<std::int64_t>(std::numeric_limits<T>::max())) { return false; }
+        out = static_cast<T>(value);
+        return true;
+    }
+    else {
+        // Compare as unsigned, because an unsigned 64 bit maximum does not fit in
+        // the signed 64 bit value being tested against it
+        if (value < 0) { return false; }
+        if (static_cast<std::uint64_t>(value) > static_cast<std::uint64_t>(std::numeric_limits<T>::max())) { return false; }
+        out = static_cast<T>(value);
+        return true;
+    }
+}
+
+// double -> T. Clausewitz script writes 1.0 where it means 1 often enough that a
+// whole numbered double should satisfy an integer read, but a genuine fraction
+// should not silently truncate.
+template <class T>
+bool TryFromDouble(const double value, T& out) {
+    if constexpr (std::is_floating_point_v<T>) {
+        out = static_cast<T>(value);
+        return true;
+    }
+    else {
+        if (std::isnan(value) || value != std::floor(value)) { return false; }
+
+        // Both bounds are exactly representable as doubles, so passing this test
+        // makes the cast below well defined
+        if (!(value >= -9223372036854775808.0 && value < 9223372036854775808.0)) { return false; }
+
+        return TryFromInt<T>(static_cast<std::int64_t>(value), out);
+    }
+}
+
+}  // namespace detail
 
 struct PdxJson {
     ValueVariant v;
@@ -78,12 +153,50 @@ struct PdxJson {
     bool isList()   const { return type() == Type::List; }
     bool isDict()   const { return type() == Type::Dict; }
 
-    template <class T> bool is() const { return std::holds_alternative<T>(v); }
+    // Asks what is STORED, so only the stored types are meaningful here. To ask
+    // whether a value could be read as some other number, use fitsIn<T>().
+    template <class T> bool is() const {
+        static_assert(detail::isAlternative<T>,
+            "PdxJson::is<T>() only tests the stored types; use fitsIn<T>() to test a converted number");
+        return std::holds_alternative<T>(v);
+    }
 
     // ======================= Strict typed access =======================
-    // Throw std::bad_variant_access if the stored type does not match.
-    template <class T>       T& as()       { return std::get<T>(v); }
-    template <class T> const T& as() const { return std::get<T>(v); }
+    // as<T>() has two behaviours picked at compile time from T:
+    //
+    //   * T is one of the stored types (bool, std::int64_t, double, std::string,
+    //     List, Dict, std::nullptr_t) -> returns a REFERENCE to the stored value,
+    //     throwing std::bad_variant_access if the stored type does not match.
+    //     This is the original behaviour and is unchanged.
+    //
+    //   * T is any other integer or floating point type (std::uint16_t,
+    //     std::int32_t, float, ...) -> returns the value BY VALUE, converted from
+    //     whichever numeric type is stored, throwing std::runtime_error if the
+    //     value is not a number or does not fit in T without being altered.
+    //
+    // So as<std::int64_t>() still hands back a reference, while as<std::uint16_t>()
+    // hands back a checked copy. Bind with `auto` rather than `auto&` when T is a
+    // converted type, since there is no stored object to refer to.
+    template <class T>
+    decltype(auto) as() {
+        if constexpr (detail::isAlternative<T>) { return std::get<T>(v); }
+        else {
+            static_assert(detail::isConvertibleNumber<T>,
+                "PdxJson::as<T>(): T must be a stored type (bool, std::int64_t, double, std::string, List, Dict) "
+                "or any integer / floating point type");
+            return toNumber<T>();
+        }
+    }
+    template <class T>
+    decltype(auto) as() const {
+        if constexpr (detail::isAlternative<T>) { return std::get<T>(v); }
+        else {
+            static_assert(detail::isConvertibleNumber<T>,
+                "PdxJson::as<T>(): T must be a stored type (bool, std::int64_t, double, std::string, List, Dict) "
+                "or any integer / floating point type");
+            return toNumber<T>();
+        }
+    }
 
     List&       asList()       { return std::get<List>(v); }
     const List& asList() const { return std::get<List>(v); }
@@ -91,8 +204,18 @@ struct PdxJson {
     const Dict& asDict() const { return std::get<Dict>(v); }
 
     // Non-throwing pointer access: returns nullptr when the type doesn't match.
-    template <class T>       T* tryAs()       { return std::get_if<T>(&v); }
-    template <class T> const T* tryAs() const { return std::get_if<T>(&v); }
+    // Only meaningful for the stored types, since a converted number has no
+    // address to hand out - use tryNumber() for those.
+    template <class T> T* tryAs() {
+        static_assert(detail::isAlternative<T>,
+            "PdxJson::tryAs<T>() can only point at a stored type; use tryNumber<T>(out) for converted numbers");
+        return std::get_if<T>(&v);
+    }
+    template <class T> const T* tryAs() const {
+        static_assert(detail::isAlternative<T>,
+            "PdxJson::tryAs<T>() can only point at a stored type; use tryNumber<T>(out) for converted numbers");
+        return std::get_if<T>(&v);
+    }
 
     // ================= Coercing scalar getters (never throw) =================
     // Retrieve as a plain C++ type, converting between numeric kinds where it
@@ -119,9 +242,59 @@ struct PdxJson {
         return def;
     }
 
+    // ================= Generic numeric access =================
+    // The dynamic counterparts to getInt / getDouble: these work for ANY integer
+    // or floating point type, reading whichever numeric type is actually stored
+    // and range checking the conversion.
+
+    // Non-throwing: writes to `out` and returns true only when the stored value
+    // is a number that survives the conversion to T unchanged. `out` is left
+    // untouched on failure.
+    template <class T>
+    bool tryNumber(T& out) const {
+        static_assert(std::is_arithmetic_v<T>, "PdxJson::tryNumber<T>() requires an integer or floating point type");
+        if (auto p = std::get_if<std::int64_t>(&v)) { return detail::TryFromInt<T>(*p, out); }
+        if (auto p = std::get_if<double>(&v))       { return detail::TryFromDouble<T>(*p, out); }
+        if (auto p = std::get_if<bool>(&v))         { return detail::TryFromInt<T>(*p ? 1 : 0, out); }
+        return false;
+    }
+
+    // Throwing: the version as<T>() uses for converted numbers. The message names
+    // both the stored value and the target type, which beats bad_variant_access.
+    template <class T>
+    T toNumber() const {
+        static_assert(std::is_arithmetic_v<T>, "PdxJson::toNumber<T>() requires an integer or floating point type");
+        T out{};
+        if (!tryNumber<T>(out)) {
+            throw std::runtime_error("PdxJson: cannot read " + toString() + " (" + typeName()
+                                     + ") as a " + detail::NumberName<T>());
+        }
+        return out;
+    }
+
+    // Never throws: falls back to `def` when the value is not a number or will
+    // not fit. The generic form of getInt(def) / getDouble(def).
+    template <class T>
+    T getNumber(const T def = T{}) const {
+        static_assert(std::is_arithmetic_v<T>, "PdxJson::getNumber<T>() requires an integer or floating point type");
+        T out{};
+        return tryNumber<T>(out) ? out : def;
+    }
+
+    // True when this value is a number that fits in T without being altered.
+    // Stricter than isInt() / isNumber(), which say nothing about range.
+    template <class T>
+    bool fitsIn() const {
+        static_assert(std::is_arithmetic_v<T>, "PdxJson::fitsIn<T>() requires an integer or floating point type");
+        T out{};
+        return tryNumber<T>(out);
+    }
+
     // Convert a stored List into a std::vector<T> of unwrapped values.
-    // Non-list values yield an empty vector; elements are read with as<T>(),
-    // which throws if an element isn't a T. Use asVectorOr for a lenient version.
+    // Non-list values yield an empty vector; elements are read with as<T>(), so T
+    // may be a stored type OR any integer / floating point type, and an element
+    // that is the wrong type or out of range throws. Use asVectorOr for a lenient
+    // version.
     template <class T>
     std::vector<T> asVector() const {
         std::vector<T> out;
@@ -132,14 +305,22 @@ struct PdxJson {
         return out;
     }
 
-    // Lenient variant: silently skips elements that aren't a T.
+    // Lenient variant: silently skips elements that aren't a T, or that are
+    // numbers which will not fit in T.
     template <class T>
     std::vector<T> asVectorOr() const {
         std::vector<T> out;
         if (auto p = std::get_if<List>(&v)) {
             out.reserve(p->size());
-            for (const PdxJson& e : *p)
-                if (auto q = e.tryAs<T>()) out.push_back(*q);
+            for (const PdxJson& e : *p) {
+                if constexpr (detail::isAlternative<T>) {
+                    if (auto q = e.tryAs<T>()) out.push_back(*q);
+                }
+                else {
+                    T value{};
+                    if (e.tryNumber<T>(value)) out.push_back(value);
+                }
+            }
         }
         return out;
     }

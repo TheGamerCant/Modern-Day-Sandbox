@@ -1,33 +1,12 @@
 state={
 	id=591
 	name="STATE_591"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 204 }
-		set_variable = { culture_value_array^0 = 86.6 }
-		
-		set_variable = { culture_index_array^1 = 283 }
-		set_variable = { culture_value_array^1 = 13.4 }
-		
-		set_variable = { sq_km = 34259 }
-		victory_points = { 1038 2 }
-		victory_points = { 1070 2 }
-		victory_points = { 11963 2 }
-		victory_points = { 14700 17 }
-		victory_points = { 14702 5 }
+		owner = ZZZ
 	}
 	provinces={
-		994 1038 1070 11963 11990 14699 14700 14701 14702 14703 
+		8141 8315 8521 
 	}
-	manpower= 8671485
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
 }

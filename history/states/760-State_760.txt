@@ -1,21 +1,12 @@
 state={
 	id=760
 	name="STATE_760"
-	history = {
-		owner = DPK
-		add_core_of = DPK
-		add_claim_by = ROK
-		
-		
-		set_variable = { sq_km = 11097 }
-		victory_points = { 848 3 }
-		victory_points = { 11958 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		848 4004 9981 11958 14603 
+		10158 
 	}
-	manpower=1477582
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

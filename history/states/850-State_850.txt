@@ -1,25 +1,12 @@
 state={
 	id=850
 	name="STATE_850"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = ITA
-		add_core_of = ITA
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 136 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 6207 }
-		victory_points = { 9598 2 }
+		owner = ZZZ
 	}
 	provinces={
-		6631 9598 11598 
+		11421 11499 11575 11636 11669 
 	}
-	manpower= 523053
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
 }

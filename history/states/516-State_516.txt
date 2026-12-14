@@ -1,25 +1,12 @@
 state={
 	id=516
 	name="STATE_516"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = SOV
-		add_core_of = SOV
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 224 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 1815357.17 }
+		owner = ZZZ
 	}
-	provinces = {
-		2972 3336 4692 4733 10631 11122 11261 12643 13065
+	provinces={
+		7229 7275 7430 7440 7472 7536 7577 7578 7593 7628 7649 7663 
 	}
-	manpower=20000
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
-	impassable = yes
-	force_link_ownership_to = 915
 }

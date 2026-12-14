@@ -4,6 +4,7 @@ import re
 import os
 from collections import defaultdict, Counter
 import ast
+import json
 
 import cv2
 import numpy as np
@@ -521,7 +522,7 @@ COMMANDS_STRING: str = (
     "Commands (case insensitive):\n"
     "\n"
     "s_move provinces=[] into=*int* - Moves the listed provinces into the state\n"
-    "r_move states=[] into=[] region=*int* - Moves the listed states (all their provinces) and the listed provinces into an existing strategic region. Either list may be empty\n"
+    "r_move states=[] provinces=[] into=*int* - Moves the listed states (all their provinces) and the listed provinces into an existing strategic region. Either list may be empty\n"
     "\n"
     "s_create provinces=[] - Creates a state with the listed provinces. If containing provinces in multiple regions, the region of the first province will be chosen\n"
     "r_create states=[] provinces=[] - Creates a new strategic region containing the listed states' provinces plus the listed provinces. Either list may be empty\n"
@@ -768,13 +769,135 @@ LOC_KEY_PREFIXES: dict[str, str] = {
 }
 
 
-def apply_block_edits(text: str, keyword: str, edits_by_original_id: dict[int, BlockEdit]) -> str:
+def mask_comments(text: str) -> str:
+    """
+    Return text with every "# ..." comment blanked out with spaces (same
+    length, so character offsets still line up with the original). Lets
+    number-scanning code ignore things like `victory_points = { #Tilsit 1`.
+    """
+    return re.sub(r"#[^\n]*", lambda m: " " * len(m.group()), text)
+
+
+class RemovedVictoryPoint:
+    def __init__(self, province_id: int, value: str, state_id: int):
+        # The province's id as it was on disk before the run
+        self.province_id: int = province_id
+        self.value: str = value
+        # The final id of the state whose history block it was removed from
+        self.state_id: int = state_id
+
+
+def remap_province_refs_in_block(
+    block_text: str,
+    province_id_remap: dict[int, int],
+    deleted_province_ids: set[int] | frozenset[int] = frozenset(),
+    removed_victory_points: list[tuple[int, str]] | None = None,
+) -> str:
+    """
+    Within a single `state = { ... }` block's text, remap any lingering
+    references to a province's OLD id (renumbered by a p_merge-driven swap)
+    to its new one: the id/value pairs inside `victory_points = { ... }`
+    (only the id, never the value that follows it), and the per-province
+    building sub-blocks like `3838 = { naval_base = 3 }` inside
+    `buildings = { ... }`. The `provinces = { ... }` list itself is handled
+    separately, via BlockEdit.new_provinces.
+
+    Victory points on a province that was merged away (its OLD id is in
+    deleted_province_ids) are removed outright - the whole
+    `victory_points = { ... }` statement if it held nothing else, otherwise
+    just that id/value pair. Each removal is appended to
+    removed_victory_points as (old province id, value) so it can be
+    flagged to the user.
+    """
+    if not province_id_remap and not deleted_province_ids:
+        return block_text
+
+    replacements: list[tuple[int, int, str]] = []
+    masked_block = mask_comments(block_text)
+
+    for start, end in find_top_level_blocks(block_text, "victory_points"):
+        # Values can be fractional (e.g. "0.5"), so read whole numbers rather
+        # than runs of digits, or "0.5" would throw the id/value pairing off
+        tokens = list(re.finditer(r"-?\d+(?:\.\d+)?", masked_block[start:end]))
+        pairs = [(tokens[i], tokens[i + 1] if i + 1 < len(tokens) else None) for i in range(0, len(tokens), 2)]
+
+        def is_deleted(id_match: re.Match) -> bool:
+            return "." not in id_match.group() and int(id_match.group()) in deleted_province_ids
+
+        deleted_pairs = [pair for pair in pairs if is_deleted(pair[0])]
+
+        if removed_victory_points is not None:
+            for id_match, value_match in deleted_pairs:
+                removed_victory_points.append((int(id_match.group()), value_match.group() if value_match else "?"))
+
+        if deleted_pairs and len(deleted_pairs) == len(pairs):
+            # Remove the whole statement, and the line(s) it sat on if nothing
+            # else shares them (a trailing comment goes with it)
+            keyword_match = re.search(r"\bvictory_points\s*=\s*$", block_text[:start])
+            statement_start = keyword_match.start() if keyword_match else start
+            statement_end = end
+
+            line_start = block_text.rfind("\n", 0, statement_start) + 1
+            line_end = block_text.find("\n", statement_end)
+            if line_end == -1:
+                line_end = len(block_text)
+
+            if block_text[line_start:statement_start].strip() == "" and masked_block[statement_end:line_end].strip() == "":
+                statement_start = line_start
+                statement_end = line_end + 1 if line_end < len(block_text) else line_end
+
+            replacements.append((statement_start, statement_end, ""))
+            continue
+
+        for id_match, value_match in pairs:
+            if is_deleted(id_match):
+                pair_end = value_match.end() if value_match else id_match.end()
+                replacements.append((start + id_match.start(), start + pair_end, ""))
+                continue
+
+            if "." in id_match.group():
+                continue
+
+            old_id = int(id_match.group())
+            if old_id in province_id_remap:
+                replacements.append(
+                    (start + id_match.start(), start + id_match.end(), str(province_id_remap[old_id]))
+                )
+
+    for start, end in find_top_level_blocks(block_text, "buildings"):
+        for match in re.finditer(r"\b(\d+)(\s*=\s*\{)", masked_block[start:end]):
+            old_id = int(match.group(1))
+            if old_id in province_id_remap:
+                replacements.append(
+                    (start + match.start(1), start + match.end(1), str(province_id_remap[old_id]))
+                )
+
+    if not replacements:
+        return block_text
+
+    for r_start, r_end, new_text in sorted(replacements, key=lambda r: r[0], reverse=True):
+        block_text = block_text[:r_start] + new_text + block_text[r_end:]
+
+    return block_text
+
+
+def apply_block_edits(
+    text: str,
+    keyword: str,
+    edits_by_original_id: dict[int, BlockEdit],
+    province_id_remap: dict[int, int] | None = None,
+    deleted_province_ids: set[int] | None = None,
+    removed_victory_points: list[RemovedVictoryPoint] | None = None,
+) -> str:
     """
     Apply queued edits to every `keyword = { ... }` block in text, matched
     by each block's own (as currently on disk) "id" field. An edit can
     delete the whole block, rewrite its id, rewrite its provinces list, or
     both - the rest of the file (comments, other fields, other blocks) is
-    left as-is.
+    left as-is. For "state" blocks, province_id_remap is also applied (via
+    remap_province_refs_in_block) whether or not the state itself has an id
+    change, since it may reference a *different* province that got
+    renumbered elsewhere in the same run.
     """
     replacements: list[tuple[int, int, str | None]] = []
 
@@ -818,6 +941,17 @@ def apply_block_edits(text: str, keyword: str, edits_by_original_id: dict[int, B
                     new_block_text,
                     count=1,
                 )
+
+        if keyword == "state" and (province_id_remap or deleted_province_ids):
+            removed_here: list[tuple[int, str]] = []
+            new_block_text = remap_province_refs_in_block(
+                new_block_text, province_id_remap or {}, deleted_province_ids or frozenset(), removed_here
+            )
+
+            if removed_victory_points is not None:
+                final_state_id = edit.new_id if edit.new_id is not None else original_id
+                for province_id, value in removed_here:
+                    removed_victory_points.append(RemovedVictoryPoint(province_id, value, final_state_id))
 
         replacements.append((start, end, new_block_text))
 
@@ -873,13 +1007,19 @@ class PlanningError(Exception):
 
 
 class ProvincePlan:
-    def __init__(self, row: str, state_id: int | None, region_id: int | None):
+    def __init__(self, row: str, state_id: int | None, region_id: int | None, original_id: int | None = None):
         # The full raw map/definition.csv line for this province - kept as
         # text (rather than parsed) so unrelated columns (terrain, coastal,
         # continent, ...) survive untouched even when a province's id changes
         self.row: str = row
         self.state_id: int | None = state_id
         self.region_id: int | None = region_id
+
+        # The id this province was loaded from disk under. Stays fixed even
+        # if the province gets swapped to a different slot during planning,
+        # so external files (supply nodes, railways, adjacencies, state
+        # victory_points/buildings) can have the same renumbering applied.
+        self.original_id: int | None = original_id
 
 
 class StatePlan:
@@ -941,7 +1081,7 @@ def build_execution_plan(
     states_list: list[State],
     regions_list: list[Region],
     commands_queue: list,
-) -> tuple[list[ProvincePlan], list[StatePlan], list[RegionPlan], dict[tuple[int, int, int], tuple[int, int, int]], list[tuple[Path, int]], list[tuple[Path, int]]]:
+) -> tuple[list[ProvincePlan], list[StatePlan], list[RegionPlan], dict[tuple[int, int, int], tuple[int, int, int]], list[tuple[Path, int]], list[tuple[Path, int]], dict[int, int], dict[int, int]]:
     """
     Replay commands_queue in order against an in-memory copy of the loaded
     map, resolving chains/conflicts as it goes (e.g. a province moved twice,
@@ -960,7 +1100,7 @@ def build_execution_plan(
     definition_rows: list[str] = [row for row in load_file_to_string(str(definition_file)).split("\n") if row != ""]
 
     province_plans: list[ProvincePlan] = [
-        ProvincePlan(definition_rows[p.province_id], p.state, p.region)
+        ProvincePlan(definition_rows[p.province_id], p.state, p.region, original_id=p.province_id)
         for p in provinces_list
     ]
 
@@ -978,6 +1118,10 @@ def build_execution_plan(
     blocks_to_delete: list[tuple[Path, int]] = []
     region_blocks_to_delete: list[tuple[Path, int]] = []
     errors: list[str] = []
+
+    # Original (on disk) id of every province merged away -> original id of
+    # the province it was merged into
+    merged_provinces: dict[int, int] = {}
 
     def valid_province(pid: int) -> bool:
         return 0 < pid < len(province_plans)
@@ -1113,6 +1257,11 @@ def build_execution_plan(
             new_colour = parse_definition_row_colour(province_plans[merge_into_id].row)
             colour_remap[old_colour] = new_colour
 
+            deleted_original_id = province_plans[delete_id].original_id
+            target_original_id = province_plans[merge_into_id].original_id
+            if deleted_original_id is not None and target_original_id is not None:
+                merged_provinces[deleted_original_id] = target_original_id
+
             delete_province(delete_id)
 
         elif isinstance(command, MergeStatesOperation):
@@ -1217,12 +1366,37 @@ def build_execution_plan(
     if errors:
         raise PlanningError("\n".join(errors))
 
-    return province_plans, state_plans, region_plans, colour_remap, blocks_to_delete, region_blocks_to_delete
+    # Any province whose final id differs from the one it was loaded from
+    # disk under got renumbered by a p_merge-driven swap (the province that
+    # used to be the highest id took over the slot freed up by a deleted
+    # one) - external files that reference provinces by number need the
+    # same remap applied.
+    province_id_remap: dict[int, int] = {
+        province.original_id: final_id
+        for final_id, province in enumerate(province_plans)
+        if province.original_id is not None and province.original_id != final_id
+    }
+
+    # Resolve chains (A merged into B, B later merged into C) so every merged
+    # province points at a province that survives, by its FINAL id
+    merged_into_final: dict[int, int] = {}
+    for deleted_id in merged_provinces:
+        target = merged_provinces[deleted_id]
+        seen: set[int] = set()
+        while target in merged_provinces and target not in seen:
+            seen.add(target)
+            target = merged_provinces[target]
+        merged_into_final[deleted_id] = province_id_remap.get(target, target)
+
+    return province_plans, state_plans, region_plans, colour_remap, blocks_to_delete, region_blocks_to_delete, province_id_remap, merged_into_final
 
 
 def write_state_files(
     state_plans: list[StatePlan],
     blocks_to_delete: list[tuple[Path, int]],
+    province_id_remap: dict[int, int] | None = None,
+    deleted_province_ids: set[int] | None = None,
+    removed_victory_points: list[RemovedVictoryPoint] | None = None,
 ) -> tuple[list[Path], list[Path], list[int], list[int]]:
     """
     Write every queued state file edit, deletion, and creation.
@@ -1261,7 +1435,7 @@ def write_state_files(
         with open(file_path, "r", encoding="utf-8") as file:
             text = file.read()
 
-        new_text = apply_block_edits(text, "state", edits)
+        new_text = apply_block_edits(text, "state", edits, province_id_remap, deleted_province_ids, removed_victory_points)
 
         if not find_top_level_blocks(new_text, "state"):
             file_path.unlink()
@@ -1432,6 +1606,211 @@ def write_provinces_bmp(colour_remap: dict[tuple[int, int, int], tuple[int, int,
     cv2.imwrite(str(provinces_file_path), image)
 
 
+def remap_supply_nodes(province_id_remap: dict[int, int]) -> bool:
+    """
+    Remap the province id in every "<supply level> <province id>" line of
+    map/supply_nodes.txt. Returns True if the file was changed.
+    """
+    if not province_id_remap:
+        return False
+
+    file_path = MOD_DIRECTORY / "map/supply_nodes.txt"
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        lines = file.readlines()
+
+    changed = False
+    new_lines: list[str] = []
+
+    for line in lines:
+        has_newline = line.endswith("\n")
+        stripped = line[:-1] if has_newline else line
+        parts = stripped.split()
+
+        if len(parts) == 2 and all(p.lstrip("-").isdigit() for p in parts):
+            old_id = int(parts[1])
+            if old_id in province_id_remap:
+                parts[1] = str(province_id_remap[old_id])
+                stripped = " ".join(parts)
+                changed = True
+
+        new_lines.append(stripped + ("\n" if has_newline else ""))
+
+    if changed:
+        with open(file_path, "w", encoding="utf-8") as file:
+            file.writelines(new_lines)
+
+    return changed
+
+
+def remap_railways(province_id_remap: dict[int, int]) -> bool:
+    """
+    Remap every province id in map/railways.txt, where each line is
+    "<railway level> <province count> <id1> <id2> ... <idN>". Returns True
+    if the file was changed.
+    """
+    if not province_id_remap:
+        return False
+
+    file_path = MOD_DIRECTORY / "map/railways.txt"
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        lines = file.readlines()
+
+    changed = False
+    new_lines: list[str] = []
+
+    for line in lines:
+        has_newline = line.endswith("\n")
+        stripped = line[:-1] if has_newline else line
+        parts = stripped.split()
+
+        if len(parts) >= 2 and all(p.lstrip("-").isdigit() for p in parts):
+            line_changed = False
+
+            for i in range(2, len(parts)):
+                old_id = int(parts[i])
+                if old_id in province_id_remap:
+                    parts[i] = str(province_id_remap[old_id])
+                    line_changed = True
+
+            if line_changed:
+                stripped = " ".join(parts)
+                changed = True
+
+        new_lines.append(stripped + ("\n" if has_newline else ""))
+
+    if changed:
+        with open(file_path, "w", encoding="utf-8") as file:
+            file.writelines(new_lines)
+
+    return changed
+
+
+def remap_adjacencies(province_id_remap: dict[int, int]) -> bool:
+    """
+    Remap the From/To/Through province id columns of map/adjacencies.csv.
+    Returns True if the file was changed.
+    """
+    if not province_id_remap:
+        return False
+
+    file_path = MOD_DIRECTORY / "map/adjacencies.csv"
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        lines = file.readlines()
+
+    changed = False
+    new_lines: list[str] = []
+
+    # From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
+    province_columns = (0, 1, 3)
+
+    for i, line in enumerate(lines):
+        has_newline = line.endswith("\n")
+        stripped = line[:-1] if has_newline else line
+
+        if i == 0:
+            # Header row - never touched
+            new_lines.append(stripped + ("\n" if has_newline else ""))
+            continue
+
+        fields = stripped.split(";")
+        line_changed = False
+
+        for col in province_columns:
+            if col >= len(fields):
+                continue
+
+            value = fields[col]
+            if value.lstrip("-").isdigit():
+                old_id = int(value)
+                if old_id in province_id_remap:
+                    fields[col] = str(province_id_remap[old_id])
+                    line_changed = True
+
+        if line_changed:
+            stripped = ";".join(fields)
+            changed = True
+
+        new_lines.append(stripped + ("\n" if has_newline else ""))
+
+    if changed:
+        with open(file_path, "w", encoding="utf-8") as file:
+            file.writelines(new_lines)
+
+    return changed
+
+
+NAMES_DIRECTORY: Path = MOD_DIRECTORY / "__code__/vp_and_state_names"
+STATE_NAMES_FILE: Path = NAMES_DIRECTORY / "0_state_names.json"
+VP_NAMES_FILE: Path = NAMES_DIRECTORY / "1_vp_names.json"
+
+
+def update_names_json(
+    file_path: Path,
+    list_key: str,
+    id_remap: dict[int, int],
+    deleted_ids: set[int],
+) -> tuple[bool, list[dict], list[tuple[int, int]]]:
+    """
+    Keep a vp_and_state_names json in step with renumbered ids: an entry
+    whose id was renumbered gets its new id, and an entry whose id was
+    deleted (merged away) is dropped - its id is about to be reused by
+    whatever got swapped into the freed slot. All changes are worked out
+    against the ORIGINAL ids at once, so a swap can't be applied twice.
+    Returns (file changed, removed entries, list of (old id, new id)).
+    """
+    if not file_path.exists() or (not id_remap and not deleted_ids):
+        return False, [], []
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    entries = data.get(list_key)
+    if not isinstance(entries, list):
+        print(f"\033[1;33mWARNING\033[0m: {file_path.relative_to(MOD_DIRECTORY)} has no '{list_key}' list, not updated")
+        return False, [], []
+
+    kept: list[dict] = []
+    removed: list[dict] = []
+    renamed: list[tuple[int, int]] = []
+
+    for entry in entries:
+        entry_id = entry.get("id") if isinstance(entry, dict) else None
+
+        if isinstance(entry_id, int) and entry_id in deleted_ids:
+            removed.append(entry)
+            continue
+
+        if isinstance(entry_id, int) and entry_id in id_remap:
+            entry["id"] = id_remap[entry_id]
+            renamed.append((entry_id, entry["id"]))
+
+        kept.append(entry)
+
+    if not removed and not renamed:
+        return False, [], []
+
+    # Only warn about duplicates this run introduced - the files can already
+    # hold some (e.g. the same province listed twice)
+    before_counts = Counter(e.get("id") for e in entries if isinstance(e, dict))
+    id_counts = Counter(e.get("id") for e in kept if isinstance(e, dict))
+    duplicates = sorted(
+        i for i, count in id_counts.items()
+        if isinstance(i, int) and count > 1 and count > before_counts.get(i, 0)
+    )
+    if duplicates:
+        print(f"\033[1;33mWARNING\033[0m: {file_path.relative_to(MOD_DIRECTORY)} now has duplicate id(s) {duplicates} - check them by hand")
+
+    data[list_key] = kept
+
+    with open(file_path, "w", encoding="utf-8", newline="\n") as file:
+        json.dump(data, file, indent="\t", ensure_ascii=False)
+
+    return True, removed, renamed
+
+
 def execute_move_commands(
         provinces_list: list[Province],
         states_list: list[State],
@@ -1443,7 +1822,7 @@ def execute_move_commands(
         return
 
     try:
-        province_plans, state_plans, region_plans, colour_remap, blocks_to_delete, region_blocks_to_delete = build_execution_plan(
+        province_plans, state_plans, region_plans, colour_remap, blocks_to_delete, region_blocks_to_delete, province_id_remap, merged_provinces = build_execution_plan(
             provinces_list, states_list, regions_list, commands_queue
         )
     except PlanningError as error:
@@ -1453,12 +1832,37 @@ def execute_move_commands(
 
     any_province_merge = any(isinstance(command, MergeProvincesOperation) for command in commands_queue)
 
-    edited_state_files, deleted_state_files, created_state_ids, touched_state_ids = write_state_files(state_plans, blocks_to_delete)
+    # Work out the state renumbering before write_state_files runs, while
+    # every surviving state's original_id still says what it was on disk
+    state_id_remap: dict[int, int] = {
+        state.original_id: final_id
+        for final_id, state in enumerate(state_plans)
+        if final_id != 0 and not state.is_new and state.original_id is not None and state.original_id != final_id
+    }
+    deleted_state_ids: set[int] = {original_id for _, original_id in blocks_to_delete}
+    deleted_province_ids: set[int] = set(merged_provinces)
+
+    removed_victory_points: list[RemovedVictoryPoint] = []
+
+    edited_state_files, deleted_state_files, created_state_ids, touched_state_ids = write_state_files(
+        state_plans, blocks_to_delete, province_id_remap, deleted_province_ids, removed_victory_points
+    )
     edited_region_files, deleted_region_files, created_region_ids = write_region_files(region_plans, region_blocks_to_delete)
 
     if any_province_merge:
         write_definition_csv(province_plans)
         write_provinces_bmp(colour_remap)
+
+    supply_nodes_changed = remap_supply_nodes(province_id_remap)
+    railways_changed = remap_railways(province_id_remap)
+    adjacencies_changed = remap_adjacencies(province_id_remap)
+
+    state_names_changed, removed_state_names, renamed_state_names = update_names_json(
+        STATE_NAMES_FILE, "state_names", state_id_remap, deleted_state_ids
+    )
+    vp_names_changed, removed_vp_names, renamed_vp_names = update_names_json(
+        VP_NAMES_FILE, "victory_point_names", province_id_remap, deleted_province_ids
+    )
 
     # Print results to terminal
     print("\n\nFinished executing queued operations.\n")
@@ -1491,6 +1895,45 @@ def execute_move_commands(
 
     if any_province_merge:
         print("\nUpdated map/definition.csv and map/provinces.bmp for merged provinces.")
+
+    if supply_nodes_changed:
+        print("Updated map/supply_nodes.txt for renumbered provinces.")
+
+    if railways_changed:
+        print("Updated map/railways.txt for renumbered provinces.")
+
+    if adjacencies_changed:
+        print("Updated map/adjacencies.csv for renumbered provinces.")
+
+    if state_names_changed:
+        print(f"\nUpdated {STATE_NAMES_FILE.relative_to(MOD_DIRECTORY)}:")
+        for old_id, new_id in renamed_state_names:
+            print(f" - state {old_id} -> {new_id}")
+        for entry in removed_state_names:
+            print(f" - removed name of merged-away state {entry.get('id')} ({entry.get('default_name', '?')})")
+
+    if vp_names_changed:
+        print(f"\nUpdated {VP_NAMES_FILE.relative_to(MOD_DIRECTORY)}:")
+        for old_id, new_id in renamed_vp_names:
+            print(f" - province {old_id} -> {new_id}")
+
+    # Flag every victory point province that got merged away, whether it had
+    # a victory_points entry in its state history, a name, or both
+    vp_names_by_id = {entry.get("id"): entry.get("default_name", "?") for entry in removed_vp_names}
+    removed_vps_by_id: dict[int, list[RemovedVictoryPoint]] = defaultdict(list)
+    for vp in removed_victory_points:
+        removed_vps_by_id[vp.province_id].append(vp)
+
+    flagged_ids = sorted(set(vp_names_by_id) | set(removed_vps_by_id))
+    if flagged_ids:
+        print("\n\033[1;33mWARNING\033[0m: the following victory point province(s) were merged into another province.")
+        print("Their victory points were removed from the state history and their VP names removed - re-add them by hand if needed:")
+        for old_id in flagged_ids:
+            name = vp_names_by_id.get(old_id, "unnamed")
+            into = merged_provinces.get(old_id, "?")
+            details = ", ".join(f"value {vp.value} in state {vp.state_id}" for vp in removed_vps_by_id.get(old_id, []))
+            details = details or "no victory_points entry found in its state history"
+            print(f" - province {old_id} ({name}) merged into {into}: {details}")
 
 def parse_kv_args(raw: str) -> dict[str, object]:
     """

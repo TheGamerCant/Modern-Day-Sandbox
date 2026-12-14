@@ -1,29 +1,12 @@
 state={
 	id=925
 	name="STATE_925"
-	history = {
-		owner = IND
-		add_core_of = IND
-		
-		
-		set_variable = { sq_km = 43195.12 }
-		
-		buildings = { air_base = 10 }
-		victory_points = { 2002 2 }
-		victory_points = { 12868 4 }
-		victory_points = { 15573 3 }
-		victory_points = { 15574 11 }
-		victory_points = { 15577 7 }
-		victory_points = { 15579 5 }
-		victory_points = { 15580 5 }
-		victory_points = { 15581 2 }
-		victory_points = { 15585 2 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		2002 2032 2086 12868 15573 15574 15575 15576 15577 15578 15579 15580 15581 15582 15585 
+		12198 12234 12244 12256 12262 12291 12311 12312 12357 12374 12398 12407 12428 12429 12453 12479 12480 12495 12505 12510 12521 12529 12559 12562 12583 12591 12592 12613 12620 12689 12704 12712 12718 12791 12796 
 	}
-	manpower=25351462
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

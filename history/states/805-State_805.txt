@@ -1,14 +1,12 @@
 state={
 	id=805
 	name="STATE_805"
+	manpower=1000
+	state_category=rural
 	history={
 		owner = ZZZ
 	}
 	provinces={
-		5131 8217 8231 13303 
+		10815 11110 11182 11183 11202 11292 11313 11318 11407 11443 11459 11497 11505 11530 11545 11546 11547 11573 11590 11591 11602 11655 11736 11746 11777 11778 11814 
 	}
-	manpower= 100000
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=rural
 }

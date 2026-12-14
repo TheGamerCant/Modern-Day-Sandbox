@@ -1,56 +1,12 @@
 state={
 	id=598
 	name="STATE_598"
-	history = {
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 210 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 99949 }
-		victory_points = { 1001 4 }
-		victory_points = { 1029 5 }
-		victory_points = { 1076 5 }
-		victory_points = { 1089 6 }
-		victory_points = { 1121 5 }
-		victory_points = { 4082 5 }
-		victory_points = { 4091 7 }
-		victory_points = { 4123 4 }
-		victory_points = { 7025 6 }
-		victory_points = { 7120 8 }
-		victory_points = { 9953 4 }
-		victory_points = { 10076 11 }
-		victory_points = { 10095 7 }
-		victory_points = { 11913 67 }
-		victory_points = { 11928 5 }
-		victory_points = { 12052 13 }
-		victory_points = { 12067 5 }
-		victory_points = { 14996 25 }
-		victory_points = { 14997 10 }
-		victory_points = { 14998 7 }
-		victory_points = { 14999 9 }
-		victory_points = { 15000 8 }
-		victory_points = { 15001 17 }
-		victory_points = { 15002 47 }
-		victory_points = { 15003 26 }
-		victory_points = { 15004 32 }
-		victory_points = { 15006 11 }
-		victory_points = { 15008 24 }
-		victory_points = { 15009 18 }
-		victory_points = { 15010 12 }
-		victory_points = { 15011 13 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		996 1001 1029 1076 1089 1121 4001 4005 4031 4082 4091 4123 4148 7025 7120 7142 7181 9953 10034 10076 10095 11913 11928 11973 11982 12052 12055 12067 13142 13144 14996 14997 14998 14999 15000 15001 15002 15003 15004 15005 15006 15007 15008 15009 15010 15011 15012 
+		8176 8201 8247 8248 
 	}
-	manpower=78660941
-	buildings_max_level_factor=1
-	state_category=town
-	local_supplies=0.5
 }

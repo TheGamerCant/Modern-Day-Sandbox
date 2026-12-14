@@ -1,26 +1,12 @@
 state={
 	id=899
 	name="STATE_899"
-	history = {
-		owner = SHW
-		add_core_of = SHW
-		add_claim_by = MRC
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 326 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 35000 }
-		victory_points = { 15251 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		7979 15251 15252 
+		11964 11979 12087 
 	}
-	manpower=38400
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

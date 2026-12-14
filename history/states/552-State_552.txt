@@ -1,27 +1,12 @@
 state={
 	id=552
 	name="STATE_552"
-	history = {
-		owner = EGY
-		add_core_of = EGY
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 321 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 274015.07 }
-		victory_points = { 5078 1 }
-		victory_points = { 12764 1 }
-		victory_points = { 14534 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		992 1143 1206 5078 7117 7148 7216 10097 10127 12033 12091 12099 12764 12771 14532 14534 
+		7795 
 	}
-	manpower=253412
-	buildings_max_level_factor=1.000
-	state_category=wasteland
-	local_supplies=0.500
 }

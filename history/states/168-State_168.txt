@@ -1,28 +1,12 @@
 state={
 	id=168
 	name="STATE_168"
-	history = {
-		owner = SPA
-		add_core_of = SPA
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 318 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 11313 }
-		victory_points = { 7111 1 }
-		victory_points = { 10024 2 }
-		victory_points = { 14520 5 }
-		victory_points = { 14521 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		1093 4195 7111 10024 10109 14520 14521 
+		2317 2332 2353 2408 2422 2498 2499 2516 2533 2560 2577 2593 2594 2766 
 	}
-	manpower=1462125
-	buildings_max_level_factor=1.000
-	state_category=town
-	local_supplies=0.500
 }

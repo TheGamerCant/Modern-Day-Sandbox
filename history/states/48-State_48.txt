@@ -1,40 +1,12 @@
 state={
 	id=48
 	name="STATE_48"
-	history = {
-		owner = BUL
-		add_core_of = BUL
-		
-
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-
-		set_variable = { culture_index_array^0 = 269 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 42882.66 }
-		
-		buildings = {
-			air_base = 3
-		}
-		victory_points = { 793 1 }
-		victory_points = { 893 1 }
-		victory_points = { 935 1 }
-		victory_points = { 965 1 }
-		victory_points = { 3796 1 }
-		victory_points = { 3937 1 }
-		victory_points = { 6857 1 }
-		victory_points = { 6982 1 }
-		victory_points = { 9771 1 }
-		victory_points = { 15138 4 }
-		victory_points = { 15139 14 }
-		victory_points = { 15140 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		793 893 935 949 965 3796 3908 3937 3952 3971 6857 6923 6982 9771 9818 11754 11813 15138 15139 15140 
+		526 560 590 624 641 695 711 723 784 789 802 839 883 897 929 958 1031 1077 1178 1179 
 	}
-	manpower=4060313
-	buildings_max_level_factor=1
-	state_category=city
-	local_supplies=0.5
 }

@@ -1,18 +1,12 @@
 state={
 	id=291
 	name="STATE_291"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = IRQ
-		add_core_of = IRQ
-		
-		set_variable = { sq_km = 500 }
-		victory_points = { 2097 59 }
+		owner = ZZZ
 	}
 	provinces={
-		2097 16037 
+		4185 4260 4293 4329 4352 4407 4465 4593 4669 4786 4787 
 	}
-	manpower= 6259611
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
 }

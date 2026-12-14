@@ -1,26 +1,12 @@
 state={
-	id = 800
+	id=800
 	name="STATE_800"
-	history = {
-		owner = MEX
-		add_core_of = MEX
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 156 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 24738 }
-		victory_points = { 15309 1 }
-		victory_points = { 15310 5 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
-	provinces = {
-		12867 15309 15310
+	provinces={
+		10708 
 	}
-	manpower=2238603
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

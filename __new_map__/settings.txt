@@ -86,13 +86,13 @@ DISTANCE_WEIGHT_RATIO_CAP    = 3.0
 # Each province is given a random size to aim for (based on normal distribution)
 # 0.3 = every province will aim to be between 70% and 130% the size of the average
 # province in a state
-LAND_TARGET_SIZE_SPREAD      = 0.3
-SEA_TARGET_SIZE_SPREAD       = 0.3
-LAKE_TARGET_SIZE_SPREAD      = 0.3
+LAND_TARGET_SIZE_SPREAD      = 0.08
+SEA_TARGET_SIZE_SPREAD       = 0.03
+LAKE_TARGET_SIZE_SPREAD      = 0.1
 
 # How hard provinces get pushed towards their target density
 LAND_SIZE_WEIGHT             = 100.0
-SEA_SIZE_WEIGHT              = 100.0
+SEA_SIZE_WEIGHT              = 300.0
 LAKE_SIZE_WEIGHT             = 100.0
 
 # Check every pixel within NEIGHBOURHOOD_RADIUS and see if they are part of other provinces, making pixels
@@ -114,8 +114,8 @@ LAND_TERRAIN_WEIGHT          = 1.0
 
 # Higher NOISE_STRENGTH means that province borders follow the ridges more closely, lower means they
 # are straighter
-LAND_NOISE_STRENGTH          = 3.0
-SEA_NOISE_STRENGTH           = 3.0
+LAND_NOISE_STRENGTH          = 2.5
+SEA_NOISE_STRENGTH           = 1.5
 LAKE_NOISE_STRENGTH          = 3.0
 # In pixels, measures the largest octave. Lower means smaller, more frequent wriggles along province borders
 NOISE_WAVELENGTH             = 48.0
@@ -133,8 +133,8 @@ THIN_RADIUS                  = 3
 CLEANUP_ITERATIONS_PER_PIXEL = 4
 
 # Simple smoothness weight. 0.0 = off, 2.0-3.0 is a fairly smooth province, anything above 4.0 becomes very smooth
-LAND_SMOOTHNESS              = 2.0
-SEA_SMOOTHNESS               = 2.0
+LAND_SMOOTHNESS              = 1.8
+SEA_SMOOTHNESS               = 0.5
 LAKE_SMOOTHNESS              = 2.0
 
 # ---- Game files written to out/ alongside provinces.bmp ----

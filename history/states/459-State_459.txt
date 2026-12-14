@@ -1,33 +1,12 @@
 state={
 	id=459
 	name="STATE_459"
-	history = {
-		owner = ALG
-		add_core_of = ALG
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 327 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 33627.3 }
-		
-		buildings = {
-			air_base = 3
-		}
-		victory_points = { 1145 30 }
-		victory_points = { 4146 1 }
-		victory_points = { 11939 1 }
-		victory_points = { 15235 1 }
-		victory_points = { 15236 6 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		1145 4131 4146 9964 11939 15233 15234 15235 15236 15237 
+		6475 6576 6694 6844 6966 7044 7045 7102 7153 7263 7264 7377 
 	}
-	manpower=9445711
-	buildings_max_level_factor=1
-	state_category=town
-	local_supplies=0.5
 }

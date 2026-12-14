@@ -1,24 +1,12 @@
 state={
 	id=618
 	name="STATE_618"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		
-		set_variable = { sq_km = 7.75 }
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 209 }
-		set_variable = { culture_value_array^0 = 100.0 }
+		owner = ZZZ
 	}
 	provinces={
-		15070 
+		8435 8436 8452 8533 8557 8609 8610 8649 8650 8702 8729 8739 8751 8777 8792 8793 8794 8795 8808 8819 8847 8855 8902 8912 8925 8943 8961 8962 8980 8981 8999 9020 9051 9066 9081 9082 9098 9099 9112 9113 9127 9134 9155 9217 9273 9274 9275 9286 9320 9321 9385 9397 9422 9423 9438 9455 9507 9508 9533 9549 9582 9605 9621 9693 9744 9772 
 	}
-	manpower= 1280
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=pastoral
 }

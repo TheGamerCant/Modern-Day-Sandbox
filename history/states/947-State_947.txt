@@ -1,24 +1,12 @@
 state={
 	id=947
 	name="STATE_947"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = UAE
-		add_core_of = UAE
-		
-		
-		set_variable = { sq_km = 23380 }
-		
-		buildings = { air_base = 8 }
-		victory_points = { 10904 3 }
-		victory_points = { 15844 27 }
-		victory_points = { 15845 4 }
-		victory_points = { 15846 13 }
+		owner = ZZZ
 	}
 	provinces={
-		7960 10904 15844 15845 15846 15847 
+		12493 12528 12618 12648 12748 12795 12832 12837 12880 12884 12902 12926 12963 12987 12997 13068 13077 13115 13157 13161 13162 13222 13243 
 	}
-	manpower=4997829
-	buildings_max_level_factor=1
-	state_category=city
-	local_supplies=0.5
 }

@@ -1,0 +1,16 @@
+{
+	"victory_point_names": [
+		{
+			"id": 9604,
+			"default_name": "Imperatorskaya Gavan",
+			"comment": "",
+			"custom_names": [
+				{
+					"controller_requirements": "has_leftist_government = yes",
+					"state_requirements": "",
+					"name": "Sovetskaya Gavan"
+				}
+			]
+		}
+	]
+}

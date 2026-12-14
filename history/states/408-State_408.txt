@@ -1,37 +1,12 @@
 state={
 	id=408
 	name="STATE_408"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = SOV
-		add_core_of = SOV
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 222 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 160427 }
-		
-		buildings = {
-			air_base = 2
-		}
-		victory_points = { 664 1 }
-		victory_points = { 3739 1 }
-		victory_points = { 3787 1 }
-		victory_points = { 3977 1 }
-		victory_points = { 6961 1 }
-		victory_points = { 6989 1 }
-		victory_points = { 11745 1 }
-		victory_points = { 14156 5 }
-		victory_points = { 14157 1 }
+		owner = ZZZ
 	}
 	provinces={
-		664 681 810 837 957 3695 3723 3739 3753 3787 3811 3843 3977 6684 6686 6715 6774 6833 6838 6961 6989 9639 9641 9762 9895 9926 11624 11626 11629 11745 11750 11765 11777 11879 11904 14155 14156 14157 
+		5850 
 	}
-	manpower= 1956497
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
 }

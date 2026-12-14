@@ -1,25 +1,12 @@
 state={
 	id=594
 	name="STATE_594"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = ROK
-		add_core_of = ROK
-		add_claim_by = ROK
-		
-		
-		set_variable = { sq_km = 20820.2 }
-		victory_points = { 4126 2 }
-		victory_points = { 11948 5 }
-		victory_points = { 11977 5 }
-		victory_points = { 12085 5 }
-		victory_points = { 14623 27 }
-		victory_points = { 14628 12 }
+		owner = ZZZ
 	}
 	provinces={
-		4126 10110 11948 11977 12085 14623 14624 14628 
+		8151 8311 8329 8351 8449 8494 8495 8544 8553 8571 8572 8668 8678 8804 8844 8977 
 	}
-	manpower=4994464
-	buildings_max_level_factor=1
-	state_category=town
-	local_supplies=0.5
 }

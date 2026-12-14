@@ -1,19 +1,12 @@
 state={
 	id=674
 	name="STATE_674"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = AUS
-		add_core_of = AUS
-		
-		set_variable = { sq_km = 4394762.05 }
+		owner = ZZZ
 	}
-	provinces = {
-		5138 8134 10955 10991 11013 15442 15443 15444 15445 
+	provinces={
+		9034 9150 9231 9232 9259 9393 9394 9479 9528 
 	}
-	manpower= 81549
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=wasteland
-	impassable = yes
-	force_link_ownership_to = 910
 }

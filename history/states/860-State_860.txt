@@ -1,27 +1,12 @@
 state={
 	id=860
 	name="STATE_860"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = PRC
-		add_core_of = PRC
-		add_claim_by = ROC
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 201 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 11610 }
-		victory_points = { 10068 14 }
-		victory_points = { 14766 111 }
+		owner = ZZZ
 	}
 	provinces={
-		4137 10068 12043 14766 14767 14768 14769 14770 
+		11525 11605 11638 11648 11691 11708 11726 11734 11760 11795 11796 11808 11816 11837 11838 11858 11861 11872 11883 11884 11885 11952 11959 11975 11982 12037 12044 12063 12105 12106 12134 12143 12144 12179 12206 12218 12225 12233 12243 12255 12269 12290 12309 12310 12326 12373 12396 12397 
 	}
-	manpower=12938693
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
 }

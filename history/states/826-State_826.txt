@@ -1,39 +1,12 @@
 state={
 	id=826
 	name="STATE_826"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = ABZ
-		add_core_of = ABZ
-		add_claim_by = GEO
-		
-		
-		resize_array = { array = culture_index_array size = 5 value = 0 }
-		resize_array = { array = culture_value_array size = 5 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 330 }
-		set_variable = { culture_value_array^0 = 53.0 }
-		
-		set_variable = { culture_index_array^1 = 329 }
-		set_variable = { culture_value_array^1 = 18.0 }
-		
-		set_variable = { culture_index_array^2 = 331 }
-		set_variable = { culture_value_array^2 = 17.1 }
-		
-		set_variable = { culture_index_array^3 = 226 }
-		set_variable = { culture_value_array^3 = 9.1 }
-		
-		set_variable = { culture_index_array^4 = 0 }
-		set_variable = { culture_value_array^4 = 2.8 }
-		
-		set_variable = { sq_km = 8664.59 }
-		victory_points = { 11599 1 }
-		victory_points = { 11647 1 }
+		owner = ZZZ
 	}
 	provinces={
-		11599 11617 11647 
+		11086 
 	}
-	manpower= 240705
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=rural
 }

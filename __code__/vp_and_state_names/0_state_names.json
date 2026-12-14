@@ -1,0 +1,16 @@
+{
+	"state_names": [
+		{
+			"id": 1,
+			"default_name": "Corsica",
+			"comment": "",
+			"custom_names": [
+				{
+					"controller_requirements": "TAG_using_french_names = yes",
+					"state_requirements": "",
+					"name": "Corse"
+				}
+			]
+		}
+	]
+}

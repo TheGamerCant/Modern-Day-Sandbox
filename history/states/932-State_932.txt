@@ -1,19 +1,12 @@
 state={
 	id=932
 	name="STATE_932"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = IND
-		add_core_of = IND
-		
-		
-		set_variable = { sq_km = 20912.35 }
-		victory_points = { 15718 3 }
+		owner = ZZZ
 	}
 	provinces={
-		997 10090 15718 
+		12303 12334 12383 12443 12444 12515 12556 12598 12656 12693 12700 12731 
 	}
-	manpower= 1097206
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=city
 }

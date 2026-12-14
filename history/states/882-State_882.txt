@@ -1,31 +1,12 @@
 state={
 	id=882
 	name="STATE_882"
-	history = {
-		owner = KAZ
-		add_core_of = KAZ
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 55 }
-		set_variable = { culture_value_array^0 = 61.2 }
-		
-		set_variable = { culture_index_array^1 = 228 }
-		set_variable = { culture_value_array^1 = 38.8 }
-		
-		set_variable = { sq_km = 123567 }
-		victory_points = { 7317 1 }
-		victory_points = { 10630 1 }
-		victory_points = { 15192 2 }
-		victory_points = { 15193 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		1879 4670 4685 7317 7708 10202 10235 10630 12616 15192 15193 15194 15195 15196 
+		11820 11851 11869 11874 11948 11954 11976 11987 11988 11992 12014 12030 12066 12075 12083 12095 12101 12111 12137 
 	}
-	manpower= 742475
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=rural
 }

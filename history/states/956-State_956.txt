@@ -1,22 +1,12 @@
 state={
 	id=956
 	name="STATE_956"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = TZN
-		add_core_of = TZN
-		
-		
-		set_variable = { sq_km = 166801 }
-		victory_points = { 15955 1 }
-		victory_points = { 15960 1 }
-		victory_points = { 15962 1 }
-		victory_points = { 15964 1 }
+		owner = ZZZ
 	}
 	provinces={
-		5180 12911 15955 15956 15957 15958 15959 15960 15961 15962 15963 15964 
+		12577 12610 12614 12675 12701 12739 12767 12777 12803 12827 12863 12882 12893 12907 12923 12946 12974 12986 13003 13061 13062 13084 13111 13145 13154 13164 13180 13181 13191 
 	}
-	manpower=5522313
-	buildings_max_level_factor=1
-	state_category=city
-	local_supplies=0.5
 }

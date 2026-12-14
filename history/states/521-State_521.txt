@@ -1,30 +1,12 @@
 state={
 	id=521
 	name="STATE_521"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = AUS
-		add_core_of = AUS
-		
-		
-		set_variable = { sq_km = 286942.25 }
-		victory_points = { 1454 5 }
-		victory_points = { 1472 1 }
-		victory_points = { 4481 1 }
-		victory_points = { 7481 2 }
-		victory_points = { 7522 1 }
-		victory_points = { 7535 1 }
-		victory_points = { 7564 23 }
-		victory_points = { 7651 1 }
-		victory_points = { 10430 2 }
-		victory_points = { 10445 1 }
-		victory_points = { 12308 1 }
-		victory_points = { 12451 1 }
+		owner = ZZZ
 	}
-	provinces = {
-		1454 1472 1570 4481 4502 4517 4530 4546 5227 7481 7522 7535 7564 7592 7651 7666 8200 10430 10445 12308 12311 12326 12451
+	provinces={
+		7289 7290 7404 7495 7541 
 	}
-	manpower=3614202
-	buildings_max_level_factor=1
-	state_category=town
-	local_supplies=0.5
 }

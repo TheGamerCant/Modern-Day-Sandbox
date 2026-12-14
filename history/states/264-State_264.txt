@@ -1,38 +1,12 @@
 state={
 	id=264
 	name="STATE_264"
-	history = {
-		owner = SOV
-		add_core_of = SOV
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 220 }
-		set_variable = { culture_value_array^0 = 78.5 }
-		
-		set_variable = { culture_index_array^1 = 218 }
-		set_variable = { culture_value_array^1 = 21.5 }
-		
-		set_variable = { sq_km = 43427 }
-		
-		buildings = {
-			air_base = 10
-		}
-		victory_points = { 6283 1 }
-		victory_points = { 6290 1 }
-		victory_points = { 9302 1 }
-		victory_points = { 14234 5 }
-		victory_points = { 14236 2 }
-		victory_points = { 14237 5 }
-		victory_points = { 14238 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		301 350 366 401 3259 3290 3327 3358 3391 6283 6290 9235 9282 9302 9348 9378 9395 11217 11236 11268 11282 11330 14234 14235 14236 14237 14238 
+		3701 3720 3752 3836 3855 3869 3887 3922 3974 3993 4001 4019 4052 4065 4096 4146 4160 4161 4227 4247 4256 4271 4325 4403 4404 4435 4436 4463 4485 4486 4534 4551 4615 
 	}
-	manpower=6860074
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
 }

@@ -1,20 +1,12 @@
 state={
 	id=910
 	name="STATE_910"
-	history = {
-		owner = AUS
-		add_core_of = AUS
-		
-		
-		set_variable = { sq_km = 72177 }
-		victory_points = { 15422 1 }
-		victory_points = { 15432 1 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		15422 15423 15424 15425 15426 15427 15428 15429 15430 15431 15432 15433 15434 15435 15436 15437 15438 
+		12058 12115 12231 12249 12285 12294 12318 12347 12365 12366 12390 
 	}
-	manpower=47568
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

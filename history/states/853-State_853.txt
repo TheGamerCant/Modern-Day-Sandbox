@@ -1,35 +1,12 @@
 state={
 	id=853
 	name="STATE_853"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = USA
-		add_core_of = USA
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 241 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 120285.46 }
-		
-		buildings = {
-			air_base = 10
-		}
-		victory_points = { 4727 1 }
-		victory_points = { 7986 1 }
-		victory_points = { 9814 5 }
-		victory_points = { 13375 2 }
-		victory_points = { 13376 37 }
-		victory_points = { 13378 250 }
-		victory_points = { 13381 42 }
+		owner = ZZZ
 	}
 	provinces={
-		823 1562 4657 4727 7517 7986 9814 9855 10387 10483 11757 11795 11859 12303 12374 13375 13376 13377 13378 13379 13380 13381 13382 14458 
+		11427 11477 11527 11582 11693 11729 11743 11744 11799 11819 11843 
 	}
-	manpower=19979834
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.500
 }

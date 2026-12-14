@@ -1,28 +1,12 @@
 state={
-	id = 872
+	id=872
 	name="STATE_872"
-	history = {
-		owner = SOS
-		add_core_of = SOS
-		add_claim_by = GEO
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 300 }
-		set_variable = { culture_value_array^0 = 92.3 }
-		
-		set_variable = { culture_index_array^1 = 329 }
-		set_variable = { culture_value_array^1 = 7.7 }
-		
-		set_variable = { sq_km = 3885 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
-	provinces = {
-		1530 9626 9632
+	provinces={
+		11686 
 	}
-	manpower=52980
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

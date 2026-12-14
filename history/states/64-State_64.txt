@@ -1,37 +1,12 @@
 state={
 	id=64
 	name="STATE_64"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = GER
-		add_core_of = GER
-		
-		
-		resize_array = { array = culture_index_array size = 2 value = 0 }
-		resize_array = { array = culture_value_array size = 2 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 148 }
-		set_variable = { culture_value_array^0 = 65.5 }
-		
-		set_variable = { culture_index_array^1 = 145 }
-		set_variable = { culture_value_array^1 = 34.5 }
-		
-		set_variable = { sq_km = 30545.1 }
-		
-		buildings = {
-			air_base = 10
-		}
-		victory_points = { 3499 1 }
-		victory_points = { 9496 1 }
-		victory_points = { 11219 1 }
-		victory_points = { 11415 1 }
-		victory_points = { 13884 69 }
-		victory_points = { 13889 3 }
+		owner = ZZZ
 	}
 	provinces={
-		375 478 3207 3312 3367 3499 6441 6521 9428 9496 11219 11415 11444 11505 13882 13883 13884 13885 13886 13887 13888 13889 13890 
+		824 
 	}
-	manpower= 5748145
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=megalopolis
 }

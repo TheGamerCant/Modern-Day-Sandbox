@@ -1,15 +1,12 @@
 state={
 	id=271
 	name="STATE_271"
-	history = {
-		owner = ETH
-		add_core_of = ETH
-		
-		set_variable = { sq_km = 286958 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
-	provinces={ 5010 7912 8036 10775 12856 13243 13247 13249 }
-	manpower= 32983097
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=town
+	provinces={
+		3779 3824 3890 3924 3975 3976 4002 4030 4067 4097 4114 4127 4128 4147 
+	}
 }

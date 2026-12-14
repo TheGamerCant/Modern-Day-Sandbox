@@ -1,25 +1,12 @@
 state={
-	id = 870
+	id=870
 	name="STATE_870"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = AZJ
-		add_core_of = AZJ
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 332 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 5116.80 }
-		victory_points = { 6997 2 }
+		owner = ZZZ
 	}
-	provinces = {
-		6997
+	provinces={
+		11664 
 	}
-	manpower=414225
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

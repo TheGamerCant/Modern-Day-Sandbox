@@ -1,29 +1,12 @@
 state={
 	id=369
 	name="STATE_369"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = USA
-		add_core_of = USA
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 251 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 102269 }
-		victory_points = { 4988 1 }
-		victory_points = { 10586 1 }
-		victory_points = { 12637 1 }
-		victory_points = { 13553 9 }
-		victory_points = { 13557 5 }
+		owner = ZZZ
 	}
 	provinces={
-		1445 1582 4402 4452 4988 6696 6974 7547 9727 10586 10727 12568 12637 12709 13553 13554 13555 13557 13559 
+		5210 5211 5237 5348 
 	}
-	manpower= 4339367
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=city
 }

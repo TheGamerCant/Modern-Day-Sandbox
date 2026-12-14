@@ -1,18 +1,12 @@
 state={
 	id=185
 	name="STATE_185"
-	history = {
-		owner = USA
-		add_core_of = USA
-		add_claim_by = CUB
-		
-		set_variable = { sq_km = 56.8 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		15371 
+		2578 2690 2717 2718 2768 2873 2911 2912 2947 3078 3093 3117 3193 3245 
 	}
-	manpower=80
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
 }

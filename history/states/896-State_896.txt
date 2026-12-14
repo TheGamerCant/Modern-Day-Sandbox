@@ -1,25 +1,12 @@
 state={
 	id=896
 	name="STATE_896"
-	history = {
-		owner = ALG
-		add_core_of = ALG
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 327 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 94048.8 }
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZZZ
 	}
 	provinces={
-		12711 
+		11937 11960 12013 12029 12074 12148 12165 12227 12258 12264 12280 12320 12387 12409 12424 12511 
 	}
-	manpower=700
-	buildings_max_level_factor=1
-	state_category=pastoral
-	local_supplies=0.5
-	impassable = yes
-	force_link_ownership_to = 514s
 }

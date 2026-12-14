@@ -1,29 +1,12 @@
 state={
 	id=878
 	name="STATE_878"
+	manpower=1000
+	state_category=rural
 	history={
-		owner = NWY
-		add_core_of = NWY
-		
-		
-		resize_array = { array = culture_index_array size = 1 value = 0 }
-		resize_array = { array = culture_value_array size = 1 value = 0 }
-		
-		set_variable = { culture_index_array^0 = 287 }
-		set_variable = { culture_value_array^0 = 100.0 }
-		
-		set_variable = { sq_km = 45762 }
-		victory_points = { 22 1 }
-		victory_points = { 64 1 }
-		victory_points = { 9116 1 }
-		victory_points = { 11034 1 }
-		victory_points = { 11077 1 }
+		owner = ZZZ
 	}
 	provinces={
-		22 64 76 128 2995 3016 3040 6015 6092 9042 9064 9089 9116 9128 9191 11034 11063 11077 11104 11169 
+		11763 
 	}
-	manpower= 76664
-	buildings_max_level_factor=1.000
-	local_supplies = 0.5		#One unit of local_supplies is equal to 0.2 units of supply. If undefined, assumed to be 0.
-	state_category=pastoral
 }

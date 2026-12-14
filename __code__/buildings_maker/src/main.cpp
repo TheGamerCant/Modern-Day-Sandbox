@@ -983,6 +983,142 @@ UnsignedInteger32 PushOffshore(
     return offshore;
 }
 
+// ----Coastal (non port) buildings----
+// Types flagged only_costal that are not ports (coastal bunkers, dockyards, naval
+// supply hubs, naval headquarters...) stand on the shoreline and face the sea the
+// same way ports do. Unlike ports they must NOT name a sea province in the last
+// column: only the port types carry one, every other type carries zero.
+
+// A land pixel on the shore, together with the sea pixel it touches
+struct ShoreCandidate {
+    UnsignedInteger32 landPixel = 0;
+    UnsignedInteger32 seaPixel = 0;
+    UnsignedInteger16 seaProvince = 0;
+    UnsignedInteger32 openness = 0;
+};
+
+// How much sea lies around a sea pixel. Used the same way as for ports: the more open
+// water in front of a model, the less it clips through land in a narrow inlet
+UnsignedInteger32 SeaOpenness(const PixelMap& pixelMap, const Vector<Province>& provincesVector, const UnsignedInteger32 seaPixel) {
+    const SignedInteger32 seaX = static_cast<SignedInteger32>(seaPixel % pixelMap.width);
+    const SignedInteger32 seaY = static_cast<SignedInteger32>(seaPixel / pixelMap.width);
+
+    UnsignedInteger32 openness = 0;
+    for (SignedInteger32 dy = -4; dy <= 4; dy++) {
+        const SignedInteger32 sampleY = seaY + dy;
+        if (sampleY < 0 || sampleY >= static_cast<SignedInteger32>(pixelMap.height)) { continue; }
+
+        for (SignedInteger32 dx = -4; dx <= 4; dx++) {
+            SignedInteger32 sampleX = seaX + dx;
+            while (sampleX < 0) { sampleX += pixelMap.width; }
+            while (sampleX >= static_cast<SignedInteger32>(pixelMap.width)) { sampleX -= pixelMap.width; }
+
+            const UnsignedInteger32 sample = static_cast<UnsignedInteger32>(sampleY) * pixelMap.width + static_cast<UnsignedInteger32>(sampleX);
+            if (provincesVector[pixelMap.provinceIdMap[sample]].type == Sea) { openness++; }
+        }
+    }
+
+    return openness;
+}
+
+// Every shore pixel of a land province: those with a sea pixel as a 4-neighbour. Where
+// a pixel touches more than one sea pixel, the most open one is kept
+void AddShoreCandidates(
+    const PixelMap& pixelMap,
+    const Vector<Province>& provincesVector,
+    const UnsignedInteger16 provinceIndex,
+    Vector<ShoreCandidate>& candidates
+) {
+    const Province& province = provincesVector[provinceIndex];
+    if (province.type != Land || !province.isCoastal) { return; }
+
+    for (const auto& pixel : province.pixelIndexes) {
+        const SizeT x = pixel % pixelMap.width;
+        const SizeT y = pixel / pixelMap.width;
+
+        Boolean found = false;
+        ShoreCandidate best;
+
+        for (const auto& neighbour : GetNeighbourIndexes(pixelMap, x, y, static_cast<SignedInteger64>(pixel))) {
+            if (neighbour == -1) { continue; }
+
+            const UnsignedInteger16 neighbourProvince = pixelMap.provinceIdMap[neighbour];
+            if (provincesVector[neighbourProvince].type != Sea) { continue; }
+
+            const UnsignedInteger32 openness = SeaOpenness(pixelMap, provincesVector, static_cast<UnsignedInteger32>(neighbour));
+            if (!found || openness > best.openness) {
+                found = true;
+                best.landPixel = pixel;
+                best.seaPixel = static_cast<UnsignedInteger32>(neighbour);
+                best.seaProvince = neighbourProvince;
+                best.openness = openness;
+            }
+        }
+
+        if (found) { candidates.push_back(best); }
+    }
+}
+
+// Minimum gaps (in pixels) to every model already placed in the state, tried in turn.
+// Within a tier the most open stretch of coast wins. The final zero tier only exists
+// so a province with a single shore pixel still gets its model.
+constexpr Array<SignedInteger32, 4> coastalSpacingTiers = { 4, 2, 1, 0 };
+
+// Picks the best free shore pixel out of candidates and marks it as taken in the state
+Boolean TakeShoreCandidate(
+    const PixelMap& pixelMap,
+    const Vector<ShoreCandidate>& candidates,
+    StatePlacements& placements,
+    ShoreCandidate& chosen
+) {
+    if (candidates.empty()) { return false; }
+
+    // Distance from each candidate to the nearest model already in the state
+    Vector<SignedInteger32> spread(candidates.size(), placementSpreadCap);
+    for (SizeT i = 0; i < candidates.size(); i++) {
+        for (const auto& taken : placements.taken) {
+            spread[i] = std::min(spread[i], PixelDistance(pixelMap, candidates[i].landPixel, taken));
+        }
+    }
+
+    for (const auto& minimumSpread : coastalSpacingTiers) {
+        Boolean found = false;
+        SizeT best = 0;
+
+        for (SizeT i = 0; i < candidates.size(); i++) {
+            if (spread[i] < minimumSpread) { continue; }
+
+            if (!found) { found = true; best = i; continue; }
+
+            const ShoreCandidate& c = candidates[i];
+            const ShoreCandidate& b = candidates[best];
+
+            // Most open water first, then furthest from other models, then the lowest
+            // pixel index so two runs over one map agree
+            if (c.openness != b.openness) { if (c.openness > b.openness) { best = i; } continue; }
+            if (spread[i] != spread[best]) { if (spread[i] > spread[best]) { best = i; } continue; }
+            if (c.landPixel < b.landPixel) { best = i; }
+        }
+
+        if (found) {
+            chosen = candidates[best];
+            placements.Add(pixelMap, chosen.landPixel);
+            return true;
+        }
+    }
+
+    return false;
+}
+
+// Faces a shore model out to sea, exactly as ports are faced
+Float64 RotationOutToSea(const PixelMap& pixelMap, const ShoreCandidate& site) {
+    Boolean facingFound = false;
+    Float64 rotation = RotationTowardsProvince(pixelMap, site.landPixel, site.seaProvince, portFacingRadius, facingFound);
+    if (!facingFound) { rotation = RotationFacing(pixelMap, site.landPixel, site.seaPixel); }
+
+    return rotation + quarterTurn;
+}
+
 // Scatters a state's models across the whole state, keeping each one clear of every
 // other state level model already placed there. `taken` is shared by every state
 // scoped type in the state, which is what stops two different buildings landing on
@@ -1110,6 +1246,17 @@ void WriteBuildings(
     Timestamp generateBuildingsStartTime = std::chrono::steady_clock::now();
     const Boolean runOnEveryState = statesToRunOnSet.empty();
 
+    // Ports go first, so the coastal types placed after them (bunkers, dockyards...)
+    // know where the port stands and keep clear of it. Otherwise file order is kept
+    Vector<const SpawnPoint*> orderedSpawnPoints;
+    orderedSpawnPoints.reserve(spawnPointsVector.size());
+    for (const auto& spawnPoint : spawnPointsVector) {
+        if (TypeNeedsSeaProvince(spawnPoint.name)) { orderedSpawnPoints.push_back(&spawnPoint); }
+    }
+    for (const auto& spawnPoint : spawnPointsVector) {
+        if (!TypeNeedsSeaProvince(spawnPoint.name)) { orderedSpawnPoints.push_back(&spawnPoint); }
+    }
+
     // Prepare the out file; state id - line
     Vector<std::pair<UnsignedInteger16, String>> lines;
     lines.reserve(keptLines.size() + 96000);
@@ -1140,15 +1287,60 @@ void WriteBuildings(
         StatePlacements statePlacements;
         statePlacements.Build(pixelMap, provincesVector, state.provinces);
 
-        for (const auto& spawnPoint : spawnPointsVector) {
+        for (const auto& spawnPointPointer : orderedSpawnPoints) {
+            const SpawnPoint& spawnPoint = *spawnPointPointer;
             if (spawnPoint.count <= 0) { continue; }
 
             const SizeT count = static_cast<SizeT>(spawnPoint.count);
             const Boolean needsSea = TypeNeedsSeaProvince(spawnPoint.name);
 
+            // Coastal types that are not ports sit on the shoreline facing the sea like
+            // ports do, but always write zero as their sea province
+            if (spawnPoint.onlyCoastal && !needsSea) {
+                if (!spawnPoint.provincial) {
+                    // State scoped: anywhere along the state's coastline
+                    Vector<ShoreCandidate> candidates;
+                    for (const auto& provinceIndex : state.provinces) {
+                        if (provinceIndex < provincesVector.size()) {
+                            AddShoreCandidates(pixelMap, provincesVector, provinceIndex, candidates);
+                        }
+                    }
+
+                    for (SizeT modelIndex = 0; modelIndex < count; modelIndex++) {
+                        ShoreCandidate site;
+                        if (!TakeShoreCandidate(pixelMap, candidates, statePlacements, site)) { break; }
+
+                        lines.emplace_back(state.id, FormatBuildingLine(
+                            pixelMap, state.id, spawnPoint.name, site.landPixel, RotationOutToSea(pixelMap, site), 0));
+                    }
+                }
+                else {
+                    // Province scoped: count models along each coastal province's shore
+                    for (const auto& provinceIndex : state.provinces) {
+                        if (provinceIndex >= provincesVector.size()) { continue; }
+
+                        const Province& province = provincesVector[provinceIndex];
+                        if (province.type != Land || province.pixelIndexes.empty() || !province.isCoastal) { continue; }
+
+                        Vector<ShoreCandidate> candidates;
+                        AddShoreCandidates(pixelMap, provincesVector, provinceIndex, candidates);
+
+                        for (SizeT modelIndex = 0; modelIndex < count; modelIndex++) {
+                            ShoreCandidate site;
+                            if (!TakeShoreCandidate(pixelMap, candidates, statePlacements, site)) { break; }
+
+                            lines.emplace_back(state.id, FormatBuildingLine(
+                                pixelMap, state.id, spawnPoint.name, site.landPixel, RotationOutToSea(pixelMap, site), 0));
+                        }
+                    }
+                }
+
+                continue;
+            }
+
             // State level models scatter across the whole state rather than crowding
-            // into one province. Only the two port types name a sea province and both
-            // are province scoped, so nothing on this path needs one.
+            // into one province. Only the port types name a sea province and they are
+            // province scoped, so nothing on this path needs one.
             if (!spawnPoint.provincial) {
                 for (const auto& pixel : PickStatePlacements(pixelMap, statePlacements, spawnPoint.onlyCoastal, count)) {
                     lines.emplace_back(state.id, FormatBuildingLine(
@@ -1205,6 +1397,10 @@ void WriteBuildings(
 					
 					rotation += quarterTurn;
 
+                    // Ports are placed outside StatePlacements, so record them there
+                    // or later coastal models would land on top of them
+                    if (needsSea) { statePlacements.Add(pixelMap, pixel); }
+
                     lines.emplace_back(state.id, FormatBuildingLine(
                         pixelMap, state.id, spawnPoint.name, pixel, rotation, seaProvince));
                 }
@@ -1242,10 +1438,17 @@ void WriteBuildings(
 
     // Write the file
     String output;
-    output.reserve(lines.size() * 48);
+	const SizeT linesSize = lines.size();
+    output.reserve(linesSize * 48);
+	
+	SizeT outputIndex = 0;
     for (const auto& [stateId, line] : lines) {
+		outputIndex++;
         output += line;
-        output += "\r\n";
+		
+		if (outputIndex != linesSize) {
+			output += "\r\n";
+		}
     }
 
     std::ofstream file(buildingsFile.string(), std::ios::binary);
