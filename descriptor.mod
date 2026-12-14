@@ -9,7 +9,7 @@ tags={
 	"Technologies"
 	"Events"
 }
-name="The Disinfomation Age"
+name="The Disinfomation Age 2"
 supported_version="1.19.*"
 
 replace_path="history/states"

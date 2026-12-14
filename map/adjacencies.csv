@@ -1,0 +1,14 @@
+From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
+#7261;7167;sea;6347;-1;-1;-1;-1;;Sicily
+#1970;2021;sea;1649;-1;-1;-1;-1;;Denmark
+#1970;1846;sea;1649;-1;-1;-1;-1;;Denmark
+#1885;1895;sea;1649;-1;-1;-1;-1;;Copenhagen-Malmo
+#138;106;sea;35;-1;-1;-1;-1;;Norwegian Fjords
+#144;174;sea;101;-1;-1;-1;-1;;Arctic Russia
+#43;102;sea;44;-1;-1;-1;-1;;Arctic Russia
+#1085;1152;sea;851;-1;-1;-1;-1;;Estonian Islands
+#1116;1152;sea;851;-1;-1;-1;-1;;Estonian Islands
+-1;-1;;-1;-1;-1;-1;-1;-1 
+#Start province ID;End province ID;Adjacency type;Through province ID;Starting X position;Starting Y position;Ending X position;Ending Y position;Adjacency rule;Comment
+
+
