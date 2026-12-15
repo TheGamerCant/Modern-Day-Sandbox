@@ -4,7 +4,10 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = ZZZ
+		owner = GBR
+		add_core_of = GBR
+		add_core_of = ULS
+		add_core_of = IRE
 	}
 	provinces={
 		2068 2082 2178 2195 2196 2206 2207 2208 2239 
