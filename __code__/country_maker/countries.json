@@ -516,7 +516,7 @@
 			"green": 69,
 			"blue": 11,
 			"graphical_culture": "southamerican",
-			"capital": 645,
+			"capital": 646,
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
@@ -846,7 +846,7 @@
 			"green": 24,
 			"blue": 110,
 			"graphical_culture": "asian",
-			"capital": 582,
+			"capital": 583,
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
@@ -876,7 +876,7 @@
 			"green": 18,
 			"blue": 24,
 			"graphical_culture": "asian",
-			"capital": 814,
+			"capital": 815,
 			"ideology": "IDEOLOGY_hybrid_regime",
 			"elections_allowed": "no",
 			"localisation": {
@@ -891,7 +891,7 @@
 			"green": 80,
 			"blue": 51,
 			"graphical_culture": "asian",
-			"capital": 815,
+			"capital": 816,
 			"ideology": "IDEOLOGY_hybrid_regime",
 			"elections_allowed": "no",
 			"localisation": {
@@ -1243,6 +1243,426 @@
 				"NMA": "Macedonia",
 				"NMA_DEF": "the Former Yugoslav Republic of Macedonia",
 				"NMA_ADJ": "Macedonian"
+			}
+		},
+		{
+			"tag": "KOS",
+			"red": 28,
+			"green": 56,
+			"blue": 126,
+			"graphical_culture": "eastern_european",
+			"capital": 418,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"KOS": "Kosovo",
+				"KOS_DEF": "the Republic of Kosovo",
+				"KOS_ADJ": "Kosovar"
+			}
+		},
+		{
+			"tag": "ALB",
+			"red": 110,
+			"green": 20,
+			"blue": 20,
+			"graphical_culture": "eastern_european",
+			"capital": 431,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ALB": "Albania",
+				"ALB_DEF": "the Republic of Albania",
+				"ALB_ADJ": "Albanian"
+			}
+		},
+		{
+			"tag": "HUN",
+			"red": 204,
+			"green": 100,
+			"blue": 35,
+			"graphical_culture": "eastern_european",
+			"capital": 305,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"HUN": "Hungary",
+				"HUN_DEF": "Hungary",
+				"HUN_ADJ": "Hungarian"
+			}
+		},
+		{
+			"tag": "ROM",
+			"red": 190,
+			"green": 161,
+			"blue": 27,
+			"graphical_culture": "eastern_european",
+			"capital": 370,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ROM": "Romania",
+				"ROM_DEF": "Romania",
+				"ROM_ADJ": "Romanian"
+			}
+		},
+		{
+			"tag": "MOL",
+			"red": 213,
+			"green": 167,
+			"blue": 90,
+			"graphical_culture": "eastern_european",
+			"capital": 309,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MOL": "Moldova",
+				"MOL_DEF": "the Republic of Moldova",
+				"MOL_ADJ": "Moldovan"
+			}
+		},
+		{
+			"tag": "TRZ",
+			"red": 162,
+			"green": 6,
+			"blue": 9,
+			"graphical_culture": "eastern_european",
+			"capital": 317,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"TRZ": "Transnistria",
+				"TRZ_DEF": "the Pridnestrovian Moldavian Republic",
+				"TRZ_ADJ": "Transnistrian"
+			}
+		},
+		{
+			"tag": "GGZ",
+			"red": 5,
+			"green": 50,
+			"blue": 100,
+			"graphical_culture": "eastern_european",
+			"capital": 360,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"GGZ": "Gagauzia",
+				"GGZ_DEF": "the Gagauz Republic",
+				"GGZ_ADJ": "Gagauz"
+			}
+		},
+		{
+			"tag": "BUL",
+			"red": 16,
+			"green": 134,
+			"blue": 80,
+			"graphical_culture": "eastern_european",
+			"capital": 393,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BUL": "Bulgaria",
+				"BUL_DEF": "the Republic of Bulgaria",
+				"BUL_ADJ": "Bulgarian"
+			}
+		},
+		{
+			"tag": "GRE",
+			"red": 9,
+			"green": 145,
+			"blue": 184,
+			"graphical_culture": "eastern_european",
+			"capital": 520,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GRE": "Greece",
+				"GRE_DEF": "the Hellenic Republic",
+				"GRE_ADJ": "Greek"
+			}
+		},
+		{
+			"tag": "MLT",
+			"red": 211,
+			"green": 37,
+			"blue": 14,
+			"graphical_culture": "western_european",
+			"capital": 563,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MLT": "Malta",
+				"MLT_DEF": "the Republic of Malta",
+				"MLT_ADJ": "Maltese"
+			}
+		},
+		{
+			"tag": "CYP",
+			"red": 225,
+			"green": 207,
+			"blue": 202,
+			"graphical_culture": "eastern_european",
+			"capital": 589,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CYP": "Cyprus",
+				"CYP_DEF": "the Republic of Cyprus",
+				"CYP_ADJ": "Cypriot"
+			}
+		},
+		{
+			"tag": "NCP",
+			"red": 178,
+			"green": 36,
+			"blue": 22,
+			"graphical_culture": "eastern_european",
+			"capital": 574,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "no",
+			"localisation": {
+				"NCP": "Northern Cyprus",
+				"NCP_DEF": "the Turkish Republic of Northern Cyprus",
+				"NCP_ADJ": "Turkish Cypriot"
+			}
+		},
+		{
+			"tag": "TUR",
+			"red": 143,
+			"green": 100,
+			"blue": 58,
+			"graphical_culture": "eastern_european",
+			"capital": 463,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TUR": "Turkey",
+				"TUR_DEF": "the Republic of Türkiye",
+				"TUR_ADJ": "Turkish"
+			}
+		},
+		{
+			"tag": "SYR",
+			"red": 96,
+			"green": 8,
+			"blue": 15,
+			"graphical_culture": "middle_eastern",
+			"capital": 616,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SYR": "Syria",
+				"SYR_DEF": "the Syrian Arab Republic",
+				"SYR_ADJ": "Syrian"
+			}
+		},
+		{
+			"tag": "IRQ",
+			"red": 158,
+			"green": 97,
+			"blue": 79,
+			"graphical_culture": "middle_eastern",
+			"capital": 627,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"IRQ": "Iraq",
+				"IRQ_DEF": "the Republic of Iraq",
+				"IRQ_ADJ": "Iraqi"
+			}
+		},
+		{
+			"tag": "KSA",
+			"red": 0,
+			"green": 71,
+			"blue": 30,
+			"graphical_culture": "middle_eastern",
+			"capital": 750,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"KSA": "Saudi Arabia",
+				"KSA_DEF": "the Kingdom of Saudi Arabia",
+				"KSA_ADJ": "Saudi"
+			}
+		},
+		{
+			"tag": "YEM",
+			"red": 153,
+			"green": 81,
+			"blue": 33,
+			"graphical_culture": "middle_eastern",
+			"capital": 886,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"YEM": "Yemen",
+				"YEM_DEF": "the Republic of Yemen",
+				"YEM_ADJ": "Yemeni"
+			}
+		},
+		{
+			"tag": "KAZ",
+			"red": 12,
+			"green": 143,
+			"blue": 160,
+			"graphical_culture": "asian",
+			"capital": 182,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "no",
+			"localisation": {
+				"KAZ": "Kazakhstan",
+				"KAZ_DEF": "the Republic of Kazakhstan",
+				"KAZ_ADJ": "Kazakh"
+			}
+		},
+		{
+			"tag": "KYR",
+			"red": 170,
+			"green": 19,
+			"blue": 28,
+			"graphical_culture": "asian",
+			"capital": 417,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "no",
+			"localisation": {
+				"KYR": "Kyrgyzstan",
+				"KYR_DEF": "the Kyrgyz Republic",
+				"KYR_ADJ": "Kyrgyz"
+			}
+		},
+		{
+			"tag": "TMS",
+			"red": 45,
+			"green": 70,
+			"blue": 5,
+			"graphical_culture": "asian",
+			"capital": 477,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"TMS": "Turkmenistan",
+				"TMS_DEF": "Turkmenistan",
+				"TMS_ADJ": "Turkmen"
+			}
+		},
+		{
+			"tag": "UZB",
+			"red": 17,
+			"green": 50,
+			"blue": 113,
+			"graphical_culture": "asian",
+			"capital": 436,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"UZB": "Uzbekistan",
+				"UZB_DEF": "the Republic of Uzbekistan",
+				"UZB_ADJ": "Uzbek"
+			}
+		},
+		{
+			"tag": "TAJ",
+			"red": 74,
+			"green": 120,
+			"blue": 22,
+			"graphical_culture": "asian",
+			"capital": 491,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"TAJ": "Tajikistan",
+				"TAJ_DEF": "the Republic of Tajikistan",
+				"TAJ_ADJ": "Tajik"
+			}
+		},
+		{
+			"tag": "MON",
+			"red": 120,
+			"green": 28,
+			"blue": 83,
+			"graphical_culture": "asian",
+			"capital": 242,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MON": "Mongolia",
+				"MON_DEF": "Mongolia",
+				"MON_ADJ": "Mongolian"
+			}
+		},
+		{
+			"tag": "IND",
+			"red": 217,
+			"green": 128,
+			"blue": 47,
+			"graphical_culture": "asian",
+			"capital": 734,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"IND": "India",
+				"IND_DEF": "the Republic of India",
+				"IND_ADJ": "Indian"
+			}
+		},
+		{
+			"tag": "PAK",
+			"red": 0,
+			"green": 61,
+			"blue": 19,
+			"graphical_culture": "asian",
+			"capital": 623,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PAK": "Pakistan",
+				"PAK_DEF": "the Islamic Republic of Pakistan",
+				"PAK_ADJ": "Pakistani"
+			}
+		},
+		{
+			"tag": "BUR",
+			"red": 139,
+			"green": 39,
+			"blue": 97,
+			"graphical_culture": "asian",
+			"capital": 840,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BUR": "Myanmar",
+				"BUR_DEF": "the Republic of the Union of Myanmar",
+				"BUR_ADJ": "Burmese"
+			}
+		},
+		{
+			"tag": "BRA",
+			"red": 76,
+			"green": 119,
+			"blue": 68,
+			"graphical_culture": "southamerican",
+			"capital": 1060,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BRA": "Brazil",
+				"BRA_DEF": "the Federative Republic of Brazil",
+				"BRA_ADJ": "Brazilian"
+			}
+		},
+		{
+			"tag": "ARG",
+			"red": 138,
+			"green": 145,
+			"blue": 194,
+			"graphical_culture": "southamerican",
+			"capital": 1174,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ARG": "Argentina",
+				"ARG_DEF": "the Argentine Republic",
+				"ARG_ADJ": "Argentine"
 			}
 		}
 	]
