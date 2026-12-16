@@ -96,6 +96,26 @@ POL = {
 	color = rgb { 164 58 58 }
 	color_ui = rgb { 164 58 58 }
 }
+ROK = {
+	color = rgb { 48 102 183 }
+	color_ui = rgb { 48 102 183 }
+}
+DPK = {
+	color = rgb { 109 5 10 }
+	color_ui = rgb { 109 5 10 }
+}
+JAP = {
+	color = rgb { 209 176 162 }
+	color_ui = rgb { 209 176 162 }
+}
+VIE = {
+	color = rgb { 218 37 29 }
+	color_ui = rgb { 218 37 29 }
+}
+ROC = {
+	color = rgb { 19 41 108 }
+	color_ui = rgb { 19 41 108 }
+}
 PRC = {
 	color = rgb { 155 16 22 }
 	color_ui = rgb { 155 16 22 }
@@ -115,6 +135,18 @@ HKG = {
 MCU = {
 	color = rgb { 8 80 51 }
 	color_ui = rgb { 8 80 51 }
+}
+THA = {
+	color = rgb { 144 156 132 }
+	color_ui = rgb { 144 156 132 }
+}
+PHI = {
+	color = rgb { 133 119 157 }
+	color_ui = rgb { 133 119 157 }
+}
+INS = {
+	color = rgb { 16 60 137 }
+	color_ui = rgb { 16 60 137 }
 }
 EST = {
 	color = rgb { 4 111 143 }
@@ -319,4 +351,108 @@ BRA = {
 ARG = {
 	color = rgb { 138 145 194 }
 	color_ui = rgb { 138 145 194 }
+}
+PRU = {
+	color = rgb { 154 50 50 }
+	color_ui = rgb { 154 50 50 }
+}
+URG = {
+	color = rgb { 22 145 120 }
+	color_ui = rgb { 22 145 120 }
+}
+VEN = {
+	color = rgb { 191 125 88 }
+	color_ui = rgb { 191 125 88 }
+}
+ECU = {
+	color = rgb { 255 255 158 }
+	color_ui = rgb { 255 255 158 }
+}
+CHL = {
+	color = rgb { 2 77 112 }
+	color_ui = rgb { 2 77 112 }
+}
+COL = {
+	color = rgb { 232 183 12 }
+	color_ui = rgb { 232 183 12 }
+}
+BOL = {
+	color = rgb { 145 128 149 }
+	color_ui = rgb { 145 128 149 }
+}
+PAN = {
+	color = rgb { 122 153 204 }
+	color_ui = rgb { 122 153 204 }
+}
+AFG = {
+	color = rgb { 74 133 137 }
+	color_ui = rgb { 74 133 137 }
+}
+IRN = {
+	color = rgb { 67 93 83 }
+	color_ui = rgb { 67 93 83 }
+}
+ALG = {
+	color = rgb { 75 148 62 }
+	color_ui = rgb { 75 148 62 }
+}
+MOR = {
+	color = rgb { 76 23 12 }
+	color_ui = rgb { 76 23 12 }
+}
+TUN = {
+	color = rgb { 120 0 6 }
+	color_ui = rgb { 120 0 6 }
+}
+LBA = {
+	color = rgb { 0 106 52 }
+	color_ui = rgb { 0 106 52 }
+}
+EGY = {
+	color = rgb { 215 202 22 }
+	color_ui = rgb { 215 202 22 }
+}
+DRC = {
+	color = rgb { 0 99 198 }
+	color_ui = rgb { 0 99 198 }
+}
+TZN = {
+	color = rgb { 46 168 148 }
+	color_ui = rgb { 46 168 148 }
+}
+KEN = {
+	color = rgb { 84 5 0 }
+	color_ui = rgb { 84 5 0 }
+}
+NMB = {
+	color = rgb { 0 47 108 }
+	color_ui = rgb { 0 47 108 }
+}
+RSA = {
+	color = rgb { 183 116 0 }
+	color_ui = rgb { 183 116 0 }
+}
+ANG = {
+	color = rgb { 107 31 38 }
+	color_ui = rgb { 107 31 38 }
+}
+ETH = {
+	color = rgb { 107 31 38 }
+	color_ui = rgb { 107 31 38 }
+}
+SUD = {
+	color = rgb { 169 93 42 }
+	color_ui = rgb { 169 93 42 }
+}
+SSD = {
+	color = rgb { 7 36 126 }
+	color_ui = rgb { 7 36 126 }
+}
+MLI = {
+	color = rgb { 154 74 54 }
+	color_ui = rgb { 154 74 54 }
+}
+NGA = {
+	color = rgb { 154 74 54 }
+	color_ui = rgb { 154 74 54 }
 }

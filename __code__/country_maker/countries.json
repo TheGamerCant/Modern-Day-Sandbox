@@ -826,6 +826,81 @@
 			}
 		},
 		{
+			"tag": "ROK",
+			"red": 48,
+			"green": 102,
+			"blue": 183,
+			"graphical_culture": "asian",
+			"capital": 524,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ROK": "South Korea",
+				"ROK_DEF": "the Republic of Korea",
+				"ROK_ADJ": "South Korean"
+			}
+		},
+		{
+			"tag": "DPK",
+			"red": 109,
+			"green": 5,
+			"blue": 10,
+			"graphical_culture": "asian",
+			"capital": 447,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"DPK": "North Korea",
+				"DPK_DEF": "the Democratic People's Republic of Korea",
+				"DPK_ADJ": "North Korean"
+			}
+		},
+		{
+			"tag": "JAP",
+			"red": 209,
+			"green": 176,
+			"blue": 162,
+			"graphical_culture": "asian",
+			"capital": 560,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"JAP": "North Korea",
+				"JAP_DEF": "the Democratic People's Republic of Korea",
+				"JAP_ADJ": "North Korean"
+			}
+		},
+		{
+			"tag": "VIE",
+			"red": 218,
+			"green": 37,
+			"blue": 29,
+			"graphical_culture": "asian",
+			"capital": 821,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"VIE": "Vietnam",
+				"VIE_DEF": "the Socialist Republic of Viet Nan",
+				"VIE_ADJ": "Vietnamese"
+			}
+		},
+		{
+			"tag": "ROC",
+			"red": 19,
+			"green": 41,
+			"blue": 108,
+			"graphical_culture": "asian",
+			"capital": 779,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ROC": "Taiwan",
+				"ROC_DEF": "the Republic of China",
+				"ROC_ADJ": "Taiwanese"
+			}
+		},
+		{
 			"tag": "PRC",
 			"red": 155,
 			"green": 16,
@@ -898,6 +973,51 @@
 				"MCU": "Macau",
 				"MCU_DEF": "the Macao Special Administrative Region",
 				"MCU_ADJ": "Macau"
+			}
+		},
+		{
+			"tag": "THA",
+			"red": 144,
+			"green": 156,
+			"blue": 132,
+			"graphical_culture": "asian",
+			"capital": 903,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"THA": "Thailand",
+				"THA_DEF": "the Kingdom of Thailand",
+				"THA_ADJ": "Thai"
+			}
+		},
+		{
+			"tag": "PHI",
+			"red": 133,
+			"green": 119,
+			"blue": 157,
+			"graphical_culture": "asian",
+			"capital": 883,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PHI": "Philippines",
+				"PHI_DEF": "the Republic of the Philippines",
+				"PHI_ADJ": "Filipino"
+			}
+		},
+		{
+			"tag": "INS",
+			"red": 16,
+			"green": 60,
+			"blue": 137,
+			"graphical_culture": "asian",
+			"capital": 1093,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"INS": "Indonesia",
+				"INS_DEF": "the Republic of Indonesia",
+				"INS_ADJ": "Indonesian"
 			}
 		},
 		{
@@ -1663,6 +1783,396 @@
 				"ARG": "Argentina",
 				"ARG_DEF": "the Argentine Republic",
 				"ARG_ADJ": "Argentine"
+			}
+		},
+		{
+			"tag": "PRU",
+			"red": 154,
+			"green": 50,
+			"blue": 50,
+			"graphical_culture": "southamerican",
+			"capital": 1019,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PRU": "Peru",
+				"PRU_DEF": "the Republic of Peru",
+				"PRU_ADJ": "Peruvian"
+			}
+		},
+		{
+			"tag": "URG",
+			"red": 22,
+			"green": 145,
+			"blue": 120,
+			"graphical_culture": "southamerican",
+			"capital": 1157,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"URG": "Uruguay",
+				"URG_DEF": "the Oriental Republic of Uruguay",
+				"URG_ADJ": "Uruguayan"
+			}
+		},
+		{
+			"tag": "VEN",
+			"red": 191,
+			"green": 125,
+			"blue": 88,
+			"graphical_culture": "southamerican",
+			"capital": 794,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"VEN": "Venezuela",
+				"VEN_DEF": "the Bolivarian Republic of Venezuela",
+				"VEN_ADJ": "Venezuelan"
+			}
+		},
+		{
+			"tag": "ECU",
+			"red": 255,
+			"green": 255,
+			"blue": 158,
+			"graphical_culture": "southamerican",
+			"capital": 899,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ECU": "Ecuador",
+				"ECU_DEF": "the Republic of Ecuador",
+				"ECU_ADJ": "Ecuadorian"
+			}
+		},
+		{
+			"tag": "CHL",
+			"red": 2,
+			"green": 77,
+			"blue": 112,
+			"graphical_culture": "southamerican",
+			"capital": 1171,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CHL": "Chile",
+				"CHL_DEF": "the Chilean Republic",
+				"CHL_ADJ": "Chilean"
+			}
+		},
+		{
+			"tag": "COL",
+			"red": 232,
+			"green": 183,
+			"blue": 12,
+			"graphical_culture": "southamerican",
+			"capital": 855,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"COL": "Colombia",
+				"COL_DEF": "the Republic of Colombia",
+				"COL_ADJ": "Colombian"
+			}
+		},
+		{
+			"tag": "BOL",
+			"red": 145,
+			"green": 128,
+			"blue": 149,
+			"graphical_culture": "southamerican",
+			"capital": 1080,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BOL": "Bolivia",
+				"BOL_DEF": "the Plurinational State of Bolivia",
+				"BOL_ADJ": "Bolivian"
+			}
+		},
+		{
+			"tag": "PAN",
+			"red": 122,
+			"green": 153,
+			"blue": 204,
+			"graphical_culture": "southamerican",
+			"capital": 811,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PAN": "Panama",
+				"PAN_DEF": "the Republic of Panama",
+				"PAN_ADJ": "Panamanian"
+			}
+		},
+		{
+			"tag": "AFG",
+			"red": 74,
+			"green": 133,
+			"blue": 137,
+			"graphical_culture": "middle_eastern",
+			"capital": 599,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"AFG": "Afghanistan",
+				"AFG_DEF": "the Islamic Republic of Afghanistan",
+				"AFG_ADJ": "Afghan"
+			}
+		},
+		{
+			"tag": "IRN",
+			"red": 67,
+			"green": 93,
+			"blue": 83,
+			"graphical_culture": "middle_eastern",
+			"capital": 564,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"IRN": "Iran",
+				"IRN_DEF": "the Islamic Republic of Iran",
+				"IRN_ADJ": "Iranian"
+			}
+		},
+		{
+			"tag": "ALG",
+			"red": 75,
+			"green": 148,
+			"blue": 62,
+			"graphical_culture": "middle_eastern",
+			"capital": 543,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ALG": "Algeria",
+				"ALG_DEF": "the People's Democratic Republic of Algeria",
+				"ALG_ADJ": "Algerian"
+			}
+		},
+		{
+			"tag": "MOR",
+			"red": 76,
+			"green": 23,
+			"blue": 12,
+			"graphical_culture": "middle_eastern",
+			"capital": 598,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MOR": "Morocco",
+				"MOR_DEF": "the Kingdom of Morocco",
+				"MOR_ADJ": "Moroccan"
+			}
+		},
+		{
+			"tag": "TUN",
+			"red": 120,
+			"green": 0,
+			"blue": 6,
+			"graphical_culture": "middle_eastern",
+			"capital": 531,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"TUN": "Tunisia",
+				"TUN_DEF": "the Republic of Tunisia",
+				"TUN_ADJ": "Tunisian"
+			}
+		},
+		{
+			"tag": "LBA",
+			"red": 0,
+			"green": 106,
+			"blue": 52,
+			"graphical_culture": "middle_eastern",
+			"capital": 643,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"LBA": "Libya",
+				"LBA_DEF": "the Great Socialist People's Libyan Arab Jamahiriya",
+				"LBA_ADJ": "Libyan"
+			}
+		},
+		{
+			"tag": "EGY",
+			"red": 215,
+			"green": 202,
+			"blue": 22,
+			"graphical_culture": "middle_eastern",
+			"capital": 703,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"EGY": "Egypt",
+				"EGY_DEF": "the Arab Republic of Egypt",
+				"EGY_ADJ": "Egyptian"
+			}
+		},
+		{
+			"tag": "DRC",
+			"red": 0,
+			"green": 99,
+			"blue": 198,
+			"graphical_culture": "african",
+			"capital": 1070,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"DRC": "Democratic Republic of the Congo",
+				"DRC_DEF": "the Democratic Republic of the Congo",
+				"DRC_ADJ": "Congolese"
+			}
+		},
+		{
+			"tag": "TZN",
+			"red": 46,
+			"green": 168,
+			"blue": 148,
+			"graphical_culture": "african",
+			"capital": 546,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TZN": "Tanzania",
+				"TZN_DEF": "the United Republic of Tanzania",
+				"TZN_ADJ": "Tanzanian"
+			}
+		},
+		{
+			"tag": "KEN",
+			"red": 84,
+			"green": 5,
+			"blue": 0,
+			"graphical_culture": "african",
+			"capital": 1042,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"KEN": "Kenya",
+				"KEN_DEF": "the Republic of Kenya",
+				"KEN_ADJ": "Keyan"
+			}
+		},
+		{
+			"tag": "NMB",
+			"red": 0,
+			"green": 47,
+			"blue": 108,
+			"graphical_culture": "african",
+			"capital": 1179,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NMB": "Namibia",
+				"NMB_DEF": "the Republic of Namibia",
+				"NMB_ADJ": "Namibian"
+			}
+		},
+		{
+			"tag": "RSA",
+			"red": 183,
+			"green": 116,
+			"blue": 0,
+			"graphical_culture": "african",
+			"capital": 1206,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"RSA": "South Africa",
+				"RSA_DEF": "the Republic of South Africa",
+				"RSA_ADJ": "South African"
+			}
+		},
+		{
+			"tag": "ANG",
+			"red": 107,
+			"green": 31,
+			"blue": 38,
+			"graphical_culture": "african",
+			"capital": 1092,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ANG": "Angola",
+				"ANG_DEF": "the Republic of Angola",
+				"ANG_ADJ": "Angolan"
+			}
+		},
+		{
+			"tag": "ETH",
+			"red": 107,
+			"green": 31,
+			"blue": 38,
+			"graphical_culture": "african",
+			"capital": 958,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ETH": "Ethiopia",
+				"ETH_DEF": "the Federal Democratic Republic of Ethiopia",
+				"ETH_ADJ": "Ethiopian"
+			}
+		},
+		{
+			"tag": "SUD",
+			"red": 169,
+			"green": 93,
+			"blue": 42,
+			"graphical_culture": "african",
+			"capital": 881,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SUD": "Sudan",
+				"SUD_DEF": "the Republic of Sudan",
+				"SUD_ADJ": "Sudanese"
+			}
+		},
+		{
+			"tag": "SSD",
+			"red": 7,
+			"green": 36,
+			"blue": 126,
+			"graphical_culture": "african",
+			"capital": 984,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SSD": "South Sudan",
+				"SSD_DEF": "the Republic of South Sudan",
+				"SSD_ADJ": "South Sudanese"
+			}
+		},
+		{
+			"tag": "MLI",
+			"red": 154,
+			"green": 74,
+			"blue": 54,
+			"graphical_culture": "african",
+			"capital": 908,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MLI": "Mali",
+				"MLI_DEF": "the Republic of Mali",
+				"MLI_ADJ": "Malian"
+			}
+		},
+		{
+			"tag": "NGA",
+			"red": 154,
+			"green": 74,
+			"blue": 54,
+			"graphical_culture": "african",
+			"capital": 947,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NGA": "Nigeria",
+				"NGA_DEF": "the Federal Republic of Nigeria",
+				"NGA_ADJ": "Nigerian"
 			}
 		}
 	]
