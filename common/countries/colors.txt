@@ -68,6 +68,34 @@ SWI = {
 	color = rgb { 142 4 4 }
 	color_ui = rgb { 142 4 4 }
 }
+NWY = {
+	color = rgb { 99 44 44 }
+	color_ui = rgb { 99 44 44 }
+}
+SWE = {
+	color = rgb { 18 62 136 }
+	color_ui = rgb { 18 62 136 }
+}
+FIN = {
+	color = rgb { 188 215 224 }
+	color_ui = rgb { 188 215 224 }
+}
+DEN = {
+	color = rgb { 123 92 74 }
+	color_ui = rgb { 123 92 74 }
+}
+ICE = {
+	color = rgb { 98 119 159 }
+	color_ui = rgb { 98 119 159 }
+}
+GER = {
+	color = rgb { 80 80 80 }
+	color_ui = rgb { 80 80 80 }
+}
+POL = {
+	color = rgb { 164 58 58 }
+	color_ui = rgb { 164 58 58 }
+}
 PRC = {
 	color = rgb { 155 16 22 }
 	color_ui = rgb { 155 16 22 }
@@ -87,4 +115,60 @@ HKG = {
 MCU = {
 	color = rgb { 8 80 51 }
 	color_ui = rgb { 8 80 51 }
+}
+EST = {
+	color = rgb { 4 111 143 }
+	color_ui = rgb { 4 111 143 }
+}
+LAT = {
+	color = rgb { 100 3 46 }
+	color_ui = rgb { 100 3 46 }
+}
+LIT = {
+	color = rgb { 141 134 4 }
+	color_ui = rgb { 141 134 4 }
+}
+CZE = {
+	color = rgb { 36 33 194 }
+	color_ui = rgb { 36 33 194 }
+}
+SVK = {
+	color = rgb { 90 90 100 }
+	color_ui = rgb { 90 90 100 }
+}
+AUS = {
+	color = rgb { 168 168 168 }
+	color_ui = rgb { 168 168 168 }
+}
+LTN = {
+	color = rgb { 34 8 144 }
+	color_ui = rgb { 34 8 144 }
+}
+MCO = {
+	color = rgb { 254 129 32 }
+	color_ui = rgb { 254 129 32 }
+}
+ADR = {
+	color = rgb { 73 122 194 }
+	color_ui = rgb { 73 122 194 }
+}
+SPA = {
+	color = rgb { 208 163 23 }
+	color_ui = rgb { 208 163 23 }
+}
+POR = {
+	color = rgb { 0 83 44 }
+	color_ui = rgb { 0 83 44 }
+}
+UKR = {
+	color = rgb { 12 36 145 }
+	color_ui = rgb { 12 36 145 }
+}
+BLR = {
+	color = rgb { 155 207 180 }
+	color_ui = rgb { 155 207 180 }
+}
+SOV = {
+	color = rgb { 4 71 11 }
+	color_ui = rgb { 4 71 11 }
 }

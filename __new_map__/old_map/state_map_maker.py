@@ -24,7 +24,7 @@ import cv2
 import numpy as np
 
 MOD_DIRECTORY: Path = Path.cwd()
-MOD_DIRECTORY = MOD_DIRECTORY.parents[0]
+MOD_DIRECTORY = MOD_DIRECTORY.parents[1]
 
 # Tunable label appearance.
 MIN_BLOB_AREA_PX = 4
@@ -345,7 +345,7 @@ def main() -> None:
 
     labeled_image = label_states(state_colour_image, state_ids_img)
 
-    out_path = Path.cwd() / "statemap.png"
+    out_path = Path.cwd() / "statemap-new.png"
     cv2.imwrite(str(out_path), labeled_image)
 
     print(f"Wrote labeled state map to {out_path}")

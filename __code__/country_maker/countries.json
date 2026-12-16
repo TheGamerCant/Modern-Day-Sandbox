@@ -471,7 +471,7 @@
 			"green": 0,
 			"blue": 0,
 			"graphical_culture": "western_european",
-			"capital": 995,
+			"capital": 1216,
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
@@ -721,6 +721,111 @@
 			}
 		},
 		{
+			"tag": "NWY",
+			"red": 99,
+			"green": 44,
+			"blue": 44,
+			"graphical_culture": "western_european",
+			"capital": 65,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NWY": "Norway",
+				"NWY_DEF": "the Kingdom of Norway",
+				"NWY_ADJ": "Norwegian"
+			}
+		},
+		{
+			"tag": "SWE",
+			"red": 18,
+			"green": 62,
+			"blue": 136,
+			"graphical_culture": "western_european",
+			"capital": 68,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SWE": "Sweden",
+				"SWE_DEF": "the Kingdom of Sweden",
+				"SWE_ADJ": "Swedish"
+			}
+		},
+		{
+			"tag": "FIN",
+			"red": 188,
+			"green": 215,
+			"blue": 224,
+			"graphical_culture": "western_european",
+			"capital": 66,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"FIN": "Finland",
+				"FIN_DEF": "the Republic of Finland",
+				"FIN_ADJ": "Finnish"
+			}
+		},
+		{
+			"tag": "DEN",
+			"red": 123,
+			"green": 92,
+			"blue": 74,
+			"graphical_culture": "western_european",
+			"capital": 127,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"DEN": "Denmark",
+				"DEN_DEF": "the Kingdom of Denmark",
+				"DEN_ADJ": "Danish"
+			}
+		},
+		{
+			"tag": "ICE",
+			"red": 98,
+			"green": 119,
+			"blue": 159,
+			"graphical_culture": "western_european",
+			"capital": 31,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ICE": "Iceland",
+				"ICE_DEF": "Iceland",
+				"ICE_ADJ": "Icelandic"
+			}
+		},
+		{
+			"tag": "GER",
+			"red": 80,
+			"green": 80,
+			"blue": 80,
+			"graphical_culture": "western_european",
+			"capital": 191,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GER": "Germany",
+				"GER_DEF": "the Federal Republic of Germany",
+				"GER_ADJ": "German"
+			}
+		},
+		{
+			"tag": "POL",
+			"red": 164,
+			"green": 58,
+			"blue": 58,
+			"graphical_culture": "eastern_european",
+			"capital": 193,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"POL": "Poland",
+				"POL_DEF": "the Republic of Poland",
+				"POL_ADJ": "Polish"
+			}
+		},
+		{
 			"tag": "PRC",
 			"red": 155,
 			"green": 16,
@@ -793,6 +898,216 @@
 				"MCU": "Macau",
 				"MCU_DEF": "the Macao Special Administrative Region",
 				"MCU_ADJ": "Macau"
+			}
+		},
+		{
+			"tag": "EST",
+			"red": 4,
+			"green": 111,
+			"blue": 143,
+			"graphical_culture": "eastern_european",
+			"capital": 71,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"EST": "Estonia",
+				"EST_DEF": "the Republic of Estonia",
+				"EST_ADJ": "Estonian"
+			}
+		},
+		{
+			"tag": "LAT",
+			"red": 100,
+			"green": 3,
+			"blue": 46,
+			"graphical_culture": "eastern_european",
+			"capital": 94,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"LAT": "Latvia",
+				"LAT_DEF": "the Republic of Latvia",
+				"LAT_ADJ": "Latvian"
+			}
+		},
+		{
+			"tag": "LIT",
+			"red": 141,
+			"green": 134,
+			"blue": 4,
+			"graphical_culture": "eastern_european",
+			"capital": 145,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"LIT": "Lithuania",
+				"LIT_DEF": "the Republic of Lithuania",
+				"LIT_ADJ": "Lithuanian"
+			}
+		},
+		{
+			"tag": "CZE",
+			"red": 36,
+			"green": 33,
+			"blue": 194,
+			"graphical_culture": "eastern_european",
+			"capital": 255,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CZE": "Czechia",
+				"CZE_DEF": "the Czech Republic",
+				"CZE_ADJ": "Czech"
+			}
+		},
+		{
+			"tag": "SVK",
+			"red": 90,
+			"green": 90,
+			"blue": 100,
+			"graphical_culture": "eastern_european",
+			"capital": 288,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SVK": "Slovakia",
+				"SVK_DEF": "the Slovak Republic",
+				"SVK_ADJ": "Slovak"
+			}
+		},
+		{
+			"tag": "AUS",
+			"red": 168,
+			"green": 168,
+			"blue": 168,
+			"graphical_culture": "western_european",
+			"capital": 296,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"AUS": "Austria",
+				"AUS_DEF": "the Republic of Austria",
+				"AUS_ADJ": "Austrian"
+			}
+		},
+		{
+			"tag": "LTN",
+			"red": 34,
+			"green": 8,
+			"blue": 144,
+			"graphical_culture": "western_european",
+			"capital": 336,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"LTN": "Liechtenstein",
+				"LTN_DEF": "the Principality of Liechtenstein",
+				"LTN_ADJ": "Liechtensteiner"
+			}
+		},
+		{
+			"tag": "MCO",
+			"red": 254,
+			"green": 129,
+			"blue": 32,
+			"graphical_culture": "western_european",
+			"capital": 400,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MCO": "Monaco",
+				"MCO_DEF": "the Principality of Monaco",
+				"MCO_ADJ": "Monégasque"
+			}
+		},
+		{
+			"tag": "ADR",
+			"red": 73,
+			"green": 122,
+			"blue": 194,
+			"graphical_culture": "western_european",
+			"capital": 430,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ADR": "Andorra",
+				"ADR_DEF": "the Principality of Andorra",
+				"ADR_ADJ": "Andorran"
+			}
+		},
+		{
+			"tag": "SPA",
+			"red": 208,
+			"green": 163,
+			"blue": 23,
+			"graphical_culture": "western_european",
+			"capital": 460,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SPA": "Spain",
+				"SPA_DEF": "the Kingdom of Spain",
+				"SPA_ADJ": "Spanish"
+			}
+		},
+		{
+			"tag": "POR",
+			"red": 0,
+			"green": 83,
+			"blue": 44,
+			"graphical_culture": "western_european",
+			"capital": 502,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"POR": "Portugal",
+				"POR_DEF": "the Portugese Republic",
+				"POR_ADJ": "Portugese"
+			}
+		},
+		{
+			"tag": "UKR",
+			"red": 12,
+			"green": 36,
+			"blue": 145,
+			"graphical_culture": "eastern_european",
+			"capital": 243,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"UKR": "Ukraine",
+				"UKR_DEF": "Ukraine",
+				"UKR_ADJ": "Ukrainian"
+			}
+		},
+		{
+			"tag": "BLR",
+			"red": 155,
+			"green": 207,
+			"blue": 180,
+			"graphical_culture": "eastern_european",
+			"capital": 152,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BLR": "Belarus",
+				"BLR_DEF": "the Republic of Belarus",
+				"BLR_ADJ": "Belarusian"
+			}
+		},
+		{
+			"tag": "SOV",
+			"red": 4,
+			"green": 71,
+			"blue": 11,
+			"graphical_culture": "eastern_european",
+			"capital": 131,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "no",
+			"localisation": {
+				"SOV": "Russian Federation",
+				"SOV_DEF": "the Russian Federation",
+				"SOV_ADJ": "Russian"
 			}
 		}
 	]
