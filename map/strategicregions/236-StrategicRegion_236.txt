@@ -2,163 +2,20 @@ strategic_region={
 	id=236
 	name="STRATEGICREGION_236"
 	provinces={
-		11761 11781 11782 11850 11857 11865 11866 11894 11895 11904 11913 11914 11937 11941 11958 11979 11987 12002 12012 12036 12050 12087 12088 12095 12101 12102 12103 12123 12129 12210 12211 12216 12248 12254 12255 12261 12282 12305 12306 12339 12386 12410 12411 12412 12428 12450 12451 12454 12480 12497 12529 12530 12648 
+		11973 11988 12020 12037 12073 12097 12152 12153 12154 12161 12162 12172 12181 12182 12192 12212 12227 12248 12264 12336 12337 12368 12386 12391 12410 12498 12509 12510 12532 12540 12541 12594 12611 12653 12667 12668 12673 12722 12744 12782 12792 12807 12844 12845 12864 12870 12884 12901 12904 12928 12929 12933 12989 13007 13021 13038 13044 13054 13059 13091 13135 13143 13186 13243 13272 13282 13283 13293 13317 13351 
 	}
 	weather={
 		period={
-			between={ 0.0 30.0 }
-			temperature={ 11.0 37.0 }
+			between={ 0.0 30.11 }
+			temperature={ 5.0 20.0 }
 			no_phenomenon=1.000
 			rain_light=0.000
 			rain_heavy=0.000
 			snow=0.000
 			blizzard=0.000
 			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.1 27.1 }
-			temperature={ 13.0 40.0 }
-			no_phenomenon=1.000
-			rain_light=0.000
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.2 30.2 }
-			temperature={ 16.0 43.0 }
-			no_phenomenon=1.000
-			rain_light=0.000
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.3 29.3 }
-			temperature={ 20.0 46.0 }
-			no_phenomenon=1.000
-			rain_light=0.000
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.4 30.4 }
-			temperature={ 24.0 46.0 }
-			no_phenomenon=0.950
-			rain_light=0.050
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
+			mud=0.000
 			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.5 29.5 }
-			temperature={ 23.0 45.0 }
-			no_phenomenon=0.950
-			rain_light=0.050
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.6 30.6 }
-			temperature={ 22.0 44.0 }
-			no_phenomenon=0.850
-			rain_light=0.050
-			rain_heavy=0.100
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.7 30.7 }
-			temperature={ 22.0 41.0 }
-			no_phenomenon=0.850
-			rain_light=0.000
-			rain_heavy=0.150
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.8 29.8 }
-			temperature={ 22.0 43.0 }
-			no_phenomenon=0.850
-			rain_light=0.050
-			rain_heavy=0.100
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.9 30.9 }
-			temperature={ 22.0 42.0 }
-			no_phenomenon=0.950
-			rain_light=0.050
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.000
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.10 29.10 }
-			temperature={ 18.0 36.0 }
-			no_phenomenon=1.000
-			rain_light=0.000
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
-			min_snow_level=0.000
-		}
-		period={
-			between={ 0.11 30.11 }
-			temperature={ 13.0 36.0 }
-			no_phenomenon=1.000
-			rain_light=0.000
-			rain_heavy=0.000
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=1.000
-			sandstorm=0.050
 			min_snow_level=0.000
 		}
 	}

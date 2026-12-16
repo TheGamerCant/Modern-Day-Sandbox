@@ -4,10 +4,9 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = POL
-		add_core_of = POL
+		owner = ZZZ
 	}
 	provinces={
-		3722 3758 3787 3788 3810 3840 3841 3891 3944 3945 3962 
+		3784 3822 3851 3852 3876 3909 3910 3968 4020 4045 4081 
 	}
 }

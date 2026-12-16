@@ -2,164 +2,21 @@ strategic_region={
 	id=151
 	name="STRATEGICREGION_151"
 	provinces={
-		7029 7051 7065 7102 7131 7182 7223 7224 7239 7303 7367 7390 7415 7416 7449 7505 7519 7551 7619 7652 7653 7665 7687 7703 7731 7751 7784 7795 7823 7824 7840 7869 7936 7953 8052 8067 8135 8136 8242 8258 8321 8392 8533 8534 8560 8755 8805 8821 8908 8945 8946 8997 9052 9085 9104 9157 9189 9223 9236 9249 9250 9344 9357 9358 9370 9371 9413 9414 9448 9482 9492 9493 9517 9534 9535 9577 9578 9602 9603 9631 9654 9655 9668 9699 9712 9713 9742 9804 9825 9849 9863 9883 9969 9970 9997 9998 9999 
+		7097 7122 7193 7218 7232 7233 7265 7308 7320 7345 7374 7382 7383 7428 7429 7439 7455 7456 7471 7472 7489 7506 7507 7523 7610 7627 7637 7651 7671 7672 7693 7694 7724 7752 7753 7754 7799 7812 7813 7814 7885 7886 7887 7888 7915 7941 7942 7964 7965 7991 8038 8106 8119 8136 8137 8171 8200 8201 8218 8265 
 	}
 	weather={
 		period={
-			between={ 0.0 30.0 }
-			temperature={ -22.0 -7.0 }
-			no_phenomenon=0.250
-			rain_light=0.050
-			rain_heavy=0.000
-			snow=0.200
-			blizzard=0.100
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.100
-		}
-		period={
-			between={ 0.1 27.1 }
-			temperature={ -20.0 -6.0 }
-			no_phenomenon=0.600
-			rain_light=0.100
-			rain_heavy=0.000
-			snow=0.200
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.050
-		}
-		period={
-			between={ 0.2 30.2 }
-			temperature={ -16.0 -1.0 }
-			no_phenomenon=0.800
-			rain_light=0.050
-			rain_heavy=0.150
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.3 29.3 }
-			temperature={ -11.0 3.0 }
-			no_phenomenon=0.700
-			rain_light=0.050
-			rain_heavy=0.250
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.4 30.4 }
-			temperature={ -6.0 8.0 }
-			no_phenomenon=0.600
-			rain_light=0.150
-			rain_heavy=0.250
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.5 29.5 }
-			temperature={ -1.0 13.0 }
-			no_phenomenon=0.400
-			rain_light=0.100
-			rain_heavy=0.500
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.6 30.6 }
-			temperature={ 2.0 15.0 }
-			no_phenomenon=0.150
-			rain_light=0.350
-			rain_heavy=0.500
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.7 30.7 }
-			temperature={ 2.0 14.0 }
-			no_phenomenon=0.150
-			rain_light=0.350
-			rain_heavy=0.500
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.8 29.8 }
-			temperature={ -2.0 11.0 }
-			no_phenomenon=0.400
-			rain_light=0.200
-			rain_heavy=0.400
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.9 30.9 }
-			temperature={ -9.0 4.0 }
-			no_phenomenon=0.700
-			rain_light=0.100
-			rain_heavy=0.200
-			snow=0.000
-			blizzard=0.000
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.10 29.10 }
-			temperature={ -17.0 -3.0 }
-			no_phenomenon=0.350
+			between={ 0.0 30.11 }
+			temperature={ 5.0 20.0 }
+			no_phenomenon=1.000
 			rain_light=0.000
-			rain_heavy=0.050
-			snow=0.200
-			blizzard=0.100
-			arctic_water=0.000
-			mud=0.000
-			sandstorm=0.000
-			min_snow_level=0.010
-		}
-		period={
-			between={ 0.11 30.11 }
-			temperature={ -20.0 -6.0 }
-			no_phenomenon=0.280
-			rain_light=0.020
 			rain_heavy=0.000
-			snow=0.200
-			blizzard=0.100
+			snow=0.000
+			blizzard=0.000
 			arctic_water=0.000
 			mud=0.000
 			sandstorm=0.000
-			min_snow_level=0.050
+			min_snow_level=0.000
 		}
 	}
 }

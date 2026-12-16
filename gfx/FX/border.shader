@@ -13,7 +13,7 @@ PixelShader =
 		BorderDiffuse =
 		{
 			Index = 0
-			MipMapLodBias = 0.0		// vanilla -0.5; a negative bias sharpens but makes thin borders shimmer when zoomed out
+			MipMapLodBias = 0.0
 			MipMapMaxLod = 4
 			MipMapMinLod = 0
 			MagFilter = "Linear"

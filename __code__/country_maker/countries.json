@@ -471,7 +471,7 @@
 			"green": 0,
 			"blue": 0,
 			"graphical_culture": "western_european",
-			"capital": 1216,
+			"capital": 1217,
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
@@ -1108,6 +1108,141 @@
 				"SOV": "Russian Federation",
 				"SOV_DEF": "the Russian Federation",
 				"SOV_ADJ": "Russian"
+			}
+		},
+		{
+			"tag": "ITA",
+			"red": 6,
+			"green": 115,
+			"blue": 80,
+			"graphical_culture": "western_european",
+			"capital": 424,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ITA": "Italy",
+				"ITA_DEF": "the Italian Republic",
+				"ITA_ADJ": "Italian"
+			}
+		},
+		{
+			"tag": "SNM",
+			"red": 55,
+			"green": 131,
+			"blue": 168,
+			"graphical_culture": "western_european",
+			"capital": 394,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SNM": "San Marino",
+				"SNM_DEF": "the Republic of San Marino",
+				"SNM_ADJ": "Sammarinese"
+			}
+		},
+		{
+			"tag": "VAT",
+			"red": 175,
+			"green": 152,
+			"blue": 0,
+			"graphical_culture": "western_european",
+			"capital": 437,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"VAT": "Vatican City",
+				"VAT_DEF": "the Vatican City State",
+				"VAT_ADJ": "Vatican"
+			}
+		},
+		{
+			"tag": "SLV",
+			"red": 44,
+			"green": 73,
+			"blue": 97,
+			"graphical_culture": "eastern_european",
+			"capital": 345,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SLV": "Slovenia",
+				"SLV_DEF": "the Republic of Slovenia",
+				"SLV_ADJ": "Slovenian"
+			}
+		},
+		{
+			"tag": "CRO",
+			"red": 138,
+			"green": 43,
+			"blue": 129,
+			"graphical_culture": "eastern_european",
+			"capital": 357,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CRO": "Croatia",
+				"CRO_DEF": "the Republic of Croatia",
+				"CRO_ADJ": "Croatian"
+			}
+		},
+		{
+			"tag": "BIH",
+			"red": 144,
+			"green": 96,
+			"blue": 20,
+			"graphical_culture": "eastern_european",
+			"capital": 378,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BIH": "Bosnia and Herzegovina",
+				"BIH_DEF": "Bosnia and Herzegovina",
+				"BIH_ADJ": "Bosniak"
+			}
+		},
+		{
+			"tag": "MNT",
+			"red": 31,
+			"green": 123,
+			"blue": 117,
+			"graphical_culture": "eastern_european",
+			"capital": 409,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MNT": "Montenegro",
+				"MNT_DEF": "Montenegro",
+				"MNT_ADJ": "Montenegrin"
+			}
+		},
+		{
+			"tag": "SRB",
+			"red": 43,
+			"green": 45,
+			"blue": 70,
+			"graphical_culture": "eastern_european",
+			"capital": 384,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SRB": "Serbia",
+				"SRB_DEF": "the Republic of Serbia",
+				"SRB_ADJ": "Serbian"
+			}
+		},
+		{
+			"tag": "NMA",
+			"red": 165,
+			"green": 62,
+			"blue": 62,
+			"graphical_culture": "eastern_european",
+			"capital": 435,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NMA": "Macedonia",
+				"NMA_DEF": "the Former Yugoslav Republic of Macedonia",
+				"NMA_ADJ": "Macedonian"
 			}
 		}
 	]

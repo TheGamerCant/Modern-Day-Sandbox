@@ -4,12 +4,9 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = CAN
-		add_core_of = CAN
+		owner = ZZZ
 	}
 	provinces={
 		7 8 
 	}
-	impassable = yes
-	force_link_ownership_to = 37
 }
