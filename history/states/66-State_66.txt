@@ -4,7 +4,8 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = ZZZ
+		owner = FIN
+		add_core_of = FIN
 	}
 	provinces={
 		877 882 883 912 913 928 938 949 
