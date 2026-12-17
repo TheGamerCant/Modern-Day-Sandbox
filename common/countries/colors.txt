@@ -268,6 +268,30 @@ GGZ = {
 	color = rgb { 5 50 100 }
 	color_ui = rgb { 5 50 100 }
 }
+GEO = {
+	color = rgb { 212 167 167 }
+	color_ui = rgb { 212 167 167 }
+}
+ABK = {
+	color = rgb { 74 197 80 }
+	color_ui = rgb { 74 197 80 }
+}
+SOS = {
+	color = rgb { 219 211 56 }
+	color_ui = rgb { 219 211 56 }
+}
+ARM = {
+	color = rgb { 200 103 14 }
+	color_ui = rgb { 200 103 14 }
+}
+AKH = {
+	color = rgb { 242 178 63 }
+	color_ui = rgb { 242 178 63 }
+}
+AZJ = {
+	color = rgb { 18 158 123 }
+	color_ui = rgb { 18 158 123 }
+}
 BUL = {
 	color = rgb { 16 134 80 }
 	color_ui = rgb { 16 134 80 }
@@ -307,6 +331,30 @@ KSA = {
 YEM = {
 	color = rgb { 153 81 33 }
 	color_ui = rgb { 153 81 33 }
+}
+ISR = {
+	color = rgb { 67 171 218 }
+	color_ui = rgb { 67 171 218 }
+}
+PAL = {
+	color = rgb { 148 50 8 }
+	color_ui = rgb { 148 50 8 }
+}
+HMS = {
+	color = rgb { 37 132 26 }
+	color_ui = rgb { 37 132 26 }
+}
+JOR = {
+	color = rgb { 105 33 61 }
+	color_ui = rgb { 105 33 61 }
+}
+LEB = {
+	color = rgb { 78 120 80 }
+	color_ui = rgb { 78 120 80 }
+}
+HEZ = {
+	color = rgb { 205 190 36 }
+	color_ui = rgb { 205 190 36 }
 }
 KAZ = {
 	color = rgb { 12 143 160 }

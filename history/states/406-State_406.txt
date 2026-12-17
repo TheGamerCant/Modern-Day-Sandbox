@@ -4,9 +4,11 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = ZZZ
+		owner = ABK
+		add_core_of = ABK
+		add_claim_by = GEO
 	}
 	provinces={
-		6001 6079 
+		6360 6464 
 	}
 }

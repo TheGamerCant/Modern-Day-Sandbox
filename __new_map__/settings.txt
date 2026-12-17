@@ -43,8 +43,8 @@ SEA_BLUE_MAX                 = 240
 # DENSITY_PER_PROVINCE is how much density a single province should aim for
 # (a province on all-black pixels is DENSITY_PER_PROVINCE / MIN_DENSITY pixels big). The density map is
 # black over all of the sea, so SEA_DENSITY_PER_PROVINCE / SEA_MIN_DENSITY is the sea province size.
-LAND_DENSITY_PER_PROVINCE    = 185.0
-SEA_DENSITY_PER_PROVINCE     = 400.0
+LAND_DENSITY_PER_PROVINCE    = 192.0
+SEA_DENSITY_PER_PROVINCE     = 435.0
 LAKE_DENSITY_PER_PROVINCE    = 250.0
 LAND_MIN_DENSITY             = 0.01
 SEA_MIN_DENSITY              = 0.1

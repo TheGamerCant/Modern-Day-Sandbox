@@ -1471,6 +1471,96 @@
 			}
 		},
 		{
+			"tag": "GEO",
+			"red": 212,
+			"green": 167,
+			"blue": 167,
+			"graphical_culture": "eastern_european",
+			"capital": 415,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GEO": "Georgia",
+				"GEO_DEF": "Georgia",
+				"GEO_ADJ": "Georgian"
+			}
+		},
+		{
+			"tag": "ABK",
+			"red": 74,
+			"green": 197,
+			"blue": 80,
+			"graphical_culture": "eastern_european",
+			"capital": 406,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ABK": "Abkhazia",
+				"ABK_DEF": "the Republic of Abkhazia",
+				"ABK_ADJ": "Abkhaz"
+			}
+		},
+		{
+			"tag": "SOS",
+			"red": 219,
+			"green": 211,
+			"blue": 56,
+			"graphical_culture": "eastern_european",
+			"capital": 425,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SOS": "South Ossetia",
+				"SOS_DEF": "the Republic of South Ossetia",
+				"SOS_ADJ": "South Ossetian"
+			}
+		},
+		{
+			"tag": "ARM",
+			"red": 200,
+			"green": 103,
+			"blue": 14,
+			"graphical_culture": "eastern_european",
+			"capital": 458,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ARM": "Armenia",
+				"ARM_DEF": "the Republic of Armenia",
+				"ARM_ADJ": "Armenian"
+			}
+		},
+		{
+			"tag": "AKH",
+			"red": 242,
+			"green": 178,
+			"blue": 63,
+			"graphical_culture": "eastern_european",
+			"capital": 475,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"AKH": "Artsakh",
+				"AKH_DEF": "the Republic of Artsakh",
+				"AKH_ADJ": "Artsakhi"
+			}
+		},
+		{
+			"tag": "AZJ",
+			"red": 18,
+			"green": 158,
+			"blue": 123,
+			"graphical_culture": "eastern_european",
+			"capital": 446,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"AZJ": "Azerbaijan",
+				"AZJ_DEF": "the Republic of Azerbaijan",
+				"AZJ_ADJ": "Azeri"
+			}
+		},
+		{
 			"tag": "BUL",
 			"red": 16,
 			"green": 134,
@@ -1618,6 +1708,96 @@
 				"YEM": "Yemen",
 				"YEM_DEF": "the Republic of Yemen",
 				"YEM_ADJ": "Yemeni"
+			}
+		},
+		{
+			"tag": "ISR",
+			"red": 67,
+			"green": 171,
+			"blue": 218,
+			"graphical_culture": "middle_eastern",
+			"capital": 672,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ISR": "Israel",
+				"ISR_DEF": "the State of Israel",
+				"ISR_ADJ": "Israeli"
+			}
+		},
+		{
+			"tag": "PAL",
+			"red": 148,
+			"green": 50,
+			"blue": 8,
+			"graphical_culture": "middle_eastern",
+			"capital": 661,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"PAL": "Palestine",
+				"PAL_DEF": "the State of Palestine",
+				"PAL_ADJ": "Palestinian"
+			}
+		},
+		{
+			"tag": "HMS",
+			"red": 37,
+			"green": 132,
+			"blue": 26,
+			"graphical_culture": "middle_eastern",
+			"capital": 681,
+			"ideology": "IDEOLOGY_clandestine",
+			"elections_allowed": "no",
+			"localisation": {
+				"HMS": "Hamas",
+				"HMS_DEF": "the Islamic Resistance Movement",
+				"HMS_ADJ": "Gazan"
+			}
+		},
+		{
+			"tag": "JOR",
+			"red": 105,
+			"green": 33,
+			"blue": 61,
+			"graphical_culture": "middle_eastern",
+			"capital": 635,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"JOR": "Jordan",
+				"JOR_DEF": "the Hashemite Kingdom of Jordan",
+				"JOR_ADJ": "Jordanian"
+			}
+		},
+		{
+			"tag": "LEB",
+			"red": 78,
+			"green": 120,
+			"blue": 80,
+			"graphical_culture": "middle_eastern",
+			"capital": 604,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"LEB": "Lebanon",
+				"LEB_DEF": "the Lebanese Republic",
+				"LEB_ADJ": "Lebanese"
+			}
+		},
+		{
+			"tag": "HEZ",
+			"red": 205,
+			"green": 190,
+			"blue": 36,
+			"graphical_culture": "middle_eastern",
+			"capital": 630,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"HEZ": "Hezbollah",
+				"HEZ_DEF": "the Islamic Resistance in Lebanon",
+				"HEZ_ADJ": "Hezbollah"
 			}
 		},
 		{
