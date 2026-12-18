@@ -572,6 +572,50 @@ GAM = {
 	color = rgb { 12 28 147 }
 	color_ui = rgb { 12 28 147 }
 }
+GNA = {
+	color = rgb { 85 112 36 }
+	color_ui = rgb { 85 112 36 }
+}
+GNB = {
+	color = rgb { 125 94 31 }
+	color_ui = rgb { 125 94 31 }
+}
+SIE = {
+	color = rgb { 58 138 149 }
+	color_ui = rgb { 58 138 149 }
+}
+GHA = {
+	color = rgb { 193 139 58 }
+	color_ui = rgb { 193 139 58 }
+}
+LIB = {
+	color = rgb { 133 119 157 }
+	color_ui = rgb { 133 119 157 }
+}
+IVO = {
+	color = rgb { 209 209 178 }
+	color_ui = rgb { 209 209 178 }
+}
+BKF = {
+	color = rgb { 87 109 80 }
+	color_ui = rgb { 87 109 80 }
+}
+TOG = {
+	color = rgb { 127 59 147 }
+	color_ui = rgb { 127 59 147 }
+}
+BEN = {
+	color = rgb { 21 84 58 }
+	color_ui = rgb { 21 84 58 }
+}
+NGR = {
+	color = rgb { 209 146 115 }
+	color_ui = rgb { 209 146 115 }
+}
+CHD = {
+	color = rgb { 178 209 178 }
+	color_ui = rgb { 178 209 178 }
+}
 DRC = {
 	color = rgb { 0 99 198 }
 	color_ui = rgb { 0 99 198 }
@@ -579,6 +623,34 @@ DRC = {
 TZN = {
 	color = rgb { 46 168 148 }
 	color_ui = rgb { 46 168 148 }
+}
+RWA = {
+	color = rgb { 38 170 184 }
+	color_ui = rgb { 38 170 184 }
+}
+BRD = {
+	color = rgb { 150 49 29 }
+	color_ui = rgb { 150 49 29 }
+}
+UGA = {
+	color = rgb { 198 116 1 }
+	color_ui = rgb { 198 116 1 }
+}
+ERI = {
+	color = rgb { 71 130 77 }
+	color_ui = rgb { 71 130 77 }
+}
+DJI = {
+	color = rgb { 111 97 181 }
+	color_ui = rgb { 111 97 181 }
+}
+SOM = {
+	color = rgb { 81 119 160 }
+	color_ui = rgb { 81 119 160 }
+}
+SML = {
+	color = rgb { 55 155 80 }
+	color_ui = rgb { 55 155 80 }
 }
 KEN = {
 	color = rgb { 84 5 0 }

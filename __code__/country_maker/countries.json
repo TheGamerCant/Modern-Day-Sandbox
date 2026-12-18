@@ -2257,8 +2257,8 @@
 			"blue": 9,
 			"graphical_culture": "southamerican",
 			"capital": 789,
-			"ideology": "paternalism",
-			"elections_allowed": "no",
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
 			"localisation": {
 				"COS": "Costa Rica",
 				"COS_DEF": "the Republic of Costa Rica",
@@ -2611,6 +2611,171 @@
 			}
 		},
 		{
+			"tag": "GNA",
+			"red": 85,
+			"green": 112,
+			"blue": 36,
+			"graphical_culture": "african",
+			"capital": 933,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"GNA": "Guinea",
+				"GNA_DEF": "the Republic of Guinea",
+				"GNA_ADJ": "Guinean"
+			}
+		},
+		{
+			"tag": "GNB",
+			"red": 125,
+			"green": 94,
+			"blue": 31,
+			"graphical_culture": "african",
+			"capital": 930,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"GNB": "Guinea-Bissau",
+				"GNB_DEF": "the Republic of Guinea-Bissau",
+				"GNB_ADJ": "Bissau-Guinean"
+			}
+		},
+		{
+			"tag": "SIE",
+			"red": 58,
+			"green": 138,
+			"blue": 149,
+			"graphical_culture": "african",
+			"capital": 965,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SIE": "Sierra Leone",
+				"SIE_DEF": "the Republic of Sierra Leone",
+				"SIE_ADJ": "Sierra Leonean"
+			}
+		},
+		{
+			"tag": "GHA",
+			"red": 193,
+			"green": 139,
+			"blue": 58,
+			"graphical_culture": "african",
+			"capital": 949,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GHA": "Ghana",
+				"GHA_DEF": "the Republic of Ghana",
+				"GHA_ADJ": "Ghanaian"
+			}
+		},
+		{
+			"tag": "LIB",
+			"red": 133,
+			"green": 119,
+			"blue": 157,
+			"graphical_culture": "african",
+			"capital": 972,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"LIB": "Liberia",
+				"LIB_DEF": "the Republic of Liberia",
+				"LIB_ADJ": "Liberian"
+			}
+		},
+		{
+			"tag": "IVO",
+			"red": 209,
+			"green": 209,
+			"blue": 178,
+			"graphical_culture": "african",
+			"capital": 957,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"IVO": "Ivory Coast",
+				"IVO_DEF": "the Republic of Côte d'Ivoire",
+				"IVO_ADJ": "Ivorian"
+			}
+		},
+		{
+			"tag": "BKF",
+			"red": 87,
+			"green": 109,
+			"blue": 80,
+			"graphical_culture": "african",
+			"capital": 911,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BKF": "Burkina Faso",
+				"BKF_DEF": "Burkina Faso",
+				"BKF_ADJ": " Burkinabe"
+			}
+		},
+		{
+			"tag": "TOG",
+			"red": 127,
+			"green": 59,
+			"blue": 147,
+			"graphical_culture": "african",
+			"capital": 950,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"TOG": "Togo",
+				"TOG_DEF": "the Togolese Republic",
+				"TOG_ADJ": "Togolese"
+			}
+		},
+		{
+			"tag": "BEN",
+			"red": 21,
+			"green": 84,
+			"blue": 58,
+			"graphical_culture": "african",
+			"capital": 938,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BEN": "Benin",
+				"BEN_DEF": "the Togolese Republic",
+				"BEN_ADJ": "Togolese"
+			}
+		},
+		{
+			"tag": "NGR",
+			"red": 209,
+			"green": 146,
+			"blue": 115,
+			"graphical_culture": "african",
+			"capital": 892,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"NGR": "Niger",
+				"NGR_DEF": "the Republic of the Niger",
+				"NGR_ADJ": "Nigerien"
+			}
+		},
+		{
+			"tag": "CHD",
+			"red": 178,
+			"green": 209,
+			"blue": 178,
+			"graphical_culture": "african",
+			"capital": 877,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CHD": "Chad",
+				"CHD_DEF": "the Republic of Chad",
+				"CHD_ADJ": "Chadian"
+			}
+		},
+		{
 			"tag": "DRC",
 			"red": 0,
 			"green": 99,
@@ -2638,6 +2803,111 @@
 				"TZN": "Tanzania",
 				"TZN_DEF": "the United Republic of Tanzania",
 				"TZN_ADJ": "Tanzanian"
+			}
+		},
+		{
+			"tag": "RWA",
+			"red": 38,
+			"green": 170,
+			"blue": 184,
+			"graphical_culture": "african",
+			"capital": 1051,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"RWA": "Rwanda",
+				"RWA_DEF": "the Republic of Rwanda",
+				"RWA_ADJ": "Rwandan"
+			}
+		},
+		{
+			"tag": "BRD",
+			"red": 150,
+			"green": 49,
+			"blue": 29,
+			"graphical_culture": "african",
+			"capital": 1062,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BRD": "Burundi",
+				"BRD_DEF": "the Republic of Burundi",
+				"BRD_ADJ": "Burundian"
+			}
+		},
+		{
+			"tag": "UGA",
+			"red": 198,
+			"green": 116,
+			"blue": 1,
+			"graphical_culture": "african",
+			"capital": 1008,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"UGA": "Uganda",
+				"UGA_DEF": "the Republic of Uganda",
+				"UGA_ADJ": "Ugandan"
+			}
+		},
+		{
+			"tag": "ERI",
+			"red": 5,
+			"green": 44,
+			"blue": 14,
+			"graphical_culture": "african",
+			"capital": 865,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ERI": "Eritrea",
+				"ERI_DEF": "the Republic of Eritrea",
+				"ERI_ADJ": "Eritrean"
+			}
+		},
+		{
+			"tag": "DJI",
+			"red": 20,
+			"green": 89,
+			"blue": 134,
+			"graphical_culture": "african",
+			"capital": 931,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"DJI": "Djibouti",
+				"DJI_DEF": "the Republic of Djibouti",
+				"DJI_ADJ": "Djiboutian"
+			}
+		},
+		{
+			"tag": "SOM",
+			"red": 81,
+			"green": 119,
+			"blue": 160,
+			"graphical_culture": "african",
+			"capital": 1014,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SOM": "Somalia",
+				"SOM_DEF": "the Federal Republic of Somalia",
+				"SOM_ADJ": "Somali"
+			}
+		},
+		{
+			"tag": "SML",
+			"red": 55,
+			"green": 155,
+			"blue": 80,
+			"graphical_culture": "african",
+			"capital": 976,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SML": "Somaliland",
+				"SML_DEF": "the Republic of Somaliland",
+				"SML_ADJ": "Somali"
 			}
 		},
 		{
