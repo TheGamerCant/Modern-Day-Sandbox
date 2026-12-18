@@ -513,8 +513,8 @@
 		{
 			"tag": "MEX",
 			"red": 25,
-			"green": 69,
-			"blue": 11,
+			"green": 101,
+			"blue": 20,
 			"graphical_culture": "southamerican",
 			"capital": 646,
 			"ideology": "IDEOLOGY_authoritarian",
@@ -991,6 +991,36 @@
 			}
 		},
 		{
+			"tag": "LAO",
+			"red": 0,
+			"green": 52,
+			"blue": 163,
+			"graphical_culture": "asian",
+			"capital": 820,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"LAO": "Laos",
+				"LAO_DEF": "the Lao People's Democratic Republic",
+				"LAO_ADJ": "Laotian"
+			}
+		},
+		{
+			"tag": "CAM",
+			"red": 204,
+			"green": 179,
+			"blue": 57,
+			"graphical_culture": "asian",
+			"capital": 905,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CAM": "Cambodia",
+				"CAM_DEF": "the Kingdom of Cambodia",
+				"CAM_ADJ": "Cambodian"
+			}
+		},
+		{
 			"tag": "PHI",
 			"red": 133,
 			"green": 119,
@@ -1008,8 +1038,8 @@
 		{
 			"tag": "INS",
 			"red": 16,
-			"green": 60,
-			"blue": 137,
+			"green": 48,
+			"blue": 114,
 			"graphical_culture": "asian",
 			"capital": 1093,
 			"ideology": "IDEOLOGY_democratic",
@@ -1696,6 +1726,81 @@
 			}
 		},
 		{
+			"tag": "KUW",
+			"red": 181,
+			"green": 58,
+			"blue": 20,
+			"graphical_culture": "middle_eastern",
+			"capital": 709,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"KUW": "Kuwait",
+				"KUW_DEF": "the State of Kuwait",
+				"KUW_ADJ": "Kuwaiti"
+			}
+		},
+		{
+			"tag": "BHR",
+			"red": 183,
+			"green": 34,
+			"blue": 23,
+			"graphical_culture": "middle_eastern",
+			"capital": 764,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BHR": "Bahrain",
+				"BHR_DEF": "the Kingdom of Bahrain",
+				"BHR_ADJ": "Bahraini"
+			}
+		},
+		{
+			"tag": "QAT",
+			"red": 138,
+			"green": 21,
+			"blue": 56,
+			"graphical_culture": "middle_eastern",
+			"capital": 768,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"QAT": "Qatar",
+				"QAT_DEF": "the State of Qatar",
+				"QAT_ADJ": "Qatari"
+			}
+		},
+		{
+			"tag": "UAE",
+			"red": 74,
+			"green": 118,
+			"blue": 12,
+			"graphical_culture": "middle_eastern",
+			"capital": 784,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"UAE": "United Arab Emirates",
+				"UAE_DEF": "the United Arab Emirates",
+				"UAE_ADJ": "Emirati"
+			}
+		},
+		{
+			"tag": "OMA",
+			"red": 178,
+			"green": 39,
+			"blue": 24,
+			"graphical_culture": "middle_eastern",
+			"capital": 782,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"OMA": "Oman",
+				"OMA_DEF": "the Sultanate of Oman",
+				"OMA_ADJ": "Omani"
+			}
+		},
+		{
 			"tag": "YEM",
 			"red": 153,
 			"green": 81,
@@ -1936,6 +2041,51 @@
 			}
 		},
 		{
+			"tag": "BAN",
+			"red": 27,
+			"green": 58,
+			"blue": 17,
+			"graphical_culture": "asian",
+			"capital": 762,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BAN": "Bangladesh",
+				"BAN_DEF": "the People's Republic of Bangladesh",
+				"BAN_ADJ": "Bangladeshi"
+			}
+		},
+		{
+			"tag": "NPL",
+			"red": 207,
+			"green": 189,
+			"blue": 227,
+			"graphical_culture": "asian",
+			"capital": 705,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"NPL": "Nepal",
+				"NPL_DEF": "the Federal Democratic Republic of Nepal",
+				"NPL_ADJ": "Nepali"
+			}
+		},
+		{
+			"tag": "BHU",
+			"red": 246,
+			"green": 166,
+			"blue": 87,
+			"graphical_culture": "asian",
+			"capital": 740,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BHU": "Bhutan",
+				"BHU_DEF": "the Kingdom of Bhutan",
+				"BHU_ADJ": "Bhutanese"
+			}
+		},
+		{
 			"tag": "BRA",
 			"red": 76,
 			"green": 119,
@@ -2086,6 +2236,216 @@
 			}
 		},
 		{
+			"tag": "PAR",
+			"red": 60,
+			"green": 102,
+			"blue": 208,
+			"graphical_culture": "southamerican",
+			"capital": 1111,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PAR": "Paraguay",
+				"PAR_DEF": "the Republic of Paraguay",
+				"PAR_ADJ": "Paraguayan"
+			}
+		},
+		{
+			"tag": "COS",
+			"red": 212,
+			"green": 161,
+			"blue": 9,
+			"graphical_culture": "southamerican",
+			"capital": 789,
+			"ideology": "paternalism",
+			"elections_allowed": "no",
+			"localisation": {
+				"COS": "Costa Rica",
+				"COS_DEF": "the Republic of Costa Rica",
+				"COS_ADJ": "Costa Rican"
+			}
+		},
+		{
+			"tag": "NIC",
+			"red": 173,
+			"green": 193,
+			"blue": 211,
+			"graphical_culture": "southamerican",
+			"capital": 744,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"NIC": "Nicaragua",
+				"NIC_DEF": "the Republic of Nicaragua",
+				"NIC_ADJ": "Nicaraguan"
+			}
+		},
+		{
+			"tag": "ELS",
+			"red": 0,
+			"green": 37,
+			"blue": 131,
+			"graphical_culture": "southamerican",
+			"capital": 749,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ELS": "El Salvador",
+				"ELS_DEF": "the Republic of El Salvador",
+				"ELS_ADJ": "Salvadoran"
+			}
+		},
+		{
+			"tag": "GUA",
+			"red": 97,
+			"green": 170,
+			"blue": 188,
+			"graphical_culture": "southamerican",
+			"capital": 699,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GUA": "Guatemala",
+				"GUA_DEF": "the Republic of Guatemala",
+				"GUA_ADJ": "Guatemalan"
+			}
+		},
+		{
+			"tag": "HON",
+			"red": 143,
+			"green": 112,
+			"blue": 65,
+			"graphical_culture": "southamerican",
+			"capital": 727,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"HON": "Honduras",
+				"HON_DEF": "the Republic of Honduras",
+				"HON_ADJ": "Honduran"
+			}
+		},
+		{
+			"tag": "BLZ",
+			"red": 114,
+			"green": 50,
+			"blue": 114,
+			"graphical_culture": "southamerican",
+			"capital": 685,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BLZ": "Belize",
+				"BLZ_DEF": "Belize",
+				"BLZ_ADJ": "Belizean"
+			}
+		},
+		{
+			"tag": "CAY",
+			"red": 197,
+			"green": 164,
+			"blue": 77,
+			"graphical_culture": "southamerican",
+			"capital": 853,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CAY": "Cayenne",
+				"CAY_DEF": "the Republic of Cayenne",
+				"CAY_ADJ": "Cayennese"
+			}
+		},
+		{
+			"tag": "GUY",
+			"red": 203,
+			"green": 68,
+			"blue": 51,
+			"graphical_culture": "southamerican",
+			"capital": 837,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GUY": "Guyana",
+				"GUY_DEF": "the Republic of Guyana",
+				"GUY_ADJ": "Guyanese"
+			}
+		},
+		{
+			"tag": "JAM",
+			"red": 15,
+			"green": 72,
+			"blue": 15,
+			"graphical_culture": "southamerican",
+			"capital": 686,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"JAM": "Jamaica",
+				"JAM_DEF": "Jamaica",
+				"JAM_ADJ": "Jamaican"
+			}
+		},
+		{
+			"tag": "SUR",
+			"red": 148,
+			"green": 121,
+			"blue": 71,
+			"graphical_culture": "southamerican",
+			"capital": 849,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SUR": "Suriname",
+				"SUR_DEF": "the Republic of Suriname",
+				"SUR_ADJ": "Surinamese"
+			}
+		},
+		{
+			"tag": "CUB",
+			"red": 174,
+			"green": 16,
+			"blue": 46,
+			"graphical_culture": "southamerican",
+			"capital": 572,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CUB": "Cuba",
+				"CUB_DEF": "the Republic of Cuba",
+				"CUB_ADJ": "Cuban"
+			}
+		},
+		{
+			"tag": "HAI",
+			"red": 142,
+			"green": 23,
+			"blue": 96,
+			"graphical_culture": "southamerican",
+			"capital": 650,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"HAI": "Haiti",
+				"HAI_DEF": "the Republic of Haiti",
+				"HAI_ADJ": "Haitian"
+			}
+		},
+		{
+			"tag": "DMR",
+			"red": 158,
+			"green": 105,
+			"blue": 102,
+			"graphical_culture": "southamerican",
+			"capital": 656,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"DMR": "Dominican Republic",
+				"DMR_DEF": "the Dominican Republic",
+				"DMR_ADJ": "Dominican"
+			}
+		},
+		{
 			"tag": "AFG",
 			"red": 74,
 			"green": 133,
@@ -2188,6 +2548,66 @@
 				"EGY": "Egypt",
 				"EGY_DEF": "the Arab Republic of Egypt",
 				"EGY_ADJ": "Egyptian"
+			}
+		},
+		{
+			"tag": "SHW",
+			"red": 156,
+			"green": 91,
+			"blue": 40,
+			"graphical_culture": "african",
+			"capital": 748,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SHW": "Western Sahara",
+				"SHW_DEF": "The Sahrawi Arab Democratic Republic",
+				"SHW_ADJ": "Saharawi"
+			}
+		},
+		{
+			"tag": "MAU",
+			"red": 170,
+			"green": 175,
+			"blue": 31,
+			"graphical_culture": "african",
+			"capital": 806,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MAU": "Mauritania",
+				"MAU_DEF": "the Islamic Republic of Mauritania",
+				"MAU_ADJ": "Mauritanian"
+			}
+		},
+		{
+			"tag": "SEN",
+			"red": 187,
+			"green": 141,
+			"blue": 47,
+			"graphical_culture": "african",
+			"capital": 880,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SEN": "Senegal",
+				"SEN_DEF": "the Republic of Senegal",
+				"SEN_ADJ": "Senegalese"
+			}
+		},
+		{
+			"tag": "GAM",
+			"red": 12,
+			"green": 28,
+			"blue": 147,
+			"graphical_culture": "african",
+			"capital": 917,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"GAM": "The Gambia",
+				"GAM_DEF": "the Republic of The Gambia",
+				"GAM_ADJ": "Gambian"
 			}
 		},
 		{
