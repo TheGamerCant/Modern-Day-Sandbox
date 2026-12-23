@@ -527,9 +527,9 @@
 		},
 		{
 			"tag": "GBR",
-			"red": 125,
-			"green": 23,
-			"blue": 33,
+			"red": 140,
+			"green": 36,
+			"blue": 43,
 			"graphical_culture": "western_european",
 			"capital": 231,
 			"ideology": "IDEOLOGY_democratic",
@@ -542,9 +542,9 @@
 		},
 		{
 			"tag": "ENG",
-			"red": 125,
-			"green": 23,
-			"blue": 33,
+			"red": 140,
+			"green": 36,
+			"blue": 43,
 			"graphical_culture": "western_european",
 			"capital": 231,
 			"ideology": "IDEOLOGY_democratic",
@@ -603,7 +603,7 @@
 		{
 			"tag": "IRE",
 			"red": 8,
-			"green": 93,
+			"green": 109,
 			"blue": 12,
 			"graphical_culture": "western_european",
 			"capital": 180,
@@ -1052,9 +1052,9 @@
 		},
 		{
 			"tag": "MLY",
-			"red": 147,
-			"green": 0,
-			"blue": 0,
+			"red": 217,
+			"green": 33,
+			"blue": 122,
 			"graphical_culture": "asian",
 			"capital": 986,
 			"ideology": "IDEOLOGY_democratic",
@@ -2905,7 +2905,7 @@
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
-				"CGO": "Republic of the Congo",
+				"CGO": "R. Congo",
 				"CGO_DEF": "the Republic of the Congo",
 				"CGO_ADJ": "Congolese"
 			}
@@ -2935,7 +2935,7 @@
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
-				"DRC": "Democratic Republic of the Congo",
+				"DRC": "D.R. Congo",
 				"DRC_DEF": "the Democratic Republic of the Congo",
 				"DRC_ADJ": "Congolese"
 			}
@@ -3298,6 +3298,231 @@
 				"MZB": "Mozambique",
 				"MZB_DEF": "the Republic of Mozambique",
 				"MZB_ADJ": "Mozambican"
+			}
+		},
+		{
+			"tag": "AST",
+			"red": 32,
+			"green": 125,
+			"blue": 105,
+			"graphical_culture": "western_european",
+			"capital": 1210,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"AST": "Australia",
+				"AST_DEF": "the Commonwealth of Australia",
+				"AST_ADJ": "Australian"
+			}
+		},
+		{
+			"tag": "NZL",
+			"red": 133,
+			"green": 119,
+			"blue": 157,
+			"graphical_culture": "western_european",
+			"capital": 1194,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NZL": "New Zealand",
+				"NZL_DEF": "New Zealand",
+				"NZL_ADJ": "New Zealander"
+			}
+		},
+		{
+			"tag": "TML",
+			"red": 183,
+			"green": 29,
+			"blue": 18,
+			"graphical_culture": "asian",
+			"capital": 1107,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TML": "Timor-Leste",
+				"TML_DEF": "the Democratic Republic of Timor-Leste",
+				"TML_ADJ": "Timorese"
+			}
+		},
+		{
+			"tag": "PNG",
+			"red": 183,
+			"green": 29,
+			"blue": 18,
+			"graphical_culture": "asian",
+			"capital": 1064,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PNG": "Papua New Guinea",
+				"PNG_DEF": "the Independent State of Papua New Guinea",
+				"PNG_ADJ": "Papuan"
+			}
+		},
+		{
+			"tag": "CBV",
+			"red": 0,
+			"green": 56,
+			"blue": 147,
+			"graphical_culture": "african",
+			"capital": 873,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"CBV": "Cabo Verde",
+				"CBV_DEF": "the Republic of Cabo Verde",
+				"CBV_ADJ": "Cabo Verdean"
+			}
+		},
+		{
+			"tag": "STP",
+			"red": 0,
+			"green": 56,
+			"blue": 147,
+			"graphical_culture": "african",
+			"capital": 1032,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"STP": "Sao Tome and Principe",
+				"STP_DEF": "the Democratic Republic of Sao Tome and Principe",
+				"STP_ADJ": "Santomeann"
+			}
+		},
+		{
+			"tag": "BAH",
+			"red": 0,
+			"green": 176,
+			"blue": 204,
+			"graphical_culture": "southamerican",
+			"capital": 501,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BAH": "The Bahamas",
+				"BAH_DEF": "the Commonwealth of The Bahamas",
+				"BAH_ADJ": "Bahamian"
+			}
+		},
+		{
+			"tag": "TRI",
+			"red": 216,
+			"green": 60,
+			"blue": 84,
+			"graphical_culture": "southamerican",
+			"capital": 786,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TRI": "Trinidad and Tobago",
+				"TRI_DEF": "the Republic of Trinidad and Tobago",
+				"TRI_ADJ": "Trinidadian"
+			}
+		},
+		{
+			"tag": "GRN",
+			"red": 7,
+			"green": 158,
+			"blue": 37,
+			"graphical_culture": "southamerican",
+			"capital": 776,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"GRN": "Grenada",
+				"GRN_DEF": "Grenada",
+				"GRN_ADJ": "Grenadian"
+			}
+		},
+		{
+			"tag": "BRB",
+			"red": 196,
+			"green": 161,
+			"blue": 23,
+			"graphical_culture": "southamerican",
+			"capital": 761,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BRB": "Barbados",
+				"BRB_DEF": "Barbados",
+				"BRB_ADJ": "Barbadian"
+			}
+		},
+		{
+			"tag": "SVG",
+			"red": 96,
+			"green": 196,
+			"blue": 196,
+			"graphical_culture": "southamerican",
+			"capital": 760,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SVG": "Saint Vincent and the Grenadines",
+				"SVG_DEF": "Saint Vincent and the Grenadines",
+				"SVG_ADJ": "Saint Vincentian"
+			}
+		},
+		{
+			"tag": "STL",
+			"red": 102,
+			"green": 204,
+			"blue": 155,
+			"graphical_culture": "southamerican",
+			"capital": 753,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"STL": "Saint Lucia",
+				"STL_DEF": "Saint Lucia",
+				"STL_ADJ": "Saint Lucian"
+			}
+		},
+		{
+			"tag": "DOM",
+			"red": 0,
+			"green": 76,
+			"blue": 43,
+			"graphical_culture": "southamerican",
+			"capital": 732,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"DOM": "Dominica",
+				"DOM_DEF": "the Commonwealth of Dominica",
+				"DOM_ADJ": "Dominican"
+			}
+		},
+		{
+			"tag": "SKN",
+			"red": 153,
+			"green": 45,
+			"blue": 149,
+			"graphical_culture": "southamerican",
+			"capital": 704,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SKN": "Saint Kitts and Nevis",
+				"SKN_DEF": "the Federation of Saint Kitts and Nevis",
+				"SKN_ADJ": "Kittitian"
+			}
+		},
+		{
+			"tag": "ATB",
+			"red": 157,
+			"green": 156,
+			"blue": 190,
+			"graphical_culture": "southamerican",
+			"capital": 701,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"ATB": "Antigua and Barbuda",
+				"ATB_DEF": "Antigua and Barbuda",
+				"ATB_ADJ": "Antiguan"
 			}
 		}
 	]
