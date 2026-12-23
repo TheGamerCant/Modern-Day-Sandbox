@@ -156,6 +156,18 @@ INS = {
 	color = rgb { 16 48 114 }
 	color_ui = rgb { 16 48 114 }
 }
+MLY = {
+	color = rgb { 147 0 0 }
+	color_ui = rgb { 147 0 0 }
+}
+SNG = {
+	color = rgb { 198 51 63 }
+	color_ui = rgb { 198 51 63 }
+}
+BRN = {
+	color = rgb { 211 163 23 }
+	color_ui = rgb { 211 163 23 }
+}
 EST = {
 	color = rgb { 4 111 143 }
 	color_ui = rgb { 4 111 143 }
@@ -424,6 +436,10 @@ BAN = {
 	color = rgb { 27 58 17 }
 	color_ui = rgb { 27 58 17 }
 }
+SRL = {
+	color = rgb { 120 0 35 }
+	color_ui = rgb { 120 0 35 }
+}
 NPL = {
 	color = rgb { 207 189 227 }
 	color_ui = rgb { 207 189 227 }
@@ -565,8 +581,8 @@ MAU = {
 	color_ui = rgb { 170 175 31 }
 }
 SEN = {
-	color = rgb { 187 141 47 }
-	color_ui = rgb { 187 141 47 }
+	color = rgb { 0 88 7 }
+	color_ui = rgb { 0 88 7 }
 }
 GAM = {
 	color = rgb { 12 28 147 }
@@ -585,8 +601,8 @@ SIE = {
 	color_ui = rgb { 58 138 149 }
 }
 GHA = {
-	color = rgb { 193 139 58 }
-	color_ui = rgb { 193 139 58 }
+	color = rgb { 224 183 0 }
+	color_ui = rgb { 224 183 0 }
 }
 LIB = {
 	color = rgb { 133 119 157 }
@@ -605,8 +621,8 @@ TOG = {
 	color_ui = rgb { 127 59 147 }
 }
 BEN = {
-	color = rgb { 21 84 58 }
-	color_ui = rgb { 21 84 58 }
+	color = rgb { 143 16 8 }
+	color_ui = rgb { 143 16 8 }
 }
 NGR = {
 	color = rgb { 209 146 115 }
@@ -615,6 +631,30 @@ NGR = {
 CHD = {
 	color = rgb { 178 209 178 }
 	color_ui = rgb { 178 209 178 }
+}
+CMR = {
+	color = rgb { 201 190 67 }
+	color_ui = rgb { 201 190 67 }
+}
+CAR = {
+	color = rgb { 23 149 56 }
+	color_ui = rgb { 23 149 56 }
+}
+GAB = {
+	color = rgb { 102 193 178 }
+	color_ui = rgb { 102 193 178 }
+}
+EQG = {
+	color = rgb { 62 74 0 }
+	color_ui = rgb { 62 74 0 }
+}
+CGO = {
+	color = rgb { 187 0 0 }
+	color_ui = rgb { 187 0 0 }
+}
+MAD = {
+	color = rgb { 204 70 20 }
+	color_ui = rgb { 204 70 20 }
 }
 DRC = {
 	color = rgb { 0 99 198 }
@@ -637,12 +677,12 @@ UGA = {
 	color_ui = rgb { 198 116 1 }
 }
 ERI = {
-	color = rgb { 71 130 77 }
-	color_ui = rgb { 71 130 77 }
+	color = rgb { 5 44 14 }
+	color_ui = rgb { 5 44 14 }
 }
 DJI = {
-	color = rgb { 111 97 181 }
-	color_ui = rgb { 111 97 181 }
+	color = rgb { 20 89 134 }
+	color_ui = rgb { 20 89 134 }
 }
 SOM = {
 	color = rgb { 81 119 160 }
@@ -663,6 +703,14 @@ NMB = {
 RSA = {
 	color = rgb { 183 116 0 }
 	color_ui = rgb { 183 116 0 }
+}
+LES = {
+	color = rgb { 0 51 226 }
+	color_ui = rgb { 0 51 226 }
+}
+ESW = {
+	color = rgb { 109 12 212 }
+	color_ui = rgb { 109 12 212 }
 }
 ANG = {
 	color = rgb { 107 31 38 }
@@ -687,4 +735,24 @@ MLI = {
 NGA = {
 	color = rgb { 0 82 31 }
 	color_ui = rgb { 0 82 31 }
+}
+BOT = {
+	color = rgb { 116 181 224 }
+	color_ui = rgb { 116 181 224 }
+}
+ZIM = {
+	color = rgb { 0 86 0 }
+	color_ui = rgb { 0 86 0 }
+}
+ZAM = {
+	color = rgb { 219 132 78 }
+	color_ui = rgb { 219 132 78 }
+}
+MLW = {
+	color = rgb { 82 142 82 }
+	color_ui = rgb { 82 142 82 }
+}
+MZB = {
+	color = rgb { 120 16 52 }
+	color_ui = rgb { 120 16 52 }
 }

@@ -1051,6 +1051,51 @@
 			}
 		},
 		{
+			"tag": "MLY",
+			"red": 147,
+			"green": 0,
+			"blue": 0,
+			"graphical_culture": "asian",
+			"capital": 986,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MLY": "Malaysia",
+				"MLY_DEF": "Malaysia",
+				"MLY_ADJ": "Malaysian"
+			}
+		},
+		{
+			"tag": "SNG",
+			"red": 198,
+			"green": 51,
+			"blue": 63,
+			"graphical_culture": "asian",
+			"capital": 1033,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SNG": "Singapore",
+				"SNG_DEF": "the Republic of Singapore",
+				"SNG_ADJ": "Singaporean"
+			}
+		},
+		{
+			"tag": "BRN",
+			"red": 211,
+			"green": 163,
+			"blue": 23,
+			"graphical_culture": "asian",
+			"capital": 999,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"BRN": "Brunei",
+				"BRN_DEF": "Brunei Darussalam",
+				"BRN_ADJ": "Bruneian"
+			}
+		},
+		{
 			"tag": "EST",
 			"red": 4,
 			"green": 111,
@@ -2056,6 +2101,21 @@
 			}
 		},
 		{
+			"tag": "SRL",
+			"red": 120,
+			"green": 0,
+			"blue": 35,
+			"graphical_culture": "asian",
+			"capital": 969,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"SRL": "Sri Lanka",
+				"SRL_DEF": "the Democratic Socialist Republic of Sri Lanka",
+				"SRL_ADJ": "Sri Lankan"
+			}
+		},
+		{
 			"tag": "NPL",
 			"red": 207,
 			"green": 189,
@@ -2582,9 +2642,9 @@
 		},
 		{
 			"tag": "SEN",
-			"red": 187,
-			"green": 141,
-			"blue": 47,
+			"red": 0,
+			"green": 88,
+			"blue": 7,
 			"graphical_culture": "african",
 			"capital": 880,
 			"ideology": "IDEOLOGY_authoritarian",
@@ -2657,9 +2717,9 @@
 		},
 		{
 			"tag": "GHA",
-			"red": 193,
-			"green": 139,
-			"blue": 58,
+			"red": 224,
+			"green": 183,
+			"blue": 0,
 			"graphical_culture": "african",
 			"capital": 949,
 			"ideology": "IDEOLOGY_democratic",
@@ -2732,9 +2792,9 @@
 		},
 		{
 			"tag": "BEN",
-			"red": 21,
-			"green": 84,
-			"blue": 58,
+			"red": 143,
+			"green": 16,
+			"blue": 8,
 			"graphical_culture": "african",
 			"capital": 938,
 			"ideology": "IDEOLOGY_authoritarian",
@@ -2773,6 +2833,96 @@
 				"CHD": "Chad",
 				"CHD_DEF": "the Republic of Chad",
 				"CHD_ADJ": "Chadian"
+			}
+		},
+		{
+			"tag": "CMR",
+			"red": 201,
+			"green": 190,
+			"blue": 67,
+			"graphical_culture": "african",
+			"capital": 988,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CMR": "Cameroon",
+				"CMR_DEF": "the Republic of Cameroon",
+				"CMR_ADJ": "Cameroonian"
+			}
+		},
+		{
+			"tag": "CAR",
+			"red": 23,
+			"green": 149,
+			"blue": 56,
+			"graphical_culture": "african",
+			"capital": 952,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CAR": "Central African Republic",
+				"CAR_DEF": "the Central African Republic",
+				"CAR_ADJ": "Central African"
+			}
+		},
+		{
+			"tag": "GAB",
+			"red": 102,
+			"green": 193,
+			"blue": 178,
+			"graphical_culture": "african",
+			"capital": 1025,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"GAB": "Gabon",
+				"GAB_DEF": "the Gabonese Republic",
+				"GAB_ADJ": "Gabonese"
+			}
+		},
+		{
+			"tag": "EQG",
+			"red": 62,
+			"green": 74,
+			"blue": 0,
+			"graphical_culture": "african",
+			"capital": 1015,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"EQG": "Equatorial Guinea",
+				"EQG_DEF": "the Republic of Equatorial Guinea",
+				"EQG_ADJ": "Equatoguinean"
+			}
+		},
+		{
+			"tag": "CGO",
+			"red": 187,
+			"green": 0,
+			"blue": 0,
+			"graphical_culture": "african",
+			"capital": 1016,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CGO": "Republic of the Congo",
+				"CGO_DEF": "the Republic of the Congo",
+				"CGO_ADJ": "Congolese"
+			}
+		},
+		{
+			"tag": "MAD",
+			"red": 204,
+			"green": 70,
+			"blue": 20,
+			"graphical_culture": "african",
+			"capital": 1129,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MAD": "Madagascar",
+				"MAD_DEF": "the Republic of Madagascar",
+				"MAD_ADJ": "Malagasy"
 			}
 		},
 		{
@@ -2956,6 +3106,36 @@
 			}
 		},
 		{
+			"tag": "LES",
+			"red": 0,
+			"green": 51,
+			"blue": 226,
+			"graphical_culture": "african",
+			"capital": 1202,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"LES": "Lesoto",
+				"LES_DEF": "the Kingdom of Lesotho",
+				"LES_ADJ": "Basotho"
+			}
+		},
+		{
+			"tag": "ESW",
+			"red": 109,
+			"green": 12,
+			"blue": 212,
+			"graphical_culture": "african",
+			"capital": 1195,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ESW": "Eswatini",
+				"ESW_DEF": "the Kingdom of Eswatini",
+				"ESW_ADJ": "Swazi"
+			}
+		},
+		{
 			"tag": "ANG",
 			"red": 107,
 			"green": 31,
@@ -3043,6 +3223,81 @@
 				"NGA": "Nigeria",
 				"NGA_DEF": "the Federal Republic of Nigeria",
 				"NGA_ADJ": "Nigerian"
+			}
+		},
+		{
+			"tag": "BOT",
+			"red": 116,
+			"green": 181,
+			"blue": 224,
+			"graphical_culture": "african",
+			"capital": 1183,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"BOT": "Botswana",
+				"BOT_DEF": "the Republic of Botswana",
+				"BOT_ADJ": "Botswanan"
+			}
+		},
+		{
+			"tag": "ZIM",
+			"red": 0,
+			"green": 86,
+			"blue": 0,
+			"graphical_culture": "african",
+			"capital": 1150,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ZIM": "Zimbabwe",
+				"ZIM_DEF": "the Republic of Zimbabwe",
+				"ZIM_ADJ": "Zimbabwean"
+			}
+		},
+		{
+			"tag": "ZAM",
+			"red": 219,
+			"green": 132,
+			"blue": 78,
+			"graphical_culture": "african",
+			"capital": 1128,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"ZAM": "Zambia",
+				"ZAM_DEF": "the Republic of Zambia",
+				"ZAM_ADJ": "Zambian"
+			}
+		},
+		{
+			"tag": "MLW",
+			"red": 82,
+			"green": 142,
+			"blue": 82,
+			"graphical_culture": "african",
+			"capital": 1115,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MLW": "Malawi",
+				"MLW_DEF": "the Republic of Malawi",
+				"MLW_ADJ": "Malawian"
+			}
+		},
+		{
+			"tag": "MZB",
+			"red": 120,
+			"green": 16,
+			"blue": 52,
+			"graphical_culture": "african",
+			"capital": 1175,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"MZB": "Mozambique",
+				"MZB_DEF": "the Republic of Mozambique",
+				"MZB_ADJ": "Mozambican"
 			}
 		}
 	]
