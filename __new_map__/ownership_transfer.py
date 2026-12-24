@@ -7,8 +7,8 @@ NEW_STATE_FILES = list(Path("D:/GitHub/Modern-Day-Sandbox/history/states").glob(
 
 COUNTRIES_JSON = Path("D:/GitHub/Modern-Day-Sandbox/__code__/country_maker/countries.json")
 
-ADDED_STATES = sorted([285, 678, 925, 1133, 1136, 1151, 1159, 1183])
-#ADDED_STATES = []
+#ADDED_STATES = sorted([285, 678, 925, 1133, 1136, 1151, 1159, 1183])
+ADDED_STATES = []
 
 def main():
     old_state_id_to_owner: dict[int, list[tuple[str, str]]] = {}
@@ -27,9 +27,11 @@ def main():
             old_state_id_to_owner[state_id] = l
 
 
-    old_to_new_state_ids = [
-        old_id + bisect_right(ADDED_STATES, old_id)
-        for old_id in range(len(OLD_STATE_FILES) + 1)
+    total = len(OLD_STATE_FILES) + len(ADDED_STATES)
+
+    old_to_new_state_ids = [0] + [
+        new_id for new_id in range(1, total + 1)
+        if new_id not in ADDED_STATES
     ]
     new_to_old_state_ids = {s: i for i, s in enumerate(old_to_new_state_ids)}
 

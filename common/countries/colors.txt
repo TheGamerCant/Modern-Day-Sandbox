@@ -769,8 +769,8 @@ TML = {
 	color_ui = rgb { 183 29 18 }
 }
 PNG = {
-	color = rgb { 107 22 15 }
-	color_ui = rgb { 107 22 15 }
+	color = rgb { 183 29 18 }
+	color_ui = rgb { 183 29 18 }
 }
 CBV = {
 	color = rgb { 0 56 147 }
@@ -871,4 +871,8 @@ NAU = {
 TUV = {
 	color = rgb { 1 33 105 }
 	color_ui = rgb { 1 33 105 }
+}
+KIR = {
+	color = rgb { 0 97 101 }
+	color_ui = rgb { 0 97 101 }
 }
