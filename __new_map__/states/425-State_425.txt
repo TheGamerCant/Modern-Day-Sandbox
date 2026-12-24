@@ -1,0 +1,14 @@
+state={
+	id=425
+	name="STATE_425"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SOS
+		add_core_of = SOS
+		add_claim_by = GEO
+	}
+	provinces={
+		6564 6620 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=298
+	name="STATE_298"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = FRA
+		add_core_of = FRA
+	}
+	provinces={
+		4653 4742 4847 4848 4934 4977 5015 5028 5029 5096 5154 5170 5191 5207 5314 5352 
+	}
+}

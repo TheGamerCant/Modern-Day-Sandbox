@@ -1,0 +1,13 @@
+state={
+	id=1024
+	name="STATE_1024"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = EQG
+		add_core_of = EQG
+	}
+	provinces={
+		13983 14040 
+	}
+}

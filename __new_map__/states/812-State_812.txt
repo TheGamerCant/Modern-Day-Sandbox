@@ -1,0 +1,13 @@
+state={
+	id=812
+	name="STATE_812"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PAN
+		add_core_of = PAN
+	}
+	provinces={
+		11377 11508 11536 
+	}
+}

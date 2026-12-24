@@ -1,0 +1,13 @@
+state={
+	id=885
+	name="STATE_885"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SEN
+		add_core_of = SEN
+	}
+	provinces={
+		12314 12418 12450 12488 12624 12644 
+	}
+}

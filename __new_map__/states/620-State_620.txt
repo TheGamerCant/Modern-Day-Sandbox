@@ -1,0 +1,13 @@
+state={
+	id=620
+	name="STATE_620"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TUN
+		add_core_of = TUN
+	}
+	provinces={
+		8948 
+	}
+}

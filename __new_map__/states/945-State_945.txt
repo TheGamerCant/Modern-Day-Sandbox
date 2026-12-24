@@ -1,0 +1,13 @@
+state={
+	id=945
+	name="STATE_945"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BRA
+		add_core_of = BRA
+	}
+	provinces={
+		12931 
+	}
+}

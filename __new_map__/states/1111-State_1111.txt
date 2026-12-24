@@ -1,0 +1,13 @@
+state={
+	id=1111
+	name="STATE_1111"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PAR
+		add_core_of = PAR
+	}
+	provinces={
+		15034 15035 15125 15167 15188 15223 15231 15238 15247 15261 15271 15272 15295 15300 15315 15353 15362 
+	}
+}

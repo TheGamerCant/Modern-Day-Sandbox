@@ -1,0 +1,13 @@
+state={
+	id=51
+	name="STATE_51"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NWY
+		add_core_of = NWY
+	}
+	provinces={
+		605 627 637 641 648 680 715 721 726 762 772 785 839 863 864 893 916 917 945 956 968 969 1002 1061 1075 1076 1077 1134 1169 1203 1219 1279 1280 1359 1384 
+	}
+}

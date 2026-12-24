@@ -1,0 +1,13 @@
+state={
+	id=255
+	name="STATE_255"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CZE
+		add_core_of = CZE
+	}
+	provinces={
+		3883 3906 3979 3980 4033 4034 4081 4082 4098 4099 4119 4150 4151 4173 4205 4255 4256 4328 4342 4375 4436 4505 4552 
+	}
+}

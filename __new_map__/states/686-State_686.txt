@@ -1,0 +1,13 @@
+state={
+	id=686
+	name="STATE_686"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = JAM
+		add_core_of = JAM
+	}
+	provinces={
+		9597 9672 
+	}
+}

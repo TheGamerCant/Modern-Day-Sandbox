@@ -1,0 +1,13 @@
+state={
+	id=323
+	name="STATE_323"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = HUN
+		add_core_of = HUN
+	}
+	provinces={
+		4938 5017 5031 5053 5212 5213 5242 5277 5318 5337 5391 5427 5459 5563 
+	}
+}

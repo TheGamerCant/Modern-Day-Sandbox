@@ -1,0 +1,13 @@
+state={
+	id=1134
+	name="STATE_1134"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BRA
+		add_core_of = BRA
+	}
+	provinces={
+		15332 15334 15335 15345 15348 15377 15389 15418 15425 15442 15454 15463 
+	}
+}

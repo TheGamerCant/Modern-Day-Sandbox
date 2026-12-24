@@ -1,0 +1,14 @@
+state={
+	id=317
+	name="STATE_317"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TRZ
+		add_core_of = TRZ
+		add_core_of = MOL
+	}
+	provinces={
+		4899 5231 
+	}
+}

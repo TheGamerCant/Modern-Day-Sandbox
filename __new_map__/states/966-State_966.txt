@@ -1,0 +1,13 @@
+state={
+	id=966
+	name="STATE_966"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = FSM
+		add_core_of = FSM
+	}
+	provinces={
+		13160 
+	}
+}

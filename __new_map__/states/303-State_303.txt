@@ -1,0 +1,13 @@
+state={
+	id=303
+	name="STATE_303"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MON
+		add_core_of = MON
+	}
+	provinces={
+		4755 4888 4970 4992 5009 5282 5305 5368 5399 5412 5431 5537 5581 5625 5663 5708 5725 5868 5904 5925 5961 6013 6101 6239 6240 6241 6275 6407 6459 
+	}
+}

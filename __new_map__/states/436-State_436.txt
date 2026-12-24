@@ -1,0 +1,13 @@
+state={
+	id=436
+	name="STATE_436"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = UZB
+		add_core_of = UZB
+	}
+	provinces={
+		6713 6855 6935 6971 7018 7042 7043 
+	}
+}

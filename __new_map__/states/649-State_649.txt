@@ -1,0 +1,13 @@
+state={
+	id=649
+	name="STATE_649"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LBA
+		add_core_of = LBA
+	}
+	provinces={
+		9190 9191 9236 9252 9360 9378 9402 9415 9449 9464 9621 9637 9719 
+	}
+}

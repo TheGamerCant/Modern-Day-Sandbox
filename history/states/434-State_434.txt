@@ -4,10 +4,10 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = TMS
-		add_core_of = TMS
+		owner = PRC
+		add_core_of = PRC
 	}
 	provinces={
-		6695 7075 7076 7182 7382 7398 7488 7510 7616 7802 
+		6636 6708 6742 6791 6848 6864 6878 6980 6981 6997 7013 7033 7077 7088 7108 7125 7281 
 	}
 }

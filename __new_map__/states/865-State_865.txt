@@ -1,0 +1,13 @@
+state={
+	id=865
+	name="STATE_865"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ERI
+		add_core_of = ERI
+	}
+	provinces={
+		12068 12144 12285 12298 12330 12401 12416 12422 12453 12527 
+	}
+}

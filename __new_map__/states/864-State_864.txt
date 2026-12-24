@@ -1,0 +1,13 @@
+state={
+	id=864
+	name="STATE_864"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = THA
+		add_core_of = THA
+	}
+	provinces={
+		12064 12123 12186 12198 12210 12247 12269 12287 12310 12376 12430 
+	}
+}

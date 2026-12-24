@@ -3524,6 +3524,216 @@
 				"ATB_DEF": "Antigua and Barbuda",
 				"ATB_ADJ": "Antiguan"
 			}
+		},
+		{
+			"tag": "CMS",
+			"red": 209,
+			"green": 205,
+			"blue": 138,
+			"graphical_culture": "african",
+			"capital": 1128,
+			"ideology": "IDEOLOGY_authoritarian",
+			"elections_allowed": "no",
+			"localisation": {
+				"CMS": "Comoros",
+				"CMS_DEF": "the Union of Comoros",
+				"CMS_ADJ": "Comorian"
+			}
+		},
+		{
+			"tag": "SEY",
+			"red": 105,
+			"green": 186,
+			"blue": 121,
+			"graphical_culture": "african",
+			"capital": 1079,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SEY": "Seychelles",
+				"SEY_DEF": "the Republic of Seychelles",
+				"SEY_ADJ": "Seychellois"
+			}
+		},
+		{
+			"tag": "MRT",
+			"red": 167,
+			"green": 50,
+			"blue": 86,
+			"graphical_culture": "african",
+			"capital": 1175,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MRT": "Mauritius",
+				"MRT_DEF": "the Republic of Mauritius",
+				"MRT_ADJ": "Mauritian"
+			}
+		},
+		{
+			"tag": "MLD",
+			"red": 101,
+			"green": 147,
+			"blue": 170,
+			"graphical_culture": "asian",
+			"capital": 986,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MLD": "Mauritius",
+				"MLD_DEF": "the Republic of Mauritius",
+				"MLD_ADJ": "Mauritian"
+			}
+		},
+		{
+			"tag": "SOL",
+			"red": 33,
+			"green": 132,
+			"blue": 51,
+			"graphical_culture": "asian",
+			"capital": 1100,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SOL": "Solomon Islands",
+				"SOL_DEF": "Solomon Islands",
+				"SOL_ADJ": "Solomonese"
+			}
+		},
+		{
+			"tag": "VAN",
+			"red": 200,
+			"green": 124,
+			"blue": 31,
+			"graphical_culture": "asian",
+			"capital": 1143,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"VAN": "Vanuatu",
+				"VAN_DEF": "the Republic of Vanuatu",
+				"VAN_ADJ": "Vanuatuan"
+			}
+		},
+		{
+			"tag": "FIJ",
+			"red": 98,
+			"green": 181,
+			"blue": 229,
+			"graphical_culture": "asian",
+			"capital": 1158,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"FIJ": "Fiji",
+				"FIJ_DEF": "the Republic of Fiji",
+				"FIJ_ADJ": "Fijian"
+			}
+		},
+		{
+			"tag": "TON",
+			"red": 167,
+			"green": 0,
+			"blue": 0,
+			"graphical_culture": "asian",
+			"capital": 1170,
+			"ideology": "IDEOLOGY_hybrid_regime",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TON": "Tonga",
+				"TON_DEF": "the Kingdom of Tonga",
+				"TON_ADJ": "Tongan"
+			}
+		},
+		{
+			"tag": "SAM",
+			"red": 50,
+			"green": 0,
+			"blue": 79,
+			"graphical_culture": "asian",
+			"capital": 1141,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"SAM": "Samoa",
+				"SAM_DEF": "the Independent State of Samoa",
+				"SAM_ADJ": "Samoan"
+			}
+		},
+		{
+			"tag": "PLU",
+			"red": 216,
+			"green": 216,
+			"blue": 14,
+			"graphical_culture": "asian",
+			"capital": 977,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"PLU": "Palau",
+				"PLU_DEF": "the Republic of Palau",
+				"PLU_ADJ": "Palauan"
+			}
+		},
+		{
+			"tag": "FSM",
+			"red": 142,
+			"green": 194,
+			"blue": 229,
+			"graphical_culture": "asian",
+			"capital": 969,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"FSM": "Micronesia",
+				"FSM_DEF": "the Federated States of Micronesia",
+				"FSM_ADJ": "Micronesian"
+			}
+		},
+		{
+			"tag": "MSH",
+			"red": 225,
+			"green": 118,
+			"blue": 0,
+			"graphical_culture": "asian",
+			"capital": 946,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"MSH": "Marshall Islands",
+				"MSH_DEF": "the Republic of the Marshall Islands",
+				"MSH_ADJ": "Marshall Islander"
+			}
+		},
+		{
+			"tag": "NAU",
+			"red": 1,
+			"green": 33,
+			"blue": 105,
+			"graphical_culture": "asian",
+			"capital": 1049,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"NAU": "Nauru",
+				"NAU_DEF": "the Republic of Naoero",
+				"NAU_ADJ": "Nauruan"
+			}
+		},
+		{
+			"tag": "TUV",
+			"red": 1,
+			"green": 33,
+			"blue": 105,
+			"graphical_culture": "asian",
+			"capital": 1090,
+			"ideology": "IDEOLOGY_democratic",
+			"elections_allowed": "yes",
+			"localisation": {
+				"TUV": "Tuvalu",
+				"TUV_DEF": "Tuvalu",
+				"TUV_ADJ": "Tuvaluan"
+			}
 		}
 	]
 }

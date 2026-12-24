@@ -1,0 +1,13 @@
+state={
+	id=539
+	name="STATE_539"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PAK
+		add_core_of = PAK
+	}
+	provinces={
+		8101 8135 8194 8260 8319 8338 8424 8451 8452 8593 
+	}
+}

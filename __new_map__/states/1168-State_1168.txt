@@ -1,0 +1,13 @@
+state={
+	id=1168
+	name="STATE_1168"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MRT
+		add_core_of = MRT
+	}
+	provinces={
+		15775 
+	}
+}

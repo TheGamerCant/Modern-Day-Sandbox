@@ -1,0 +1,13 @@
+state={
+	id=763
+	name="STATE_763"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ROC
+		add_core_of = ROC
+	}
+	provinces={
+		10675 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=899
+	name="STATE_899"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ECU
+		add_core_of = ECU
+	}
+	provinces={
+		12446 12497 12548 12623 12652 12676 
+	}
+}

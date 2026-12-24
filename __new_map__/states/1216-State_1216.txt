@@ -1,0 +1,13 @@
+state={
+	id=1216
+	name="STATE_1216"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GBR
+		add_core_of = GBR
+	}
+	provinces={
+		16660 
+	}
+}

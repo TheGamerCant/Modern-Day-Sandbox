@@ -1,0 +1,13 @@
+state={
+	id=727
+	name="STATE_727"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = HON
+		add_core_of = HON
+	}
+	provinces={
+		10133 10134 10151 10200 10201 10253 10315 10330 10400 10429 10452 10519 
+	}
+}

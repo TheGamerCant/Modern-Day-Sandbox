@@ -1,0 +1,13 @@
+state={
+	id=840
+	name="STATE_840"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BUR
+		add_core_of = BUR
+	}
+	provinces={
+		11783 11784 11819 11847 
+	}
+}

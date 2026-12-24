@@ -1,0 +1,13 @@
+state={
+	id=574
+	name="STATE_574"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NCP
+		add_core_of = NCP
+	}
+	provinces={
+		8493 
+	}
+}

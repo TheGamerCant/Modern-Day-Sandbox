@@ -1,0 +1,13 @@
+state={
+	id=805
+	name="STATE_805"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = VEN
+		add_core_of = VEN
+	}
+	provinces={
+		11287 11299 11300 11414 11473 11480 11509 11539 11565 11612 11636 11653 11730 
+	}
+}

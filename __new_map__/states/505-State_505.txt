@@ -1,0 +1,13 @@
+state={
+	id=505
+	name="STATE_505"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = DPK
+		add_core_of = DPK
+	}
+	provinces={
+		7596 7674 7703 7758 7793 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=389
+	name="STATE_389"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MEX
+		add_core_of = MEX
+	}
+	provinces={
+		6079 6080 6105 6120 6197 6245 6278 6279 6613 6875 7310 7415 7773 7810 8202 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=431
+	name="STATE_431"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ALB
+		add_core_of = ALB
+	}
+	provinces={
+		6626 6642 6792 6880 6881 6947 6962 6997 7098 7119 7159 
+	}
+}

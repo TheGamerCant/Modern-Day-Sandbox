@@ -1,0 +1,13 @@
+state={
+	id=1199
+	name="STATE_1199"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = RSA
+		add_core_of = RSA
+	}
+	provinces={
+		16206 16224 16241 16247 16264 16287 16348 16349 16350 16362 16363 16365 16367 16375 
+	}
+}

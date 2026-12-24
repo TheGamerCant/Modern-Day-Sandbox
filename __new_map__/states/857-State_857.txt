@@ -1,0 +1,13 @@
+state={
+	id=857
+	name="STATE_857"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MLI
+		add_core_of = MLI
+	}
+	provinces={
+		11935 11974 12085 12215 12258 12259 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=1010
+	name="STATE_1010"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BOL
+		add_core_of = BOL
+	}
+	provinces={
+		13822 13885 13911 
+	}
+}

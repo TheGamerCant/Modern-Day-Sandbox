@@ -1,0 +1,14 @@
+state={
+	id=552
+	name="STATE_552"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PRC
+		add_core_of = PRC
+		add_core_of = TIB
+	}
+	provinces={
+		8304 
+	}
+}

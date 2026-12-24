@@ -1,0 +1,13 @@
+state={
+	id=701
+	name="STATE_701"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ATB
+		add_core_of = ATB
+	}
+	provinces={
+		9762 
+	}
+}

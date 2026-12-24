@@ -1,0 +1,13 @@
+state={
+	id=1050
+	name="STATE_1050"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TZN
+		add_core_of = TZN
+	}
+	provinces={
+		14299 14309 14348 14391 14392 14438 14439 14450 14476 14533 14581 14636 
+	}
+}

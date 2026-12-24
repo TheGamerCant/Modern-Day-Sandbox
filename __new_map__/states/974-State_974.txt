@@ -1,0 +1,13 @@
+state={
+	id=974
+	name="STATE_974"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PLU
+		add_core_of = PLU
+	}
+	provinces={
+		13344 
+	}
+}

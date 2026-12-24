@@ -1,0 +1,13 @@
+state={
+	id=361
+	name="STATE_361"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = UKR
+		add_core_of = UKR
+	}
+	provinces={
+		5566 5597 5641 5690 5785 5804 5848 5866 5902 6039 6069 
+	}
+}

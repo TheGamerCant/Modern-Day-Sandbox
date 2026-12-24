@@ -1,0 +1,13 @@
+state={
+	id=140
+	name="STATE_140"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = IRE
+		add_core_of = IRE
+	}
+	provinces={
+		2228 2286 
+	}
+}

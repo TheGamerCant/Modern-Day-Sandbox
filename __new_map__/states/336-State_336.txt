@@ -1,0 +1,13 @@
+state={
+	id=336
+	name="STATE_336"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LTN
+		add_core_of = LTN
+	}
+	provinces={
+		5194 
+	}
+}

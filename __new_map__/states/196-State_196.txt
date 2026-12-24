@@ -1,0 +1,13 @@
+state={
+	id=196
+	name="STATE_196"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		2969 3088 3089 3090 3091 3169 3170 3245 3246 3347 3348 3418 3419 3420 3523 3545 3546 3560 3593 3607 3608 3609 3647 3648 3669 3693 3747 3748 
+	}
+}

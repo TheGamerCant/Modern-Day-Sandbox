@@ -1,0 +1,13 @@
+state={
+	id=327
+	name="STATE_327"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = AUS
+		add_core_of = AUS
+	}
+	provinces={
+		4961 5084 5085 5100 5122 5174 5195 5227 5317 5378 
+	}
+}

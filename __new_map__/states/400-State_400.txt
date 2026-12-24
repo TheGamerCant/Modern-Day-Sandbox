@@ -1,0 +1,13 @@
+state={
+	id=400
+	name="STATE_400"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MCO
+		add_core_of = MCO
+	}
+	provinces={
+		6266 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=938
+	name="STATE_938"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BEN
+		add_core_of = BEN
+	}
+	provinces={
+		12832 12954 12961 13027 13112 13219 13326 13449 13519 13524 13555 
+	}
+}

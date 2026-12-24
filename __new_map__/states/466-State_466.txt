@@ -1,0 +1,13 @@
+state={
+	id=466
+	name="STATE_466"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GRE
+		add_core_of = GRE
+	}
+	provinces={
+		7099 7100 7242 7295 7329 7342 7392 7445 7469 
+	}
+}

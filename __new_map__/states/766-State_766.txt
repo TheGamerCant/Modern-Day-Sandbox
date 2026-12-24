@@ -1,0 +1,13 @@
+state={
+	id=766
+	name="STATE_766"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = OMA
+		add_core_of = OMA
+	}
+	provinces={
+		10705 
+	}
+}

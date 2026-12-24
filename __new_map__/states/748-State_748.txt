@@ -1,0 +1,14 @@
+state={
+	id=748
+	name="STATE_748"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SHW
+		add_core_of = SHW
+		add_claim_by = MOR
+	}
+	provinces={
+		10441 10562 10644 11098 11218 11460 11482 
+	}
+}

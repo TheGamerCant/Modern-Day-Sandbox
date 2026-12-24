@@ -1,0 +1,13 @@
+state={
+	id=931
+	name="STATE_931"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = DJI
+		add_core_of = DJI
+	}
+	provinces={
+		12783 12939 12940 12967 
+	}
+}

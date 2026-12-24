@@ -1,0 +1,13 @@
+state={
+	id=589
+	name="STATE_589"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CYP
+		add_core_of = CYP
+	}
+	provinces={
+		8645 8646 
+	}
+}

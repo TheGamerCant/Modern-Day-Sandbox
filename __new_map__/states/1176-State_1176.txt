@@ -1,0 +1,13 @@
+state={
+	id=1176
+	name="STATE_1176"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BOT
+		add_core_of = BOT
+	}
+	provinces={
+		15876 15877 15920 15938 15967 16029 16056 16114 
+	}
+}

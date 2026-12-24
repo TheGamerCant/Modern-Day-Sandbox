@@ -1,0 +1,13 @@
+state={
+	id=1051
+	name="STATE_1051"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = RWA
+		add_core_of = RWA
+	}
+	provinces={
+		14308 14341 14375 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=972
+	name="STATE_972"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LIB
+		add_core_of = LIB
+	}
+	provinces={
+		13334 13417 13424 13448 13523 13552 13564 13590 13597 13631 
+	}
+}

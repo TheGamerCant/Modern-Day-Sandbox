@@ -1,0 +1,13 @@
+state={
+	id=917
+	name="STATE_917"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GAM
+		add_core_of = GAM
+	}
+	provinces={
+		12613 12668 
+	}
+}

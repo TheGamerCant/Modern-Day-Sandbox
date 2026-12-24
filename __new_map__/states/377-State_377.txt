@@ -1,0 +1,13 @@
+state={
+	id=377
+	name="STATE_377"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ITA
+		add_core_of = ITA
+	}
+	provinces={
+		5889 5899 5932 5952 5953 5987 6019 6031 6064 6089 6145 
+	}
+}

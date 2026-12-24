@@ -769,8 +769,8 @@ TML = {
 	color_ui = rgb { 183 29 18 }
 }
 PNG = {
-	color = rgb { 183 29 18 }
-	color_ui = rgb { 183 29 18 }
+	color = rgb { 107 22 15 }
+	color_ui = rgb { 107 22 15 }
 }
 CBV = {
 	color = rgb { 0 56 147 }
@@ -815,4 +815,60 @@ SKN = {
 ATB = {
 	color = rgb { 157 156 190 }
 	color_ui = rgb { 157 156 190 }
+}
+CMS = {
+	color = rgb { 209 205 138 }
+	color_ui = rgb { 209 205 138 }
+}
+SEY = {
+	color = rgb { 105 186 121 }
+	color_ui = rgb { 105 186 121 }
+}
+MRT = {
+	color = rgb { 167 50 86 }
+	color_ui = rgb { 167 50 86 }
+}
+MLD = {
+	color = rgb { 101 147 170 }
+	color_ui = rgb { 101 147 170 }
+}
+SOL = {
+	color = rgb { 33 132 51 }
+	color_ui = rgb { 33 132 51 }
+}
+VAN = {
+	color = rgb { 200 124 31 }
+	color_ui = rgb { 200 124 31 }
+}
+FIJ = {
+	color = rgb { 98 181 229 }
+	color_ui = rgb { 98 181 229 }
+}
+TON = {
+	color = rgb { 167 0 0 }
+	color_ui = rgb { 167 0 0 }
+}
+SAM = {
+	color = rgb { 50 0 79 }
+	color_ui = rgb { 50 0 79 }
+}
+PLU = {
+	color = rgb { 216 216 14 }
+	color_ui = rgb { 216 216 14 }
+}
+FSM = {
+	color = rgb { 142 194 229 }
+	color_ui = rgb { 142 194 229 }
+}
+MSH = {
+	color = rgb { 225 118 0 }
+	color_ui = rgb { 225 118 0 }
+}
+NAU = {
+	color = rgb { 1 33 105 }
+	color_ui = rgb { 1 33 105 }
+}
+TUV = {
+	color = rgb { 1 33 105 }
+	color_ui = rgb { 1 33 105 }
 }

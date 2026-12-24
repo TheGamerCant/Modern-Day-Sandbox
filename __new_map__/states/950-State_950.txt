@@ -1,0 +1,13 @@
+state={
+	id=950
+	name="STATE_950"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TOG
+		add_core_of = TOG
+	}
+	provinces={
+		13017 13102 13252 13355 13464 13542 13554 13572 
+	}
+}

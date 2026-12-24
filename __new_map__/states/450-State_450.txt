@@ -1,0 +1,13 @@
+state={
+	id=450
+	name="STATE_450"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TUR
+		add_core_of = TUR
+	}
+	provinces={
+		6920 6950 7015 7059 7060 7085 7102 7179 7225 7226 
+	}
+}

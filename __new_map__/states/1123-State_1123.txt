@@ -1,0 +1,13 @@
+state={
+	id=1123
+	name="STATE_1123"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ZAM
+		add_core_of = ZAM
+	}
+	provinces={
+		15193 15234 15264 15274 15319 15336 15337 15349 15435 15458 15488 15520 15521 15546 15557 15580 
+	}
+}

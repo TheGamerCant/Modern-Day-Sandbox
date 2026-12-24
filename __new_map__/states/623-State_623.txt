@@ -1,0 +1,13 @@
+state={
+	id=623
+	name="STATE_623"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PAK
+		add_core_of = PAK
+	}
+	provinces={
+		8977 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=921
+	name="STATE_921"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PRU
+		add_core_of = PRU
+	}
+	provinces={
+		12642 12768 12838 12923 12944 12988 13031 13074 13118 13125 13144 13205 13237 13248 13383 13396 
+	}
+}

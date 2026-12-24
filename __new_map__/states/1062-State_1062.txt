@@ -1,0 +1,13 @@
+state={
+	id=1062
+	name="STATE_1062"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BRD
+		add_core_of = BRD
+	}
+	provinces={
+		14429 14513 14519 
+	}
+}

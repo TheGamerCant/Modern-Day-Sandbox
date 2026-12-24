@@ -1,0 +1,13 @@
+state={
+	id=251
+	name="STATE_251"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = POL
+		add_core_of = POL
+	}
+	provinces={
+		3851 3908 4003 
+	}
+}

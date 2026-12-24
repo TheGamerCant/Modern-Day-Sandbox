@@ -1,0 +1,13 @@
+state={
+	id=784
+	name="STATE_784"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = UAE
+		add_core_of = UAE
+	}
+	provinces={
+		11004 11062 11070 11109 11110 11121 11135 11168 11210 11247 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=854
+	name="STATE_854"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PHI
+		add_core_of = PHI
+	}
+	provinces={
+		11895 11987 12074 12075 12160 12178 12200 12272 12278 12296 12327 
+	}
+}

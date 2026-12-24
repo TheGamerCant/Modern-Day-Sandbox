@@ -1,0 +1,13 @@
+state={
+	id=1159
+	name="STATE_1159"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ARG
+		add_core_of = ARG
+	}
+	provinces={
+		15619 15654 15692 15716 15741 15744 15793 15806 
+	}
+}

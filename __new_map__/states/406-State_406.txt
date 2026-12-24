@@ -1,0 +1,14 @@
+state={
+	id=406
+	name="STATE_406"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ABK
+		add_core_of = ABK
+		add_claim_by = GEO
+	}
+	provinces={
+		6362 6470 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=940
+	name="STATE_940"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = VIE
+		add_core_of = VIE
+	}
+	provinces={
+		12880 12942 12960 12971 13043 13053 13061 13062 13071 13072 13087 13093 13108 13133 13158 13185 13192 13264 
+	}
+}

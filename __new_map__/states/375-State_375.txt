@@ -1,0 +1,13 @@
+state={
+	id=375
+	name="STATE_375"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BIH
+		add_core_of = BIH
+	}
+	provinces={
+		5876 5901 6020 
+	}
+}

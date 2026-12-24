@@ -1,0 +1,13 @@
+state={
+	id=981
+	name="STATE_981"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MLY
+		add_core_of = MLY
+	}
+	provinces={
+		13488 13602 13636 13641 13677 13679 13714 13736 13754 
+	}
+}

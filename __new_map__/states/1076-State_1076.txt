@@ -1,0 +1,13 @@
+state={
+	id=1076
+	name="STATE_1076"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SEY
+		add_core_of = SEY
+	}
+	provinces={
+		14643 
+	}
+}

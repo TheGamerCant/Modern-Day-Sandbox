@@ -1,0 +1,13 @@
+state={
+	id=1195
+	name="STATE_1195"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ESW
+		add_core_of = ESW
+	}
+	provinces={
+		16150 
+	}
+}

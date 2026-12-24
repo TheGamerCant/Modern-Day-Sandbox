@@ -1,0 +1,13 @@
+state={
+	id=93
+	name="STATE_93"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		1465 1609 1844 1883 1893 1983 2033 2053 2171 2183 2225 2335 
+	}
+}

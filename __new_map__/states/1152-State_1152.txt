@@ -1,0 +1,13 @@
+state={
+	id=1152
+	name="STATE_1152"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = FIJ
+		add_core_of = FIJ
+	}
+	provinces={
+		15559 15623 
+	}
+}

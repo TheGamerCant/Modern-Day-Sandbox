@@ -1,0 +1,13 @@
+state={
+	id=804
+	name="STATE_804"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NGR
+		add_core_of = NGR
+	}
+	provinces={
+		11272 
+	}
+}

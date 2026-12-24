@@ -1,0 +1,13 @@
+state={
+	id=564
+	name="STATE_564"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = IRN
+		add_core_of = IRN
+	}
+	provinces={
+		8403 8440 8481 8498 8499 8515 8561 
+	}
+}

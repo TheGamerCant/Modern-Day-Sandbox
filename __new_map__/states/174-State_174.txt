@@ -1,0 +1,13 @@
+state={
+	id=174
+	name="STATE_174"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = IRE
+		add_core_of = IRE
+	}
+	provinces={
+		2637 2699 2824 2875 2989 3026 3149 
+	}
+}

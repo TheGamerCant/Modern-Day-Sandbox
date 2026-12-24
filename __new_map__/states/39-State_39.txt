@@ -1,0 +1,13 @@
+state={
+	id=39
+	name="STATE_39"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		364 372 385 443 461 468 473 568 586 689 694 713 743 795 813 814 869 876 890 922 929 930 942 943 965 966 1015 1016 1050 1058 
+	}
+}

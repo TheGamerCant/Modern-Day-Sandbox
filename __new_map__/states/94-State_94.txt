@@ -1,0 +1,13 @@
+state={
+	id=94
+	name="STATE_94"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LAT
+		add_core_of = LAT
+	}
+	provinces={
+		1473 1497 1523 1589 1590 1644 1645 1658 1704 1724 1731 
+	}
+}

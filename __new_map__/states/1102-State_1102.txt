@@ -1,0 +1,13 @@
+state={
+	id=1102
+	name="STATE_1102"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = DRC
+		add_core_of = DRC
+	}
+	provinces={
+		14949 14983 15063 15089 15171 15190 15198 15207 15229 15235 15275 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=604
+	name="STATE_604"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LEB
+		add_core_of = LEB
+	}
+	provinces={
+		8775 8811 8949 9009 
+	}
+}

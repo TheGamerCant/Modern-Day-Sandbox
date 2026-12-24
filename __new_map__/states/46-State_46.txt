@@ -1,0 +1,13 @@
+state={
+	id=46
+	name="STATE_46"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = FIN
+		add_core_of = FIN
+	}
+	provinces={
+		482 496 516 525 531 557 562 589 590 591 600 601 628 629 633 634 676 697 716 727 733 758 775 833 841 848 
+	}
+}

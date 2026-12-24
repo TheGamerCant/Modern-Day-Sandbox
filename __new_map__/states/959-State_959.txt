@@ -1,0 +1,13 @@
+state={
+	id=959
+	name="STATE_959"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SSD
+		add_core_of = SSD
+	}
+	provinces={
+		13115 13164 13193 13364 13371 
+	}
+}

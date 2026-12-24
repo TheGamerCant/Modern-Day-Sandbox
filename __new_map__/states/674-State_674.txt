@@ -1,0 +1,14 @@
+state={
+	id=674
+	name="STATE_674"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ISR
+		add_core_of = ISR
+		add_claim_by = HMS
+	}
+	provinces={
+		9524 9641 9751 9967 
+	}
+}

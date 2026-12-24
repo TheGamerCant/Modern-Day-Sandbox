@@ -1,0 +1,13 @@
+state={
+	id=562
+	name="STATE_562"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ROK
+		add_core_of = ROK
+	}
+	provinces={
+		8380 8397 8410 8539 8552 8636 8691 
+	}
+}

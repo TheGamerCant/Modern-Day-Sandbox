@@ -1,0 +1,13 @@
+state={
+	id=965
+	name="STATE_965"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SIE
+		add_core_of = SIE
+	}
+	provinces={
+		13155 13162 13266 13286 13307 13317 13325 13369 
+	}
+}

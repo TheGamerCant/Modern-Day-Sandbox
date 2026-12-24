@@ -1,0 +1,13 @@
+state={
+	id=36
+	name="STATE_36"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		322 
+	}
+}

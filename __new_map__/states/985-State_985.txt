@@ -1,0 +1,13 @@
+state={
+	id=985
+	name="STATE_985"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PRU
+		add_core_of = PRU
+	}
+	provinces={
+		13563 13637 13665 13681 13755 13796 13797 13936 13942 13950 14068 
+	}
+}

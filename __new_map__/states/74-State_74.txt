@@ -1,0 +1,13 @@
+state={
+	id=74
+	name="STATE_74"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		1125 1126 1212 1232 1242 1303 1426 1427 1446 1471 1562 1585 1601 1626 1627 1664 1681 1688 1744 1771 1815 1816 1817 1850 1907 1923 1952 1953 1970 1971 
+	}
+}

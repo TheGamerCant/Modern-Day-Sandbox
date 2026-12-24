@@ -1,0 +1,14 @@
+state={
+	id=661
+	name="STATE_661"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PAL
+		add_core_of = PAL
+		add_claim_by = HMS
+	}
+	provinces={
+		9307 9484 
+	}
+}

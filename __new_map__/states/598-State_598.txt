@@ -1,0 +1,13 @@
+state={
+	id=598
+	name="STATE_598"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MOR
+		add_core_of = MOR
+	}
+	provinces={
+		8669 8695 8825 8886 8925 8959 8971 
+	}
+}

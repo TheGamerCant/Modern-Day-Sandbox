@@ -1,0 +1,13 @@
+state={
+	id=569
+	name="STATE_569"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SYR
+		add_core_of = SYR
+	}
+	provinces={
+		8445 8494 
+	}
+}

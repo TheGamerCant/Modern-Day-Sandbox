@@ -1,0 +1,13 @@
+state={
+	id=699
+	name="STATE_699"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GUA
+		add_core_of = GUA
+	}
+	provinces={
+		9748 9749 9979 10110 10127 10132 10241 10296 10314 10356 10379 10409 
+	}
+}

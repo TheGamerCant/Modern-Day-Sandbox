@@ -1,0 +1,13 @@
+state={
+	id=691
+	name="STATE_691"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = EGY
+		add_core_of = EGY
+	}
+	provinces={
+		9640 9659 9660 9688 9800 9842 9858 9943 9995 10058 10090 10227 
+	}
+}

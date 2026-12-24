@@ -1,0 +1,14 @@
+state={
+	id=610
+	name="STATE_610"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = HEZ
+		add_core_of = HEZ
+		add_core_of = LEB
+	}
+	provinces={
+		8827 
+	}
+}

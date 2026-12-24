@@ -1,0 +1,13 @@
+state={
+	id=825
+	name="STATE_825"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SUD
+		add_core_of = SUD
+	}
+	provinces={
+		11552 11553 11554 11674 11767 11898 11926 11936 12128 
+	}
+}

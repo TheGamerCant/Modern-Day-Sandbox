@@ -1,0 +1,13 @@
+state={
+	id=435
+	name="STATE_435"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NMA
+		add_core_of = NMA
+	}
+	provinces={
+		6708 6709 6721 6736 6775 6813 6840 6866 6983 
+	}
+}

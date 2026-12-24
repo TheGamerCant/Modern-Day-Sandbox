@@ -1,0 +1,13 @@
+state={
+	id=780
+	name="STATE_780"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = IND
+		add_core_of = IND
+	}
+	provinces={
+		10918 11008 11021 11046 11047 11075 11076 11137 11146 11159 11172 11226 11250 11333 11334 11344 11357 11384 11423 
+	}
+}

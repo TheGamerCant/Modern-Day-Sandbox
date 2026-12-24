@@ -1,0 +1,13 @@
+state={
+	id=709
+	name="STATE_709"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = KUW
+		add_core_of = KUW
+	}
+	provinces={
+		9931 9997 10068 10093 10138 
+	}
+}

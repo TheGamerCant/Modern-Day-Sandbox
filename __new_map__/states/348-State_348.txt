@@ -1,0 +1,13 @@
+state={
+	id=348
+	name="STATE_348"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = PRC
+		add_core_of = PRC
+	}
+	provinces={
+		5413 5414 5538 5651 5726 5763 5809 5852 5869 5905 6075 6134 6162 6194 6242 6255 6408 6432 6474 6489 6501 6683 
+	}
+}

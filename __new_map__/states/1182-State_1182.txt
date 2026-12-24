@@ -1,0 +1,13 @@
+state={
+	id=1182
+	name="STATE_1182"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NMB
+		add_core_of = NMB
+	}
+	provinces={
+		15992 
+	}
+}

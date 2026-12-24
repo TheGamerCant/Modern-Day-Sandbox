@@ -1,0 +1,13 @@
+state={
+	id=152
+	name="STATE_152"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BLR
+		add_core_of = BLR
+	}
+	provinces={
+		2381 2382 2487 2488 2498 2548 2641 2655 2656 2657 2669 2687 2720 2721 2746 2777 2811 2944 2955 2993 3111 3152 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=930
+	name="STATE_930"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GNB
+		add_core_of = GNB
+	}
+	provinces={
+		12780 12787 12873 
+	}
+}

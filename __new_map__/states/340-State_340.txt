@@ -1,0 +1,13 @@
+state={
+	id=340
+	name="STATE_340"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ROM
+		add_core_of = ROM
+	}
+	provinces={
+		5261 5364 5408 5534 5596 
+	}
+}

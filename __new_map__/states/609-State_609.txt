@@ -1,0 +1,13 @@
+state={
+	id=609
+	name="STATE_609"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ALG
+		add_core_of = ALG
+	}
+	provinces={
+		8826 8869 8888 8910 9045 9046 9058 9106 9175 9250 9332 9390 9482 9536 9566 9599 9683 9785 9900 9928 10017 10026 10136 10203 10401 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=366
+	name="STATE_366"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = KAZ
+		add_core_of = KAZ
+	}
+	provinces={
+		5646 5724 6057 6072 6419 6420 6454 6567 6622 6657 6658 6681 6696 6758 6767 6817 6883 6884 
+	}
+}

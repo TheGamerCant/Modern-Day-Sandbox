@@ -1,0 +1,13 @@
+state={
+	id=1046
+	name="STATE_1046"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NAU
+		add_core_of = NAU
+	}
+	provinces={
+		14235 
+	}
+}

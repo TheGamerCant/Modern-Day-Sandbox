@@ -1,0 +1,13 @@
+state={
+	id=1145
+	name="STATE_1145"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = AST
+		add_core_of = AST
+	}
+	provinces={
+		15460 15558 15645 15663 15664 15666 15689 15696 15700 15709 15777 15859 15916 15935 16024 16132 16231 
+	}
+}

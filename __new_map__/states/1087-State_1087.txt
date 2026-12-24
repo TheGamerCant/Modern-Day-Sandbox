@@ -1,0 +1,13 @@
+state={
+	id=1087
+	name="STATE_1087"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TUV
+		add_core_of = TUV
+	}
+	provinces={
+		14729 
+	}
+}

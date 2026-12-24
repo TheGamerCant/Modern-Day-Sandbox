@@ -1,0 +1,13 @@
+state={
+	id=1125
+	name="STATE_1125"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CMS
+		add_core_of = CMS
+	}
+	provinces={
+		15217 
+	}
+}

@@ -1,0 +1,14 @@
+state={
+	id=259
+	name="STATE_259"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BLG
+		add_core_of = BLG
+		add_core_of = WAL
+	}
+	provinces={
+		3962 3976 3977 3998 3999 4000 4061 4079 4274 
+	}
+}

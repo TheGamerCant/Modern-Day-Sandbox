@@ -1,0 +1,13 @@
+state={
+	id=906
+	name="STATE_906"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ETH
+		add_core_of = ETH
+	}
+	provinces={
+		12526 12588 12738 12774 12903 13067 
+	}
+}

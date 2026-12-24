@@ -1,0 +1,13 @@
+state={
+	id=211
+	name="STATE_211"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = GER
+		add_core_of = GER
+	}
+	provinces={
+		3098 3124 3254 3353 3374 3425 3459 3550 3619 3633 
+	}
+}

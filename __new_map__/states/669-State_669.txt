@@ -1,0 +1,13 @@
+state={
+	id=669
+	name="STATE_669"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = IRQ
+		add_core_of = IRQ
+	}
+	provinces={
+		9433 9551 9661 9662 9703 
+	}
+}

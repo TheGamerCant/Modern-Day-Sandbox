@@ -1,0 +1,13 @@
+state={
+	id=1194
+	name="STATE_1194"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NZL
+		add_core_of = NZL
+	}
+	provinces={
+		16105 16211 16222 16229 16243 16259 16296 16304 16327 16381 16405 16446 16499 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=754
+	name="STATE_754"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BUR
+		add_core_of = BUR
+	}
+	provinces={
+		10502 10635 10708 10852 10900 10920 11064 11113 11192 11215 11228 11309 11360 11407 11479 11523 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=362
+	name="STATE_362"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SRB
+		add_core_of = SRB
+	}
+	provinces={
+		5575 5770 5843 5956 
+	}
+}

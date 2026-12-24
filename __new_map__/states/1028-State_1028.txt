@@ -1,0 +1,13 @@
+state={
+	id=1028
+	name="STATE_1028"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = INS
+		add_core_of = INS
+	}
+	provinces={
+		14006 14013 14030 14085 14110 14127 14130 14144 14154 14171 14177 14206 14217 14218 14261 
+	}
+}

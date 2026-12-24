@@ -1,0 +1,13 @@
+state={
+	id=797
+	name="STATE_797"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		11132 11310 11396 
+	}
+}

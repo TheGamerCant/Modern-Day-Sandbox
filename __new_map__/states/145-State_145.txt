@@ -1,0 +1,13 @@
+state={
+	id=145
+	name="STATE_145"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = LIT
+		add_core_of = LIT
+	}
+	provinces={
+		2325 2406 2407 2448 2485 2486 2513 2582 
+	}
+}

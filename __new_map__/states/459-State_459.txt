@@ -1,0 +1,13 @@
+state={
+	id=459
+	name="STATE_459"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TMS
+		add_core_of = TMS
+	}
+	provinces={
+		7002 7105 7198 7425 7566 7592 7603 7618 7789 7804 7872 
+	}
+}

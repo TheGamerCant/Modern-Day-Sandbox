@@ -1,0 +1,13 @@
+state={
+	id=1045
+	name="STATE_1045"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = KEN
+		add_core_of = KEN
+	}
+	provinces={
+		14215 14319 14369 14477 14478 14542 14573 14595 
+	}
+}

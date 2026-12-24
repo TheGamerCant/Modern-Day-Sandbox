@@ -1,0 +1,13 @@
+state={
+	id=789
+	name="STATE_789"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = COS
+		add_core_of = COS
+	}
+	provinces={
+		11059 11117 11163 11233 11262 11268 11298 11363 
+	}
+}

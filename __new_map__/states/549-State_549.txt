@@ -1,0 +1,13 @@
+state={
+	id=549
+	name="STATE_549"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = AFG
+		add_core_of = AFG
+	}
+	provinces={
+		8259 8303 8376 8500 8516 8549 8574 8622 8623 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=49
+	name="STATE_49"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = DEN
+		add_core_of = DEN
+	}
+	provinces={
+		587 
+	}
+}

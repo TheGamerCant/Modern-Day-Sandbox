@@ -1,0 +1,13 @@
+state={
+	id=1107
+	name="STATE_1107"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TML
+		add_core_of = TML
+	}
+	provinces={
+		14993 15025 15030 
+	}
+}

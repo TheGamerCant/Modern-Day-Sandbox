@@ -1,0 +1,13 @@
+state={
+	id=413
+	name="STATE_413"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SPA
+		add_core_of = SPA
+	}
+	provinces={
+		6443 6444 6478 6493 6507 6577 6578 6597 6624 6667 6691 6730 6731 6732 6752 6761 6853 6862 6863 6893 6894 6914 6915 7031 7093 7094 7115 7221 
+	}
+}

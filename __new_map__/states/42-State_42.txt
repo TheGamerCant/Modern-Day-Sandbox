@@ -1,0 +1,13 @@
+state={
+	id=42
+	name="STATE_42"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SWE
+		add_core_of = SWE
+	}
+	provinces={
+		389 429 444 462 470 487 491 495 544 549 550 561 584 593 619 622 664 665 681 709 710 773 802 810 816 853 871 872 878 903 931 947 
+	}
+}

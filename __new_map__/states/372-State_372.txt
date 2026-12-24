@@ -1,0 +1,13 @@
+state={
+	id=372
+	name="STATE_372"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CRO
+		add_core_of = CRO
+	}
+	provinces={
+		5814 
+	}
+}

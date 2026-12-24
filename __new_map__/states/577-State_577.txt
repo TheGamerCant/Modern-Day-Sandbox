@@ -1,0 +1,13 @@
+state={
+	id=577
+	name="STATE_577"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = JAP
+		add_core_of = JAP
+	}
+	provinces={
+		8503 8540 8581 8630 8655 8682 8692 8722 8737 8755 8756 8771 8807 8843 8844 8906 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=430
+	name="STATE_430"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ADR
+		add_core_of = ADR
+	}
+	provinces={
+		6617 
+	}
+}

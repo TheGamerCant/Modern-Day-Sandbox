@@ -1,0 +1,13 @@
+state={
+	id=418
+	name="STATE_418"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = KOS
+		add_core_of = KOS
+	}
+	provinces={
+		6517 6538 6583 
+	}
+}

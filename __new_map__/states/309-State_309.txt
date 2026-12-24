@@ -1,0 +1,13 @@
+state={
+	id=309
+	name="STATE_309"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MOL
+		add_core_of = MOL
+	}
+	provinces={
+		4804 4867 4963 5034 5073 5176 5230 5264 5298 5321 5380 5515 
+	}
+}

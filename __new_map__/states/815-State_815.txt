@@ -1,0 +1,14 @@
+state={
+	id=815
+	name="STATE_815"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = HKG
+		add_core_of = HKG
+		add_core_of = PRC
+	}
+	provinces={
+		11440 
+	}
+}

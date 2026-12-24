@@ -1,0 +1,13 @@
+state={
+	id=288
+	name="STATE_288"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SVK
+		add_core_of = SVK
+	}
+	provinces={
+		4462 4463 4606 4658 4682 4697 4745 4761 4820 4839 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=1175
+	name="STATE_1175"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MZB
+		add_core_of = MZB
+	}
+	provinces={
+		15869 15879 15889 15969 15974 15979 16014 16018 16062 16126 16140 16151 16157 16167 16172 
+	}
+}

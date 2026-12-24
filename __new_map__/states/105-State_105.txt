@@ -1,0 +1,13 @@
+state={
+	id=105
+	name="STATE_105"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SWE
+		add_core_of = SWE
+	}
+	provinces={
+		1643 1730 1853 1885 1886 1895 1926 2000 2109 2144 
+	}
+}

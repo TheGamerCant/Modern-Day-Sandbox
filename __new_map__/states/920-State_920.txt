@@ -1,0 +1,13 @@
+state={
+	id=920
+	name="STATE_920"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BKF
+		add_core_of = BKF
+	}
+	provinces={
+		12630 12670 12841 12862 12936 12953 12991 13008 13025 
+	}
+}

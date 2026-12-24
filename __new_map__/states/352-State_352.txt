@@ -1,0 +1,13 @@
+state={
+	id=352
+	name="STATE_352"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SWI
+		add_core_of = SWI
+	}
+	provinces={
+		5425 
+	}
+}

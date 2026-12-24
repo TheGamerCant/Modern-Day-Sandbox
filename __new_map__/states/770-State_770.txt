@@ -1,0 +1,13 @@
+state={
+	id=770
+	name="STATE_770"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = NLD
+		add_core_of = NLD
+	}
+	provinces={
+		10754 
+	}
+}

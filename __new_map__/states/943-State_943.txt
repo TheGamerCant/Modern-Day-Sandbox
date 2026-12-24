@@ -1,0 +1,13 @@
+state={
+	id=943
+	name="STATE_943"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = MSH
+		add_core_of = MSH
+	}
+	provinces={
+		12909 
+	}
+}

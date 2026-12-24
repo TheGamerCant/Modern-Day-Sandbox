@@ -1,0 +1,13 @@
+state={
+	id=512
+	name="STATE_512"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TUR
+		add_core_of = TUR
+	}
+	provinces={
+		7698 7725 7735 7783 7784 7831 7832 7851 7852 7895 7905 7906 7907 7958 7959 7960 7961 7978 8005 8015 8030 8086 8099 8130 
+	}
+}

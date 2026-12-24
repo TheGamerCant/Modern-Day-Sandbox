@@ -1,0 +1,13 @@
+state={
+	id=833
+	name="STATE_833"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = KSA
+		add_core_of = KSA
+	}
+	provinces={
+		11696 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=491
+	name="STATE_491"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TAJ
+		add_core_of = TAJ
+	}
+	provinces={
+		7477 7512 7552 7593 7606 7682 7701 7726 7768 7821 7835 7885 
+	}
+}

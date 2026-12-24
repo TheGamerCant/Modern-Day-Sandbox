@@ -1,0 +1,13 @@
+state={
+	id=786
+	name="STATE_786"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = TRI
+		add_core_of = TRI
+	}
+	provinces={
+		11013 
+	}
+}

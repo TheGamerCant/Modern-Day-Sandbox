@@ -1,0 +1,13 @@
+state={
+	id=969
+	name="STATE_969"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SRL
+		add_core_of = SRL
+	}
+	provinces={
+		13304 13342 13392 13393 13465 13471 13487 13508 13517 13559 13560 13574 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=158
+	name="STATE_158"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SOV
+		add_core_of = SOV
+	}
+	provinces={
+		2489 2531 2599 2643 2672 2688 2689 2723 2779 2780 2852 2957 
+	}
+}

@@ -1,0 +1,13 @@
+state={
+	id=502
+	name="STATE_502"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = POR
+		add_core_of = POR
+	}
+	provinces={
+		7558 7559 7641 
+	}
+}

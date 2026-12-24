@@ -1,0 +1,13 @@
+state={
+	id=942
+	name="STATE_942"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = SOM
+		add_core_of = SOM
+	}
+	provinces={
+		12893 12984 13213 13280 
+	}
+}

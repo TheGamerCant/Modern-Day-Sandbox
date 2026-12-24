@@ -1,0 +1,13 @@
+state={
+	id=749
+	name="STATE_749"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = ELS
+		add_core_of = ELS
+	}
+	provinces={
+		10451 10506 10531 10539 
+	}
+}

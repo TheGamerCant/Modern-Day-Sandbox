@@ -1,0 +1,14 @@
+state={
+	id=244
+	name="STATE_244"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = BLG
+		add_core_of = BLG
+		add_core_of = VLA
+	}
+	provinces={
+		3709 3725 3751 3752 3768 3787 3815 3839 3880 3881 
+	}
+}
