@@ -15,7 +15,8 @@ using json = nlohmann::json;
 #define STB_IMAGE_IMPLEMENTATION
 #include "stb_image.h"
 
-void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<UnsignedInteger16>& statesToRunOn, Boolean& sortBuildingsFile, Vector<String>& presetLines) {
+void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<UnsignedInteger16>& statesToRunOn, Boolean& sortBuildingsFile, Vector<String>& presetLines,
+    Boolean& generateBuildings, Boolean& generateUnitstacks, Vector<UnsignedInteger16>& unitstackProvinces, Vector<String>& presetUnitstackLines) {
     std::ifstream file(jsonPath);
     json inputsJson = json::parse(file);
 
@@ -35,6 +36,31 @@ void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<Uns
 
 	if (inputsJson.contains("sort_buildings_file") && inputsJson["sort_buildings_file"].is_boolean()) {
 	    sortBuildingsFile = inputsJson["sort_buildings_file"].get<Boolean>();
+	}
+
+	if (inputsJson.contains("generate_buildings") && inputsJson["generate_buildings"].is_boolean()) {
+	    generateBuildings = inputsJson["generate_buildings"].get<Boolean>();
+	}
+	if (inputsJson.contains("generate_unitstacks") && inputsJson["generate_unitstacks"].is_boolean()) {
+	    generateUnitstacks = inputsJson["generate_unitstacks"].get<Boolean>();
+	}
+	// Provinces to regenerate unit stacks for; empty means every province
+	if (inputsJson.contains("unitstack_provinces") && inputsJson["unitstack_provinces"].is_array()) {
+	    unitstackProvinces = inputsJson["unitstack_provinces"].get<Vector<UnsignedInteger16>>();
+	}
+
+	// Hand placed unitstacks.txt lines, written out exactly as given whenever unit stacks are generated
+	if (inputsJson.contains("preset_unitstacks")) {
+	    if (!inputsJson["preset_unitstacks"].is_array()) {
+	        FatalError("'preset_unitstacks' in " + jsonPath + " must be a list of unitstacks.txt lines");
+	    }
+
+	    for (const auto& entry : inputsJson["preset_unitstacks"]) {
+	        if (!entry.is_string()) {
+	            FatalError("Every 'preset_unitstacks' entry in " + jsonPath + " must be a string, got " + entry.dump());
+	        }
+	        presetUnitstackLines.push_back(entry.get<String>());
+	    }
 	}
 
 	// Hand placed buildings.txt lines, written out exactly as given on every run
@@ -1653,6 +1679,414 @@ void WriteBuildings(
         lines.size() - keptCount - presetsWritten.size(), presetsWritten.size(), GetTimeElapsedFromStart(generateBuildingsStartTime));
 }
 
+// ----Unit stacks----
+// Recreates the game's own map/unitstacks.txt generation. Worked out from a file the
+// game generated, so the rules below are reverse engineered, not documented:
+//  - Every land and sea province gets stacks; lakes and province 0 get none.
+//  - Type 0 (standing) sits on the floored mean of the province's pixels.
+//  - The last column is 0.04 x the province's smaller bounding box side, measured in
+//    2x2 pixel cells.
+//  - Types 1-8 (moving) are one per neighbour (lakes included, then extra
+//    adjacencies.csv links), in the order their shared border is first met scanning
+//    the map bottom up, capped at 8. Each sits halfway from the centre towards a point
+//    on that border. This border point is the one rule not fully solved: the stand-in
+//    used here (rounded mean of the longest stretch of shared border) matches the game
+//    exactly for a little under half of these stacks and is otherwise a pixel or two out.
+//  - Types 9/10 (attacking/defending) sit 0.36 x the cell width either side of the centre.
+//  - Types 11-18 (sea only) are the moving stacks pushed out to 1.6x as far.
+//  - Type 21 is the centre nudged sideways onto the province, 22-29 copy 1-8, 30-37
+//    copy 11-18 and 38 copies 10.
+//  - Heights are the heightmap sampled bilinearly (pixel centres at +0.5), x0.1f, never
+//    below sea level. Values are printed the way the game does: converted to fixed point
+//    with (int64)(v * 100000.0f) and then cut, not rounded, to two decimals.
+
+String FormatUnitstackValue(const Float32 value) {
+    const Float32 scaled = value * 100000.0f;
+    SignedInteger64 fixed = static_cast<SignedInteger64>(scaled);
+    const Boolean negative = fixed < 0;
+    if (negative) { fixed = -fixed; }
+    fixed /= 1000;
+
+    Char buffer[48];
+    std::snprintf(buffer, sizeof(buffer), "%s%lld.%02lld", (negative && fixed != 0) ? "-" : "",
+        static_cast<long long>(fixed / 100), static_cast<long long>(fixed % 100));
+    return String(buffer);
+}
+
+// The heightmap, sampled bilinearly in world coordinates (z counts rows up from the bottom)
+Float32 UnitstackHeight(const PixelMap& pixelMap, const Float32 x, const Float32 z) {
+    const Float32 fx = x - 0.5f;
+    const Float32 fz = z - 0.5f;
+    const SignedInteger64 x0 = static_cast<SignedInteger64>(std::floor(fx));
+    const SignedInteger64 z0 = static_cast<SignedInteger64>(std::floor(fz));
+    const Float32 tx = fx - static_cast<Float32>(x0);
+    const Float32 tz = fz - static_cast<Float32>(z0);
+
+    auto sample = [&](SignedInteger64 sx, SignedInteger64 sz) -> Float32 {
+        sx %= static_cast<SignedInteger64>(pixelMap.width);
+        if (sx < 0) { sx += pixelMap.width; }
+        sz = std::clamp<SignedInteger64>(sz, 0, static_cast<SignedInteger64>(pixelMap.height) - 1);
+        const SizeT row = pixelMap.height - 1 - static_cast<SizeT>(sz);
+        return static_cast<Float32>(pixelMap.heightmap[row * pixelMap.width + static_cast<SizeT>(sx)]);
+    };
+
+    const Float32 a = sample(x0, z0), b = sample(x0 + 1, z0), c = sample(x0, z0 + 1), d = sample(x0 + 1, z0 + 1);
+    const Float32 value = a * (1.0f - tx) * (1.0f - tz) + b * tx * (1.0f - tz) + c * (1.0f - tx) * tz + d * tx * tz;
+
+    return std::max(static_cast<Float32>(seaLevelHeight), value * 0.1f);
+}
+
+struct UnitstackLine {
+    UnsignedInteger16 province;
+    UnsignedInteger8 type;
+    String text;
+};
+
+void GenerateUnitstacks(
+    const Path& unitstacksFile,
+    const Path& existingUnitstacksFile,
+    const Path& adjacenciesFile,
+    const Vector<Province>& provincesVector,
+    const PixelMap& pixelMap,
+    const Set<UnsignedInteger16>& provincesToRunOn,
+    const Vector<String>& presetLines
+) {
+    Timestamp startTime = std::chrono::steady_clock::now();
+
+    // Presets: each one replaces whatever line its province and stack type would
+    // otherwise get, generated or kept. Checked first so a bad line stops the run
+    // before anything is worked out
+    HashMap<UnsignedInteger32, UnitstackLine> presets;
+    for (const auto& rawLine : presetLines) {
+        String line = rawLine;
+        while (!line.empty() && (line.back() == '\r' || line.back() == '\n' || CharIsWhitespace(line.back()))) { line.pop_back(); }
+        while (!line.empty() && CharIsWhitespace(line.front())) { line.erase(line.begin()); }
+
+        Vector<String> fields;
+        SizeT fieldStart = 0;
+        while (true) {
+            const SizeT semicolon = line.find(';', fieldStart);
+            fields.push_back(RemoveStringWhitespace(line.substr(fieldStart, semicolon == String::npos ? String::npos : semicolon - fieldStart)));
+            if (semicolon == String::npos) { break; }
+            fieldStart = semicolon + 1;
+        }
+
+        if (fields.size() != 7) {
+            FatalError(std::format("preset_unitstacks line \"{0}\" should have 7 ';' separated fields, has {1}", line, fields.size()));
+        }
+        if (!StringCanBecomeInteger(fields[0]) || fields[0][0] == '-' || fields[0].size() > 5 || std::stoi(fields[0]) >= static_cast<int>(provincesVector.size())) {
+            FatalError(std::format("preset_unitstacks line \"{0}\" does not start with a valid province id", line));
+        }
+        if (!StringCanBecomeInteger(fields[1]) || fields[1][0] == '-' || fields[1].size() > 3 || std::stoi(fields[1]) > 255) {
+            FatalError(std::format("preset_unitstacks line \"{0}\" second field should be the stack type (0-38)", line));
+        }
+        for (SizeT i = 2; i < 7; i++) {
+            if (!StringCanBecomeFloat(fields[i]) && !StringCanBecomeInteger(fields[i])) {
+                FatalError(std::format("preset_unitstacks line \"{0}\" field {1} (\"{2}\") is not a number", line, i + 1, fields[i]));
+            }
+        }
+
+        const UnsignedInteger16 province = static_cast<UnsignedInteger16>(std::stoi(fields[0]));
+        const UnsignedInteger8 type = static_cast<UnsignedInteger8>(std::stoi(fields[1]));
+        const UnsignedInteger32 key = (static_cast<UnsignedInteger32>(province) << 8) | type;
+
+        if (presets.contains(key)) {
+            std::cout << std::format("preset_unitstacks has more than one line for province {0} type {1}; using the last one\n", province, type);
+        }
+        presets[key] = { province, type, line };
+    }
+    const Boolean runOnEveryProvince = provincesToRunOn.empty();
+    const SizeT provinceCount = provincesVector.size();
+    const UnsignedInteger32 width = pixelMap.width;
+    const UnsignedInteger32 height = pixelMap.height;
+
+    // World coordinates of a pixel index (pixel rows are stored top down)
+    auto worldX = [&](const UnsignedInteger32 pixel) -> SignedInteger64 { return pixel % width; };
+    auto worldZ = [&](const UnsignedInteger32 pixel) -> SignedInteger64 { return static_cast<SignedInteger64>(height - 1 - pixel / width); };
+
+    // Per province: centre and cell (2x2 pixel) extents
+    struct Info { SignedInteger64 centreX = 0, centreZ = 0, cellsWide = 0, cellsHigh = 0; Boolean valid = false; };
+    Vector<Info> info(provinceCount);
+    for (SizeT p = 0; p < provinceCount; p++) {
+        const auto& pixels = provincesVector[p].pixelIndexes;
+        if (pixels.empty()) { continue; }
+
+        SignedInteger64 sumX = 0, sumZ = 0;
+        SignedInteger64 minX = width, maxX = -1, minZ = height, maxZ = -1;
+        for (const auto& pixel : pixels) {
+            const SignedInteger64 x = worldX(pixel), z = worldZ(pixel);
+            sumX += x; sumZ += z;
+            minX = std::min(minX, x); maxX = std::max(maxX, x);
+            minZ = std::min(minZ, z); maxZ = std::max(maxZ, z);
+        }
+
+        const SignedInteger64 n = static_cast<SignedInteger64>(pixels.size());
+        info[p].centreX = sumX / n;
+        info[p].centreZ = sumZ / n;
+        info[p].cellsWide = maxX / 2 - minX / 2 + 1;
+        info[p].cellsHigh = maxZ / 2 - minZ / 2 + 1;
+        info[p].valid = true;
+    }
+
+    auto wanted = [&](const SizeT p) -> Boolean {
+        return p != 0 && p < provinceCount && info[p].valid && provincesVector[p].type != Lake &&
+            (runOnEveryProvince || provincesToRunOn.contains(static_cast<UnsignedInteger16>(p)));
+    };
+
+    // Border pixels for every (province, neighbour) pair, in bottom up scan order, each
+    // pixel once per neighbour. Only collected for provinces being generated and for
+    // the reverse side of their pairs, which decides the neighbour order
+    HashMap<UnsignedInteger32, Vector<UnsignedInteger32>> borders;
+    HashMap<UnsignedInteger16, Vector<UnsignedInteger16>> neighbourOrder;
+    for (SignedInteger64 z = 0; z < static_cast<SignedInteger64>(height); z++) {
+        const SizeT row = height - 1 - static_cast<SizeT>(z);
+        for (UnsignedInteger32 x = 0; x < width; x++) {
+            const UnsignedInteger32 pixel = static_cast<UnsignedInteger32>(row * width + x);
+            const UnsignedInteger16 p = pixelMap.provinceIdMap[pixel];
+
+            UnsignedInteger16 seen[4]; SizeT seenCount = 0;
+            const SignedInteger64 candidates[4] = {
+                static_cast<SignedInteger64>(row * width + (x + 1) % width),
+                static_cast<SignedInteger64>(row * width + (x + width - 1) % width),
+                z + 1 < static_cast<SignedInteger64>(height) ? static_cast<SignedInteger64>((row - 1) * width + x) : -1,
+                z > 0 ? static_cast<SignedInteger64>((row + 1) * width + x) : -1
+            };
+
+            for (const auto& candidate : candidates) {
+                if (candidate < 0) { continue; }
+                const UnsignedInteger16 q = pixelMap.provinceIdMap[candidate];
+                if (q == p || std::find(seen, seen + seenCount, q) != seen + seenCount) { continue; }
+                seen[seenCount++] = q;
+
+                if (!wanted(p) && !wanted(q)) { continue; }
+
+                // The first time either side of this border is met fixes q's place in
+                // p's list and p's place in q's list
+                const UnsignedInteger32 key = (static_cast<UnsignedInteger32>(p) << 16) | q;
+                const UnsignedInteger32 reverseKey = (static_cast<UnsignedInteger32>(q) << 16) | p;
+                if (!borders.contains(key) && !borders.contains(reverseKey)) {
+                    neighbourOrder[p].push_back(q);
+                    neighbourOrder[q].push_back(p);
+                }
+                borders[key].push_back(pixel);
+            }
+        }
+    }
+
+    // Extra neighbours from adjacencies.csv, in file order
+    HashMap<UnsignedInteger16, Vector<UnsignedInteger16>> extraNeighbours;
+    {
+        std::ifstream file(adjacenciesFile.string());
+        String line;
+        Boolean header = true;
+        while (std::getline(file, line)) {
+            if (header) { header = false; continue; }
+            if (!line.empty() && line.back() == '\r') { line.pop_back(); }
+
+            const SizeT first = line.find(';');
+            if (first == String::npos) { continue; }
+            const SizeT second = line.find(';', first + 1);
+
+            const String fromString = RemoveStringWhitespace(line.substr(0, first));
+            const String toString = RemoveStringWhitespace(line.substr(first + 1, second == String::npos ? String::npos : second - first - 1));
+            if (!StringCanBecomeInteger(fromString) || !StringCanBecomeInteger(toString)) { continue; }
+
+            const SignedInteger64 from = std::stoll(fromString), to = std::stoll(toString);
+            if (from < 0 || to < 0 || from >= static_cast<SignedInteger64>(provinceCount) || to >= static_cast<SignedInteger64>(provinceCount)) { continue; }
+
+            const UnsignedInteger16 a = static_cast<UnsignedInteger16>(from), b = static_cast<UnsignedInteger16>(to);
+            auto add = [&](const UnsignedInteger16 p, const UnsignedInteger16 q) {
+                auto& list = extraNeighbours[p];
+                if (std::find(list.begin(), list.end(), q) == list.end()) { list.push_back(q); }
+            };
+            add(a, b); add(b, a);
+        }
+    }
+
+    // The point on the border with q that p's moving stack heads towards
+    auto borderTarget = [&](const UnsignedInteger16 p, const UnsignedInteger16 q, const SignedInteger64 cx, const SignedInteger64 cz) -> std::pair<Float64, Float64> {
+        const Vector<UnsignedInteger32>& pixels = borders.at((static_cast<UnsignedInteger32>(p) << 16) | q);
+
+        // Longest 8-connected stretch of it (the first one found on a tie)
+        HashMap<UnsignedInteger32, SignedInteger32> component;
+        for (const auto& pixel : pixels) { component[pixel] = -1; }
+
+        SignedInteger32 best = -1; SizeT bestSize = 0; Float64 bestX = 0, bestZ = 0;
+        SignedInteger32 componentIndex = 0;
+        for (const auto& start : pixels) {
+            if (component[start] != -1) { continue; }
+
+            Vector<UnsignedInteger32> stack{ start };
+            component[start] = componentIndex;
+            SizeT size = 0;
+            const SignedInteger64 originX = worldX(start);
+            Float64 sumX = 0, sumZ = 0;
+
+            while (!stack.empty()) {
+                const UnsignedInteger32 pixel = stack.back(); stack.pop_back();
+                size++;
+
+                // Unwrap across the map seam relative to where the stretch started
+                SignedInteger64 x = worldX(pixel);
+                if (x - originX > static_cast<SignedInteger64>(width / 2)) { x -= width; }
+                else if (originX - x > static_cast<SignedInteger64>(width / 2)) { x += width; }
+                sumX += static_cast<Float64>(x); sumZ += static_cast<Float64>(worldZ(pixel));
+
+                const SizeT row = pixel / width, column = pixel % width;
+                for (SignedInteger32 dr = -1; dr <= 1; dr++) {
+                    const SignedInteger64 r = static_cast<SignedInteger64>(row) + dr;
+                    if (r < 0 || r >= static_cast<SignedInteger64>(height)) { continue; }
+                    for (SignedInteger32 dc = -1; dc <= 1; dc++) {
+                        if (dr == 0 && dc == 0) { continue; }
+                        const SizeT c = (column + width + dc) % width;
+                        const UnsignedInteger32 next = static_cast<UnsignedInteger32>(static_cast<SizeT>(r) * width + c);
+                        auto found = component.find(next);
+                        if (found == component.end() || found->second != -1) { continue; }
+                        found->second = componentIndex;
+                        stack.push_back(next);
+                    }
+                }
+            }
+
+            if (size > bestSize) { bestSize = size; best = componentIndex; bestX = sumX / size; bestZ = sumZ / size; }
+            componentIndex++;
+        }
+        (void)best;
+
+        // Rounded half away from the centre
+        auto roundAway = [](const Float64 offset) -> Float64 {
+            return offset < 0 ? -std::floor(-offset + 0.5) : std::floor(offset + 0.5);
+        };
+        return { static_cast<Float64>(cx) + roundAway(bestX - cx), static_cast<Float64>(cz) + roundAway(bestZ - cz) };
+    };
+
+    Vector<UnitstackLine> lines;
+    lines.reserve(runOnEveryProvince ? provinceCount * 20 : provincesToRunOn.size() * 20 + 300000);
+
+    for (SizeT index = 1; index < provinceCount; index++) {
+        if (!wanted(index)) { continue; }
+        const UnsignedInteger16 p = static_cast<UnsignedInteger16>(index);
+        const Info& province = info[p];
+        const Boolean sea = provincesVector[p].type == Sea;
+
+        const SignedInteger64 cx = province.centreX, cz = province.centreZ;
+        const Float32 centreX = static_cast<Float32>(cx), centreZ = static_cast<Float32>(cz);
+        const Float32 lastColumn = static_cast<Float32>(static_cast<Float64>(std::min(province.cellsWide, province.cellsHigh)) * 0.04);
+
+        auto emit = [&](const UnsignedInteger8 type, const Float32 x, const Float32 z, const Float32 rotation) {
+            String text = std::to_string(p) + ";" + std::to_string(type) + ";" + FormatUnitstackValue(x) + ";" +
+                FormatUnitstackValue(UnitstackHeight(pixelMap, x, z)) + ";" + FormatUnitstackValue(z) + ";" +
+                FormatUnitstackValue(rotation) + ";" + FormatUnitstackValue(lastColumn);
+            lines.push_back({ p, type, std::move(text) });
+        };
+
+        // Moving targets: touching neighbours in border order, then adjacencies.csv links
+        Vector<std::pair<Float64, Float64>> targets;
+        Set<UnsignedInteger16> touching;
+        if (neighbourOrder.contains(p)) {
+            for (const auto& q : neighbourOrder.at(p)) {
+                touching.insert(q);
+                if (targets.size() < 8) { targets.push_back(borderTarget(p, q, cx, cz)); }
+            }
+        }
+        if (extraNeighbours.contains(p)) {
+            for (const auto& q : extraNeighbours.at(p)) {
+                if (touching.contains(q) || q >= provinceCount || !info[q].valid || targets.size() >= 8) { continue; }
+                targets.push_back({ std::floor((static_cast<Float64>(cx) + info[q].centreX) / 2.0), std::floor((static_cast<Float64>(cz) + info[q].centreZ) / 2.0) });
+            }
+        }
+
+        struct Moving { Float32 x, z, rotation; };
+        Vector<Moving> moving;
+        for (const auto& [targetX, targetZ] : targets) {
+            const Float32 x = centreX + static_cast<Float32>(targetX - cx) * 0.5f;
+            const Float32 z = centreZ + static_cast<Float32>(targetZ - cz) * 0.5f;
+            const Float32 dx = x - centreX, dz = z - centreZ;
+            const Float32 rotation = 1.57079632679f - std::atan2(-dz, dx);
+            moving.push_back({ x, z, rotation });
+        }
+
+        const Float32 attackOffset = static_cast<Float32>(province.cellsWide) * 0.36f;
+        const Float32 attackerX = static_cast<Float32>(static_cast<Float64>(cx) - static_cast<Float64>(province.cellsWide) * 0.36);
+        const Float32 defenderX = centreX + attackOffset;
+
+        emit(0, centreX, centreZ, 0.0f);
+        for (SizeT i = 0; i < moving.size(); i++) { emit(static_cast<UnsignedInteger8>(1 + i), moving[i].x, moving[i].z, moving[i].rotation); }
+        emit(9, attackerX, centreZ, 1.57079632679f);
+        emit(10, defenderX, centreZ, -1.57079632679f);
+        if (sea) {
+            for (SizeT i = 0; i < moving.size(); i++) {
+                emit(static_cast<UnsignedInteger8>(11 + i), centreX + 1.6f * (moving[i].x - centreX), centreZ + 1.6f * (moving[i].z - centreZ), moving[i].rotation);
+            }
+        }
+
+        SignedInteger64 nudgedX = cx;
+        if (!sea) {
+            const SizeT row = height - 1 - static_cast<SizeT>(cz);
+            for (const SignedInteger64 dx : { -3, 3, -2, 2, -1, 1 }) {
+                const SizeT column = static_cast<SizeT>((cx + dx + width) % width);
+                if (pixelMap.provinceIdMap[row * width + column] == p) { nudgedX = cx + dx; break; }
+            }
+        }
+        emit(21, static_cast<Float32>(nudgedX), centreZ, 0.0f);
+
+        for (SizeT i = 0; i < moving.size(); i++) { emit(static_cast<UnsignedInteger8>(22 + i), moving[i].x, moving[i].z, moving[i].rotation); }
+        if (sea) {
+            for (SizeT i = 0; i < moving.size(); i++) {
+                emit(static_cast<UnsignedInteger8>(30 + i), centreX + 1.6f * (moving[i].x - centreX), centreZ + 1.6f * (moving[i].z - centreZ), moving[i].rotation);
+            }
+        }
+        emit(38, defenderX, centreZ, -1.57079632679f);
+    }
+
+    const SizeT generatedCount = lines.size();
+
+    // Running on chosen provinces only: every other province keeps its existing lines
+    if (!runOnEveryProvince) {
+        std::ifstream file(existingUnitstacksFile.string());
+        if (!file) { FatalError("Could not read " + existingUnitstacksFile.string() + " to keep the provinces not being regenerated"); }
+        String line;
+        while (std::getline(file, line)) {
+            if (!line.empty() && line.back() == '\r') { line.pop_back(); }
+            const SizeT first = line.find(';');
+            if (first == String::npos) { continue; }
+            const SizeT second = line.find(';', first + 1);
+            if (second == String::npos) { continue; }
+
+            const String provinceString = RemoveStringWhitespace(line.substr(0, first));
+            const String typeString = RemoveStringWhitespace(line.substr(first + 1, second - first - 1));
+            if (!StringCanBecomeInteger(provinceString) || !StringCanBecomeInteger(typeString)) { continue; }
+
+            const UnsignedInteger16 province = static_cast<UnsignedInteger16>(std::stoi(provinceString));
+            if (provincesToRunOn.contains(province)) { continue; }
+            lines.push_back({ province, static_cast<UnsignedInteger8>(std::stoi(typeString)), line });
+        }
+    }
+
+    // Swap in the presets
+    if (!presets.empty()) {
+        std::erase_if(lines, [&](const UnitstackLine& line) {
+            return presets.contains((static_cast<UnsignedInteger32>(line.province) << 8) | line.type);
+        });
+        for (const auto& [key, preset] : presets) { lines.push_back(preset); }
+    }
+
+    // The game's order: by type, then by province
+    std::stable_sort(lines.begin(), lines.end(), [](const UnitstackLine& a, const UnitstackLine& b) {
+        return a.type != b.type ? a.type < b.type : a.province < b.province;
+    });
+
+    String output;
+    output.reserve(lines.size() * 40);
+    for (const auto& line : lines) { output += line.text; output += '\n'; }
+
+    std::ofstream file(unitstacksFile.string(), std::ios::binary);
+    if (!file) { FatalError("Could not write " + unitstacksFile.string()); }
+    file.write(output.data(), static_cast<std::streamsize>(output.size()));
+
+    std::cout << std::format("Generated {0} unit stacks and wrote {1} preset unit stack(s) in {2}\n", generatedCount, presets.size(), GetTimeElapsedFromStart(startTime));
+}
+
 int main() {
     Timestamp startTime = std::chrono::steady_clock::now();
 	
@@ -1670,7 +2104,12 @@ int main() {
     Vector<UnsignedInteger16> statesToRunOn;
     Boolean sortBuildingsFile = false;
     Vector<String> presetLines;
-    LoadDataFromJson("inputs.json", vanillaDirectory, statesToRunOn, sortBuildingsFile, presetLines);
+    Boolean generateBuildings = true;
+    Boolean generateUnitstacks = false;
+    Vector<UnsignedInteger16> unitstackProvinces;
+    Vector<String> presetUnitstackLines;
+    LoadDataFromJson("inputs.json", vanillaDirectory, statesToRunOn, sortBuildingsFile, presetLines,
+        generateBuildings, generateUnitstacks, unitstackProvinces, presetUnitstackLines);
     const Set<UnsignedInteger16> statesToRunOnSet(statesToRunOn.begin(), statesToRunOn.end());
 
     // Load the mod's replace directories
@@ -1679,11 +2118,13 @@ int main() {
     // Load all of the spawn points we'll need to write for
     Vector<SpawnPoint> spawnPointsVector;
     Set<String> autoGenerationDisabledSet;
-    LoadBuildings(
-        GetGameFiles(vanillaDirectory, modDirectory, modReplaceDirectories, "common/buildings", ".txt", 4),
-        spawnPointsVector,
-        autoGenerationDisabledSet
-    );
+    if (generateBuildings) {
+        LoadBuildings(
+            GetGameFiles(vanillaDirectory, modDirectory, modReplaceDirectories, "common/buildings", ".txt", 4),
+            spawnPointsVector,
+            autoGenerationDisabledSet
+        );
+    }
 
     /*
     for (const auto& spawnPoint : spawnPointsVector) {
@@ -1715,6 +2156,20 @@ int main() {
         provinceColourToIndexMap
     );
 
+    if (generateUnitstacks) {
+        GenerateUnitstacks(
+            modDirectory / "map/unitstacks.txt",
+            unitstackProvinces.empty() ? Path() : GetGameFile(vanillaDirectory, modDirectory, modReplaceDirectories, "map/unitstacks.txt"),
+            GetGameFile(vanillaDirectory, modDirectory, modReplaceDirectories, "map/adjacencies.csv"),
+            provincesVector,
+            pixelMap,
+            Set<UnsignedInteger16>(unitstackProvinces.begin(), unitstackProvinces.end()),
+            presetUnitstackLines
+        );
+    }
+
+    if (!generateBuildings) { return 0; }
+
     // Update province coastal status
     UpdateCoastalStatuses(provincesVector, pixelMap);
 
@@ -1737,7 +2192,8 @@ int main() {
 
     const Vector<PresetBuilding> presets = ParsePresetBuildings(presetLines, provincesVector, pixelMap);
 
-    std::cout << "Files took " << GetTimeElapsedFromStart(startTime) << " to load.\n";
+    std::cout << "Building files took " << GetTimeElapsedFromStart(startTime) << " to load.\n";
+
 
     WriteBuildings(
         modDirectory / "map/buildings.txt",
