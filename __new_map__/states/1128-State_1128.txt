@@ -4,10 +4,10 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = ZAM
-		add_core_of = ZAM
+		owner = CMS
+		add_core_of = CMS
 	}
 	provinces={
-		15265 15281 15282 15303 15323 15325 15344 15350 15351 15409 15410 15432 15448 15489 15490 15505 15511 15514 
+		15225 
 	}
 }

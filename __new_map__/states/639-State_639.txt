@@ -4,12 +4,10 @@ state={
 	manpower=1000
 	state_category=rural
 	history={
-		owner = ISR
-		add_core_of = ISR
-		add_claim_by = HMS
-		add_claim_by = SYR
+		owner = PRC
+		add_core_of = PRC
 	}
 	provinces={
-		9127 
+		9120 9215 9242 9243 9289 9332 9364 9379 9398 9406 9420 9454 9488 9513 9527 9528 9563 9564 9594 9649 9650 9714 9715 9716 9729 9742 9761 9762 9772 9800 9801 9813 9814 9815 9833 9834 9835 9850 9863 9879 9913 9914 9934 9943 9945 9993 
 	}
 }

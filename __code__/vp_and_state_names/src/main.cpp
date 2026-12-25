@@ -39,12 +39,13 @@ struct State {
 public:
     SignedInteger64 id;
     String defaultName;
+	String owner;
     Vector<NameEntry> customNames;
     Vector<SignedInteger64> provinces;
 
-    State() : id(0), defaultName(""), customNames(), provinces() {};
-    State(const SignedInteger64 id, const Vector<SignedInteger64>& provinces) :
-        id(id), defaultName(""), customNames(), provinces(provinces) {};
+    State() : id(0), defaultName(""), owner(""), customNames(), provinces() {};
+    State(const SignedInteger64 id, const String& owner, const Vector<SignedInteger64>& provinces) :
+        id(id), defaultName(""), owner(owner), customNames(), provinces(provinces) {};
 };
 
 void LoadStateProvinceList(const Path& modDirectory, HashMap<SignedInteger64, State>& states) {
@@ -58,15 +59,21 @@ void LoadStateProvinceList(const Path& modDirectory, HashMap<SignedInteger64, St
         for (const auto& state : stateFile.at("state").asList()) {
             if (
                 state.contains("id") &&
-                state.contains("provinces") &&
                 state.at("id")[0].isInt() &&
+				
+				state.contains("provinces") &&
                 state.at("provinces")[0].isList() &&
                 state["provinces"][0][0].isInt()
+				
+				state.contains("history") &&
+                state.at("history")[0].isDict() &&
+                state["history"][0].contains("owner") &&
+                state["history"][0]["owner"][0].isString()
                 ) {
 
                 //Use ID as key and use id & vector as constructor
                 SignedInteger64 stateId = state["id"][0].as<SignedInteger64>();
-                states[stateId] = State(stateId, state["provinces"][0].asVector<SignedInteger64>());
+                states[stateId] = State(stateId, state["history"][0]["owner"][0].as<String>(), state["provinces"][0].asVector<SignedInteger64>());
             }
         }
 	}

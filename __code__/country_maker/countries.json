@@ -2447,9 +2447,9 @@
 		},
 		{
 			"tag": "SUR",
-			"red": 148,
-			"green": 121,
-			"blue": 71,
+			"red": 118,
+			"green": 196,
+			"blue": 37,
 			"graphical_culture": "southamerican",
 			"capital": 851,
 			"ideology": "IDEOLOGY_democratic",
@@ -2946,7 +2946,7 @@
 			"green": 168,
 			"blue": 148,
 			"graphical_culture": "african",
-			"capital": 547,
+			"capital": 1092,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3051,7 +3051,7 @@
 			"green": 155,
 			"blue": 80,
 			"graphical_culture": "african",
-			"capital": 979,
+			"capital": 949,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3531,7 +3531,7 @@
 			"green": 205,
 			"blue": 138,
 			"graphical_culture": "african",
-			"capital": 1131,
+			"capital": 1128,
 			"ideology": "IDEOLOGY_authoritarian",
 			"elections_allowed": "no",
 			"localisation": {
@@ -3546,7 +3546,7 @@
 			"green": 186,
 			"blue": 121,
 			"graphical_culture": "african",
-			"capital": 1082,
+			"capital": 1079,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3561,7 +3561,7 @@
 			"green": 50,
 			"blue": 86,
 			"graphical_culture": "african",
-			"capital": 1182,
+			"capital": 1175,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3576,13 +3576,13 @@
 			"green": 147,
 			"blue": 170,
 			"graphical_culture": "asian",
-			"capital": 989,
+			"capital": 986,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
-				"MLD": "Mauritius",
-				"MLD_DEF": "the Republic of Mauritius",
-				"MLD_ADJ": "Mauritian"
+				"MLD": "Maldives",
+				"MLD_DEF": "the Republic of Maldives",
+				"MLD_ADJ": "Maldivian"
 			}
 		},
 		{
@@ -3591,7 +3591,7 @@
 			"green": 132,
 			"blue": 51,
 			"graphical_culture": "asian",
-			"capital": 1103,
+			"capital": 1100,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3606,7 +3606,7 @@
 			"green": 124,
 			"blue": 31,
 			"graphical_culture": "asian",
-			"capital": 1148,
+			"capital": 1143,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3621,7 +3621,7 @@
 			"green": 181,
 			"blue": 229,
 			"graphical_culture": "asian",
-			"capital": 1165,
+			"capital": 1158,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3636,7 +3636,7 @@
 			"green": 0,
 			"blue": 0,
 			"graphical_culture": "asian",
-			"capital": 1177,
+			"capital": 1170,
 			"ideology": "IDEOLOGY_hybrid_regime",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3651,7 +3651,7 @@
 			"green": 0,
 			"blue": 79,
 			"graphical_culture": "asian",
-			"capital": 1146,
+			"capital": 1141,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3666,7 +3666,7 @@
 			"green": 216,
 			"blue": 14,
 			"graphical_culture": "asian",
-			"capital": 980,
+			"capital": 977,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3681,7 +3681,7 @@
 			"green": 194,
 			"blue": 229,
 			"graphical_culture": "asian",
-			"capital": 972,
+			"capital": 969,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3696,7 +3696,7 @@
 			"green": 118,
 			"blue": 0,
 			"graphical_culture": "asian",
-			"capital": 949,
+			"capital": 946,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3711,7 +3711,7 @@
 			"green": 33,
 			"blue": 105,
 			"graphical_culture": "asian",
-			"capital": 1052,
+			"capital": 1049,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {
@@ -3726,7 +3726,7 @@
 			"green": 33,
 			"blue": 105,
 			"graphical_culture": "asian",
-			"capital": 1093,
+			"capital": 1090,
 			"ideology": "IDEOLOGY_democratic",
 			"elections_allowed": "yes",
 			"localisation": {

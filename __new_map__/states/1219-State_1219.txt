@@ -1,0 +1,13 @@
+state={
+	id=1219
+	name="STATE_1219"
+	manpower=1000
+	state_category=rural
+	history={
+		owner = CHL
+		add_core_of = CHL
+	}
+	provinces={
+		16538 16578 16623 16650 
+	}
+}
