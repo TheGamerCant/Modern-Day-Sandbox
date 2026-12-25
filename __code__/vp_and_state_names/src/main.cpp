@@ -4,6 +4,7 @@
 #include <fstream>
 #include <iostream>
 #include <algorithm>
+#include <format>
 
 #include "data_types.hpp"
 #include "functions.hpp"
@@ -11,7 +12,7 @@
 #include "json.hpp"
 using json = nlohmann::json;
 
-constexpr String MOD_PREFIX = "FFTF";
+constexpr String MOD_PREFIX = "TDA";
 
 struct NameEntry {
 public:
@@ -26,26 +27,28 @@ public:
 
 struct Province {
 public:
-    SignedInteger64 id;
+    SignedInteger32 id;
+    SignedInteger64 victoryPoints;
+    SignedInteger64 population;
     String defaultName;
     Vector<NameEntry> customNames;
 
-    Province() : id(0), defaultName(""), customNames() {};
-    Province(const SignedInteger64 id, const String& defaultName, const Vector<NameEntry>& customNames) :
-        id(id), defaultName(defaultName), customNames(customNames) {};
+    Province() : id(0), victoryPoints(0), population(0), defaultName(""), customNames() {};
+  
+    Province(const SignedInteger32 id, const SignedInteger64 victoryPoints, const SignedInteger64 population, const String& defaultName, const Vector<NameEntry>& customNames) :
+        id(id), victoryPoints(victoryPoints), population(population), defaultName(defaultName), customNames(customNames) {};
 };
 
 struct State {
 public:
     SignedInteger64 id;
     String defaultName;
-	String owner;
     Vector<NameEntry> customNames;
-    Vector<SignedInteger64> provinces;
+    Vector<SignedInteger32> provinces;
 
-    State() : id(0), defaultName(""), owner(""), customNames(), provinces() {};
-    State(const SignedInteger64 id, const String& owner, const Vector<SignedInteger64>& provinces) :
-        id(id), defaultName(""), owner(owner), customNames(), provinces(provinces) {};
+    State() : id(0), defaultName(""), customNames(), provinces() {};
+    State(const SignedInteger64 id, const Vector<SignedInteger32>& provinces) :
+        id(id), defaultName(""), customNames(), provinces(provinces) {};
 };
 
 void LoadStateProvinceList(const Path& modDirectory, HashMap<SignedInteger64, State>& states) {
@@ -63,20 +66,26 @@ void LoadStateProvinceList(const Path& modDirectory, HashMap<SignedInteger64, St
 				
 				state.contains("provinces") &&
                 state.at("provinces")[0].isList() &&
-                state["provinces"][0][0].isInt()
-				
-				state.contains("history") &&
-                state.at("history")[0].isDict() &&
-                state["history"][0].contains("owner") &&
-                state["history"][0]["owner"][0].isString()
-                ) {
+                state.at("provinces")[0][0].isInt()
+               ) {
 
                 //Use ID as key and use id & vector as constructor
                 SignedInteger64 stateId = state["id"][0].as<SignedInteger64>();
-                states[stateId] = State(stateId, state["history"][0]["owner"][0].as<String>(), state["provinces"][0].asVector<SignedInteger64>());
+                states[stateId] = State(stateId, state["provinces"][0].asVector<SignedInteger32>());
             }
         }
 	}
+}
+
+HashMap<String, UnsignedInteger8> LoadTagScoreDict() {
+	HashMap<String, UnsignedInteger8> tagScoreMap;
+	
+	std::ifstream tagsFile("tags.json");
+    json tagsJson = json::parse(tagsFile);
+	
+	std::cout << tagsJson;
+	
+	return tagScoreMap;
 }
 
 void LoadNamesFromJson(HashMap<SignedInteger64, Province>& provinces, HashMap<SignedInteger64, State>& states) {
@@ -178,7 +187,24 @@ void LoadNamesFromJson(HashMap<SignedInteger64, Province>& provinces, HashMap<Si
             }
         }
 
-        provinces[objectId] = Province(objectId, objectDefaultName, objectCustomNames);
+		if (
+			victoryPointEntry.contains("victory_points") && 
+			victoryPointEntry.at("victory_points").is_number_integer() &&
+			victoryPointEntry["victory_points"] > 0
+		) {
+			provinces[objectId] = Province(objectId, victoryPointEntry["victory_points"], 0, objectDefaultName, objectCustomNames);
+		}
+		else if (
+			victoryPointEntry.contains("population") && 
+			victoryPointEntry.at("population").is_number_integer() &&
+			victoryPointEntry["population"] > 0
+		) {
+			provinces[objectId] = Province(objectId, 0, victoryPointEntry["population"],objectDefaultName, objectCustomNames);
+		}
+		else {
+			std::cout << "Province " << victoryPointEntry.at("id") << " must contain a population or victory_points argument greater than zero, skipping entry.\n";
+            continue;
+		}
     }
 }
 
@@ -354,6 +380,100 @@ void WriteNames(const Path& modDirectory, const HashMap<SignedInteger64, Provinc
 	victoryPointNamesYmlOutFile.close();
 }
 
+String ReadFile(const String& p) {
+    std::ifstream in(p, std::ios::binary);
+    if (!in) { FatalError("Failed to open " + p); }
+    std::ostringstream ss;
+    ss << in.rdbuf();
+    return ss.str();
+}
+
+void FindHistoryBlock(const String& text, SizeT* openBracePos, SizeT* closeBracePos) {
+    SizeT history_pos = text.find("history");
+    if (history_pos == std::string::npos) { FatalError("Could not find a history = { ... } block in file."); }
+
+    *openBracePos = text.find('{', history_pos);
+    if (*openBracePos == std::string::npos) { FatalError("history has no opening brace."); }
+
+    *closeBracePos = *openBracePos + 1;
+    SignedInteger32 brace_count = 1;
+    while (brace_count != 0) {
+        if (*closeBracePos >= text.size()) { FatalError("Unbalanced braces in history block."); }
+
+        if (text[*closeBracePos] == '}') { brace_count--; }
+        else if (text[*closeBracePos] == '{') { brace_count++; }
+
+        (*closeBracePos)++;
+    }
+
+    *openBracePos += 1;
+    *closeBracePos -= 1;
+}
+
+void WriteVictoryPointsToStateFile(const String& file, const String& victoryPointsString) {
+	const String statesOfInteresttart = "###Victory Points Start###";
+    const String SoIEnd   = "###Victory Points End###";
+	
+	String fileContent = ReadFile(file);
+
+    SizeT start = fileContent.find(statesOfInteresttart);
+    SizeT end = (start == String::npos) ? String::npos : fileContent.find(SoIEnd, start + statesOfInteresttart.size());
+
+    if (start != String::npos && end != String::npos) {
+        SizeT inner_start = start + statesOfInteresttart.size();
+		fileContent.replace(inner_start, end - inner_start, victoryPointsString);
+    } 
+	else {
+		SizeT openBracePos{}, closeBracePos{};
+        FindHistoryBlock(fileContent, &openBracePos, &closeBracePos);
+
+        String insertion = std::format("\n\t\t{0}{1}{2}\n\t", statesOfInteresttart, victoryPointsString, SoIEnd);
+
+        fileContent.insert(closeBracePos, insertion);
+    }
+	
+	std::ofstream out(file, std::ios::binary | std::ios::trunc);
+    if (!out) { FatalError("Failed to write " + file); }
+    out << fileContent;
+}
+
+void WriteVictoryPointValues(const Path& modDirectory, const HashMap<SignedInteger64, Province>& provinces, const Vector<State>& statesVector) {
+	Path StateFilesPath = modDirectory / "history" / "states";
+	HashMap<SignedInteger64, String> stateFilesMap;
+	
+	for (const auto& file : std::filesystem::directory_iterator(StateFilesPath)) {
+		if (file.is_regular_file() && file.path().extension().string() == ".txt") {
+			String pString = file.path().stem().string();
+			
+			stateFilesMap[std::stoll(pString.substr(0, pString.find_first_of(" -")))] = file.path().string();
+		}
+	}
+	
+	HashMap<SignedInteger64, String> victoryPointStringMap;
+	
+	for (const auto& state : statesVector) {
+		for (const SignedInteger32 provinceId : state.provinces) {
+			if (!provinces.contains(provinceId)) { continue; }
+			
+			SignedInteger64 vpValue = (provinces.at(provinceId).victoryPoints > 0) ? provinces.at(provinceId).victoryPoints : (provinces.at(provinceId).population / 100000) + 1;
+			
+			if (victoryPointStringMap.contains(state.id)) {
+				victoryPointStringMap[state.id].append(std::format("victory_points = {{ {0} {1} }}\n\t\t", provinceId, vpValue));
+			}
+			else {
+				victoryPointStringMap[state.id] = std::format("\n\t\tvictory_points = {{ {0} {1} }}\n\t\t", provinceId, vpValue);
+			}
+		}
+	}
+	for (const auto& [state, victoryPointsString] : victoryPointStringMap) {
+		if (!stateFilesMap.contains(state)) {
+			std::cout << std::format("Cannot file a file in history/states beginning with {0}, skipping this state.\n", state);
+			continue;
+		}
+		WriteVictoryPointsToStateFile(stateFilesMap.at(state), victoryPointsString);
+	}
+}
+
 int main() {
 	//Get the mod directory
 	Path modDirectory = std::filesystem::current_path().parent_path().parent_path();
@@ -374,6 +494,8 @@ int main() {
 	std::sort(statesVector.begin(), statesVector.end(), [](const State& a, const State& b) { return a.id < b.id; });
 
 	WriteNames(modDirectory, provinces, statesVector);
+
+	WriteVictoryPointValues(modDirectory, provinces, statesVector);
 
 	return 0;
 }
