@@ -15,7 +15,7 @@ using json = nlohmann::json;
 #define STB_IMAGE_IMPLEMENTATION
 #include "stb_image.h"
 
-void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<UnsignedInteger16>& statesToRunOn, Boolean& sortBuildingsFile) {
+void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<UnsignedInteger16>& statesToRunOn, Boolean& sortBuildingsFile, Vector<String>& presetLines) {
     std::ifstream file(jsonPath);
     json inputsJson = json::parse(file);
 
@@ -35,6 +35,20 @@ void LoadDataFromJson(const String& jsonPath, Path& vanillaDirectory, Vector<Uns
 
 	if (inputsJson.contains("sort_buildings_file") && inputsJson["sort_buildings_file"].is_boolean()) {
 	    sortBuildingsFile = inputsJson["sort_buildings_file"].get<Boolean>();
+	}
+
+	// Hand placed buildings.txt lines, written out exactly as given on every run
+	if (inputsJson.contains("preset_buildings")) {
+	    if (!inputsJson["preset_buildings"].is_array()) {
+	        FatalError("'preset_buildings' in " + jsonPath + " must be a list of buildings.txt lines");
+	    }
+
+	    for (const auto& entry : inputsJson["preset_buildings"]) {
+	        if (!entry.is_string()) {
+	            FatalError("Every 'preset_buildings' entry in " + jsonPath + " must be a string, got " + entry.dump());
+	        }
+	        presetLines.push_back(entry.get<String>());
+	    }
 	}
 }
 
@@ -1151,7 +1165,8 @@ Vector<UnsignedInteger32> SpreadInProvince(
     const UnsignedInteger16 provinceIndex,
     const UnsignedInteger32 centrePixel,
     const SizeT count,
-    const SignedInteger32 maxRadius
+    const SignedInteger32 maxRadius,
+    const Vector<UnsignedInteger32>& alreadyPlaced = {}
 ) {
     Vector<UnsignedInteger32> pixels;
     if (count == 0) { return pixels; }
@@ -1186,6 +1201,18 @@ Vector<UnsignedInteger32> SpreadInProvince(
                     if (pixelMap.provinceIdMap[pixel] != provinceIndex) { continue; }
 
                     Boolean tooClose = false;
+
+                    // Models already standing nearby (presets) are kept clear of
+                    // exactly like the ones chosen in this call
+                    for (const auto& placed : alreadyPlaced) {
+                        if (placed == pixel) { tooClose = true; break; }
+
+                        const SignedInteger32 placedX = static_cast<SignedInteger32>(placed % pixelMap.width);
+                        const SignedInteger32 placedY = static_cast<SignedInteger32>(placed / pixelMap.width);
+                        if (std::abs(placedX - x) < spacing && std::abs(placedY - y) < spacing) { tooClose = true; break; }
+                    }
+                    if (tooClose) { continue; }
+
                     for (const auto& chosen : pixels) {
                         // One model per spot: the same pixel can be reachable at more
                         // than one offset once the walk wraps
@@ -1233,6 +1260,120 @@ String FormatBuildingLine(
     return String(lineBuffer, static_cast<SizeT>(written));
 }
 
+// A building line from inputs.json's "preset_buildings", written to buildings.txt
+// as-is. Each one also counts towards its type's quota in its state/province, so
+// the generator does not add a second model of that type next to it.
+struct PresetBuilding {
+    String line;
+    UnsignedInteger16 stateId = 0;
+    String name;
+    UnsignedInteger32 pixel = 0;
+    UnsignedInteger16 provinceIndex = 0;   // the land province it belongs to
+    Boolean onMap = false;                 // false: its position could not be matched to a land province
+};
+
+// How far from a model standing off the coast (a floating harbour, say) to look for
+// the land province it belongs to
+constexpr SignedInteger32 presetLandSearchRadius = 16;
+
+Vector<PresetBuilding> ParsePresetBuildings(
+    const Vector<String>& presetLines,
+    const Vector<Province>& provincesVector,
+    const PixelMap& pixelMap
+) {
+    Vector<PresetBuilding> presets;
+    presets.reserve(presetLines.size());
+
+    for (const auto& rawLine : presetLines) {
+        PresetBuilding preset;
+        preset.line = rawLine;
+        while (!preset.line.empty() && (preset.line.back() == '\r' || preset.line.back() == '\n' || CharIsWhitespace(preset.line.back()))) { preset.line.pop_back(); }
+        while (!preset.line.empty() && CharIsWhitespace(preset.line.front())) { preset.line.erase(preset.line.begin()); }
+
+        Vector<String> fields;
+        SizeT fieldStart = 0;
+        while (true) {
+            const SizeT semicolon = preset.line.find(';', fieldStart);
+            fields.push_back(RemoveStringWhitespace(preset.line.substr(fieldStart, semicolon == String::npos ? String::npos : semicolon - fieldStart)));
+            if (semicolon == String::npos) { break; }
+            fieldStart = semicolon + 1;
+        }
+
+        if (fields.size() != 7) {
+            FatalError(std::format("preset_buildings line \"{0}\" should have 7 ';' separated fields, has {1}", preset.line, fields.size()));
+        }
+        if (!StringCanBecomeInteger(fields[0]) || fields[0][0] == '-' || fields[0].size() > 5) {
+            FatalError(std::format("preset_buildings line \"{0}\" does not start with a state id", preset.line));
+        }
+        if (fields[1].empty()) {
+            FatalError(std::format("preset_buildings line \"{0}\" has no building type", preset.line));
+        }
+        for (SizeT i = 2; i < 6; i++) {
+            if (!StringCanBecomeFloat(fields[i]) && !StringCanBecomeInteger(fields[i])) {
+                FatalError(std::format("preset_buildings line \"{0}\" field {1} (\"{2}\") is not a number", preset.line, i + 1, fields[i]));
+            }
+        }
+        if (!StringCanBecomeInteger(fields[6])) {
+            FatalError(std::format("preset_buildings line \"{0}\" should end with a sea province id (0 for none)", preset.line));
+        }
+
+        preset.stateId = static_cast<UnsignedInteger16>(std::stoi(fields[0]));
+        preset.name = fields[1];
+
+        // World x is the pixel column and world z counts rows up from the bottom
+        const SignedInteger64 pixelX = std::llround(std::stod(fields[2]));
+        const SignedInteger64 pixelY = static_cast<SignedInteger64>(pixelMap.height) - 1 - std::llround(std::stod(fields[4]));
+
+        if (pixelX < 0 || pixelX >= pixelMap.width || pixelY < 0 || pixelY >= pixelMap.height) {
+            std::cout << std::format("preset_buildings line \"{0}\" is off the map; it is still written, but the generator will not know where it is\n", preset.line);
+            presets.push_back(preset);
+            continue;
+        }
+
+        preset.pixel = static_cast<UnsignedInteger32>(pixelY) * pixelMap.width + static_cast<UnsignedInteger32>(pixelX);
+
+        // On land: that province. Off the coast: the nearest land pixel in its own state
+        const UnsignedInteger16 directProvince = pixelMap.provinceIdMap[preset.pixel];
+        if (provincesVector[directProvince].type == Land) {
+            preset.provinceIndex = directProvince;
+            preset.onMap = true;
+        }
+        else {
+            SignedInteger32 bestDistance = presetLandSearchRadius + 1;
+
+            for (SignedInteger32 dy = -presetLandSearchRadius; dy <= presetLandSearchRadius; dy++) {
+                const SignedInteger64 y = pixelY + dy;
+                if (y < 0 || y >= pixelMap.height) { continue; }
+
+                for (SignedInteger32 dx = -presetLandSearchRadius; dx <= presetLandSearchRadius; dx++) {
+                    const SignedInteger32 distance = std::max(std::abs(dx), std::abs(dy));
+                    if (distance >= bestDistance) { continue; }
+
+                    SignedInteger64 x = pixelX + dx;
+                    while (x < 0) { x += pixelMap.width; }
+                    while (x >= pixelMap.width) { x -= pixelMap.width; }
+
+                    const UnsignedInteger16 province = pixelMap.provinceIdMap[static_cast<SizeT>(y) * pixelMap.width + static_cast<SizeT>(x)];
+                    if (provincesVector[province].type != Land || provincesVector[province].stateId != preset.stateId) { continue; }
+
+                    bestDistance = distance;
+                    preset.provinceIndex = province;
+                    preset.onMap = true;
+                }
+            }
+        }
+
+        if (preset.onMap && provincesVector[preset.provinceIndex].stateId != preset.stateId) {
+            std::cout << std::format("preset_buildings line \"{0}\" stands in province {1}, which is in state {2}, not state {3}\n",
+                preset.line, preset.provinceIndex, provincesVector[preset.provinceIndex].stateId, preset.stateId);
+        }
+
+        presets.push_back(preset);
+    }
+
+    return presets;
+}
+
 void WriteBuildings(
     const Path& buildingsFile,
     const Vector<String>& keptLines,
@@ -1241,7 +1382,8 @@ void WriteBuildings(
     const Vector<Province>& provincesVector,
     const Vector<State>& statesVector,
     const PixelMap& pixelMap,
-    const Boolean sortBuildingsFile
+    const Boolean sortBuildingsFile,
+    const Vector<PresetBuilding>& presets
 ) {
     Timestamp generateBuildingsStartTime = std::chrono::steady_clock::now();
     const Boolean runOnEveryState = statesToRunOnSet.empty();
@@ -1260,8 +1402,36 @@ void WriteBuildings(
     // Prepare the out file; state id - line
     Vector<std::pair<UnsignedInteger16, String>> lines;
     lines.reserve(keptLines.size() + 96000);
+    // A preset written on an earlier run is still in buildings.txt for any state not
+    // being regenerated, so drop that copy rather than write the line twice
+    Set<String> presetKeys;
+    for (const auto& preset : presets) { presetKeys.insert(RemoveStringWhitespace(preset.line)); }
+
+    SizeT keptCount = 0;
     for (const auto& line : keptLines) {
+        if (presetKeys.contains(RemoveStringWhitespace(line))) { continue; }
 		lines.emplace_back(static_cast<UnsignedInteger16>(std::stoi(line.substr(0, line.find(';')))), line);
+        keptCount++;
+    }
+
+    // Presets are always written, whether or not their state is being regenerated
+    Set<String> presetsWritten;
+    for (const auto& preset : presets) {
+        if (!presetsWritten.insert(RemoveStringWhitespace(preset.line)).second) { continue; }
+        lines.emplace_back(preset.stateId, preset.line);
+    }
+
+    // Preset counts per type, by state and by province, so generation can top a quota
+    // up rather than add to it
+    HashMap<String, SizeT> presetsPerState;
+    HashMap<String, SizeT> presetsPerProvince;
+    HashMap<UnsignedInteger16, Vector<UnsignedInteger32>> presetPixelsPerState;
+    for (const auto& preset : presets) {
+        presetsPerState[preset.name + "@" + std::to_string(preset.stateId)]++;
+        if (!preset.onMap) { continue; }
+
+        presetsPerProvince[preset.name + "@" + std::to_string(preset.stateId) + ":" + std::to_string(preset.provinceIndex)]++;
+        presetPixelsPerState[preset.stateId].push_back(preset.pixel);
     }
 
 	// Loop over every state, skip any we don't need to make buildings for
@@ -1287,6 +1457,23 @@ void WriteBuildings(
         StatePlacements statePlacements;
         statePlacements.Build(pixelMap, provincesVector, state.provinces);
 
+        // Generated models keep clear of the hand placed ones
+        if (presetPixelsPerState.contains(state.id)) {
+            for (const auto& pixel : presetPixelsPerState.at(state.id)) { statePlacements.Add(pixelMap, pixel); }
+        }
+
+        // How many of a type are still needed once the presets are counted
+        auto remainingInState = [&](const String& name, const SizeT quota) -> SizeT {
+            const auto found = presetsPerState.find(name + "@" + std::to_string(state.id));
+            const SizeT preset = found == presetsPerState.end() ? 0 : found->second;
+            return quota > preset ? quota - preset : 0;
+        };
+        auto remainingInProvince = [&](const String& name, const UnsignedInteger16 provinceIndex, const SizeT quota) -> SizeT {
+            const auto found = presetsPerProvince.find(name + "@" + std::to_string(state.id) + ":" + std::to_string(provinceIndex));
+            const SizeT preset = found == presetsPerProvince.end() ? 0 : found->second;
+            return quota > preset ? quota - preset : 0;
+        };
+
         for (const auto& spawnPointPointer : orderedSpawnPoints) {
             const SpawnPoint& spawnPoint = *spawnPointPointer;
             if (spawnPoint.count <= 0) { continue; }
@@ -1306,7 +1493,8 @@ void WriteBuildings(
                         }
                     }
 
-                    for (SizeT modelIndex = 0; modelIndex < count; modelIndex++) {
+                    const SizeT stateCount = remainingInState(spawnPoint.name, count);
+                    for (SizeT modelIndex = 0; modelIndex < stateCount; modelIndex++) {
                         ShoreCandidate site;
                         if (!TakeShoreCandidate(pixelMap, candidates, statePlacements, site)) { break; }
 
@@ -1325,7 +1513,8 @@ void WriteBuildings(
                         Vector<ShoreCandidate> candidates;
                         AddShoreCandidates(pixelMap, provincesVector, provinceIndex, candidates);
 
-                        for (SizeT modelIndex = 0; modelIndex < count; modelIndex++) {
+                        const SizeT provinceCount = remainingInProvince(spawnPoint.name, provinceIndex, count);
+                        for (SizeT modelIndex = 0; modelIndex < provinceCount; modelIndex++) {
                             ShoreCandidate site;
                             if (!TakeShoreCandidate(pixelMap, candidates, statePlacements, site)) { break; }
 
@@ -1342,7 +1531,7 @@ void WriteBuildings(
             // into one province. Only the port types name a sea province and they are
             // province scoped, so nothing on this path needs one.
             if (!spawnPoint.provincial) {
-                for (const auto& pixel : PickStatePlacements(pixelMap, statePlacements, spawnPoint.onlyCoastal, count)) {
+                for (const auto& pixel : PickStatePlacements(pixelMap, statePlacements, spawnPoint.onlyCoastal, remainingInState(spawnPoint.name, count))) {
                     lines.emplace_back(state.id, FormatBuildingLine(
                         pixelMap, state.id, spawnPoint.name, pixel, RotationForPixel(pixel, spawnPoint.name), 0));
                 }
@@ -1361,6 +1550,9 @@ void WriteBuildings(
                 if (province.type != Land || province.pixelIndexes.empty()) { continue; }
                 if (spawnPoint.onlyCoastal && !province.isCoastal) { continue; }
 
+                const SizeT provinceCount = remainingInProvince(spawnPoint.name, provinceIndex, count);
+                if (provinceCount == 0) { continue; }
+
                 UnsignedInteger16 seaProvince = 0;
                 PortSite site;
                 Vector<UnsignedInteger32> placements;
@@ -1375,10 +1567,10 @@ void WriteBuildings(
                     if (!site.found) { continue; }
 
                     // Find where in the province to place the port
-                    placements = SpreadInProvince(pixelMap, provinceIndex, site.landPixel, count, 24);
+                    placements = SpreadInProvince(pixelMap, provinceIndex, site.landPixel, provinceCount, 24, statePlacements.taken);
                 }
                 else {
-                    placements = PickStatePlacements(pixelMap, statePlacements, false, count, provinceIndex);
+                    placements = PickStatePlacements(pixelMap, statePlacements, false, provinceCount, provinceIndex);
                 }
 
                 for (const auto& pixel : placements) {
@@ -1414,6 +1606,7 @@ void WriteBuildings(
             const Province& province = provincesVector[provinceIndex];
             if (province.type != Land || province.pixelIndexes.empty()) { continue; }
             if (!province.isCoastal) { continue; }
+            if (remainingInProvince(floatingHarbourName, provinceIndex, 1) == 0) { continue; }
 
             const UnsignedInteger16 seaProvince = GetPortSeaProvince(provincesVector, province);
             if (seaProvince == 0) { continue; }
@@ -1456,7 +1649,8 @@ void WriteBuildings(
     file.write(output.data(), static_cast<std::streamsize>(output.size()));
     if (!file) { FatalError("Failed while writing " + buildingsFile.string()); }
 
-    std::cout << std::format("Generated {0} building models in {1}\n", lines.size() - keptLines.size(), GetTimeElapsedFromStart(generateBuildingsStartTime));
+    std::cout << std::format("Generated {0} building models and wrote {1} preset building(s) in {2}\n",
+        lines.size() - keptCount - presetsWritten.size(), presetsWritten.size(), GetTimeElapsedFromStart(generateBuildingsStartTime));
 }
 
 int main() {
@@ -1475,7 +1669,8 @@ int main() {
     Path vanillaDirectory;
     Vector<UnsignedInteger16> statesToRunOn;
     Boolean sortBuildingsFile = false;
-    LoadDataFromJson("inputs.json", vanillaDirectory, statesToRunOn, sortBuildingsFile);
+    Vector<String> presetLines;
+    LoadDataFromJson("inputs.json", vanillaDirectory, statesToRunOn, sortBuildingsFile, presetLines);
     const Set<UnsignedInteger16> statesToRunOnSet(statesToRunOn.begin(), statesToRunOn.end());
 
     // Load the mod's replace directories
@@ -1540,6 +1735,8 @@ int main() {
         autoGenerationDisabledSet
     );
 
+    const Vector<PresetBuilding> presets = ParsePresetBuildings(presetLines, provincesVector, pixelMap);
+
     std::cout << "Files took " << GetTimeElapsedFromStart(startTime) << " to load.\n";
 
     WriteBuildings(
@@ -1550,7 +1747,8 @@ int main() {
         provincesVector,
         statesVector,
         pixelMap,
-        sortBuildingsFile
+        sortBuildingsFile,
+        presets
     );
 
 	return 0;
