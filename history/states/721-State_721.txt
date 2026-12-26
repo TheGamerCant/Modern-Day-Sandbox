@@ -7,22 +7,6 @@ state={
 		owner = EGY
 		add_core_of = EGY
 		set_variable = { sq_km = 48953.49 }
-	
-		###Victory Points Start###
-		victory_points = { 10041 4 }
-		victory_points = { 10052 5 }
-		victory_points = { 10162 3 }
-		victory_points = { 10323 3 }
-		victory_points = { 10373 2 }
-		victory_points = { 10481 1 }
-		victory_points = { 10496 9 }
-		victory_points = { 10598 1 }
-		victory_points = { 10623 9 }
-		victory_points = { 10719 1 }
-		victory_points = { 10731 47 }
-		victory_points = { 10892 1 }
-		victory_points = { 11041 4 }
-		###Victory Points End###
 	}
 	provinces={
 		10041 10052 10053 10162 10175 10323 10373 10481 10496 10598 10623 10719 10731 10892 10924 11041 

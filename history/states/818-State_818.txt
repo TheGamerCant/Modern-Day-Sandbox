@@ -8,10 +8,6 @@ state={
 		add_core_of = MCU
 		add_core_of = PRC
 		set_variable = { sq_km = 32.9 }
-	
-		###Victory Points Start###
-		victory_points = { 11458 6 }
-		###Victory Points End###
 	}
 	provinces={
 		11458 

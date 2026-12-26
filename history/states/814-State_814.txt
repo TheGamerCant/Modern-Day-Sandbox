@@ -6,11 +6,6 @@ state={
 	history={
 		owner = PAN
 		add_core_of = PAN
-	
-		###Victory Points Start###
-		victory_points = { 11384 1 }
-		victory_points = { 11544 1 }
-		###Victory Points End###
 	}
 	provinces={
 		11384 11512 11544 

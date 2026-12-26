@@ -6,12 +6,6 @@ state={
 	history={
 		owner = PRU
 		add_core_of = PRU
-	
-		###Victory Points Start###
-		victory_points = { 13805 1 }
-		victory_points = { 13883 1 }
-		victory_points = { 14009 4 }
-		###Victory Points End###
 	}
 	provinces={
 		13805 13883 13914 13935 14009 

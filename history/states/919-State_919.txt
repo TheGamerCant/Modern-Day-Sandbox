@@ -6,11 +6,6 @@ state={
 	history={
 		owner = GAM
 		add_core_of = GAM
-	
-		###Victory Points Start###
-		victory_points = { 12620 1 }
-		victory_points = { 12682 7 }
-		###Victory Points End###
 	}
 	provinces={
 		12620 12682 

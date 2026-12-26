@@ -7,12 +7,6 @@ state={
 		owner = KOS
 		add_core_of = KOS
 		set_variable = { sq_km = 8736.07 }
-	
-		###Victory Points Start###
-		victory_points = { 6508 1 }
-		victory_points = { 6543 3 }
-		victory_points = { 6584 2 }
-		###Victory Points End###
 	}
 	provinces={
 		6508 6543 6584 

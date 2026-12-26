@@ -7,16 +7,6 @@ state={
 		owner = PRC
 		add_core_of = PRC
 		set_variable = { sq_km = 66400 }
-	
-		###Victory Points Start###
-		victory_points = { 7491 4 }
-		victory_points = { 7641 10 }
-		victory_points = { 7742 4 }
-		victory_points = { 7910 2 }
-		victory_points = { 7954 1 }
-		victory_points = { 8143 1 }
-		victory_points = { 8303 1 }
-		###Victory Points End###
 	}
 	provinces={
 		7491 7622 7641 7741 7742 7815 7865 7910 7954 8143 8302 8303 

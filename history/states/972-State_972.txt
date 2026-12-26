@@ -6,17 +6,6 @@ state={
 	history={
 		owner = SRL
 		add_core_of = SRL
-	
-		###Victory Points Start###
-		victory_points = { 13310 1 }
-		victory_points = { 13389 1 }
-		victory_points = { 13425 7 }
-		victory_points = { 13463 1 }
-		victory_points = { 13469 2 }
-		victory_points = { 13519 42 }
-		victory_points = { 13568 5 }
-		victory_points = { 13569 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13310 13375 13389 13425 13463 13469 13505 13513 13519 13557 13568 13569 

@@ -7,12 +7,6 @@ state={
 		owner = ICE
 		add_core_of = ICE
 		set_variable = { sq_km = 100830 }
-	
-		###Victory Points Start###
-		victory_points = { 227 1 }
-		victory_points = { 337 2 }
-		victory_points = { 347 1 }
-		###Victory Points End###
 	}
 	provinces={
 		213 223 227 228 231 249 254 271 288 289 299 319 322 333 337 338 347 

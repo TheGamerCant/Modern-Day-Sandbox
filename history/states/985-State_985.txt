@@ -6,12 +6,6 @@ state={
 	history={
 		owner = CMR
 		add_core_of = CMR
-	
-		###Victory Points Start###
-		victory_points = { 13493 1 }
-		victory_points = { 13548 3 }
-		victory_points = { 13685 2 }
-		###Victory Points End###
 	}
 	provinces={
 		13493 13548 13685 

@@ -5,24 +5,6 @@ state={
 	state_category=rural
 	history={
 		owner = CGO
-	
-		###Victory Points Start###
-		victory_points = { 13870 3 }
-		victory_points = { 13906 1 }
-		victory_points = { 14024 1 }
-		victory_points = { 14041 3 }
-		victory_points = { 14140 1 }
-		victory_points = { 14166 1 }
-		victory_points = { 14309 1 }
-		victory_points = { 14386 1 }
-		victory_points = { 14393 1 }
-		victory_points = { 14438 1 }
-		victory_points = { 14500 1 }
-		victory_points = { 14532 1 }
-		victory_points = { 14550 2 }
-		victory_points = { 14616 14 }
-		victory_points = { 14674 5 }
-		###Victory Points End###
 	}
 	provinces={
 		13870 13906 13994 14024 14041 14140 14166 14263 14309 14386 14393 14429 14438 14500 14532 14550 14586 14587 14615 14616 14648 14656 14674 

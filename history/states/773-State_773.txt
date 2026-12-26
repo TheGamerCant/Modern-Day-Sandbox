@@ -7,14 +7,6 @@ state={
 		owner = UAE
 		add_core_of = UAE
 		set_variable = { sq_km = 23380 }
-	
-		###Victory Points Start###
-		victory_points = { 10768 2 }
-		victory_points = { 10825 1 }
-		victory_points = { 10860 9 }
-		victory_points = { 10901 14 }
-		victory_points = { 10972 2 }
-		###Victory Points End###
 	}
 	provinces={
 		10768 10825 10860 10901 10912 10972 

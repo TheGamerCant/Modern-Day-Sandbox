@@ -6,18 +6,6 @@ state={
 	history={
 		owner = INS
 		add_core_of = INS
-	
-		###Victory Points Start###
-		victory_points = { 14824 5 }
-		victory_points = { 14860 12 }
-		victory_points = { 14871 11 }
-		victory_points = { 14872 9 }
-		victory_points = { 14886 20 }
-		victory_points = { 14900 9 }
-		victory_points = { 14929 3 }
-		victory_points = { 14946 3 }
-		victory_points = { 14952 4 }
-		###Victory Points End###
 	}
 	provinces={
 		14824 14852 14860 14861 14871 14872 14885 14886 14900 14911 14929 14938 14946 14952 

@@ -7,10 +7,6 @@ state={
 		owner = CYP
 		add_core_of = CYP
 		set_variable = { sq_km = 5632 }
-	
-		###Victory Points Start###
-		victory_points = { 8646 2 }
-		###Victory Points End###
 	}
 	provinces={
 		8646 8647 

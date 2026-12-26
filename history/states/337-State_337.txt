@@ -7,10 +7,6 @@ state={
 		owner = LTN
 		add_core_of = LTN
 		set_variable = { sq_km = 160.5 }
-	
-		###Victory Points Start###
-		victory_points = { 5198 1 }
-		###Victory Points End###
 	}
 	provinces={
 		5198 

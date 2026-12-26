@@ -7,14 +7,6 @@ state={
 		owner = FIN
 		add_core_of = FIN
 		set_variable = { sq_km = 149690 }
-	
-		###Victory Points Start###
-		victory_points = { 273 1 }
-		victory_points = { 315 1 }
-		victory_points = { 330 1 }
-		victory_points = { 376 1 }
-		victory_points = { 396 1 }
-		###Victory Points End###
 	}
 	provinces={
 		119 153 156 179 209 214 256 273 306 315 330 365 376 396 408 431 452 

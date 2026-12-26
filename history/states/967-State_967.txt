@@ -6,26 +6,6 @@ state={
 	history={
 		owner = NGA
 		add_core_of = NGA
-	
-		###Victory Points Start###
-		victory_points = { 13159 1 }
-		victory_points = { 13216 3 }
-		victory_points = { 13269 1 }
-		victory_points = { 13295 4 }
-		victory_points = { 13305 8 }
-		victory_points = { 13324 10 }
-		victory_points = { 13371 2 }
-		victory_points = { 13380 4 }
-		victory_points = { 13417 6 }
-		victory_points = { 13434 27 }
-		victory_points = { 13451 5 }
-		victory_points = { 13453 2 }
-		victory_points = { 13454 2 }
-		victory_points = { 13481 3 }
-		victory_points = { 13492 2 }
-		victory_points = { 13528 94 }
-		victory_points = { 13540 12 }
-		###Victory Points End###
 	}
 	provinces={
 		13159 13216 13269 13291 13295 13305 13324 13371 13380 13417 13433 13434 13451 13452 13453 13454 13481 13491 13492 13500 13509 13528 13529 13538 13539 13540 13555 

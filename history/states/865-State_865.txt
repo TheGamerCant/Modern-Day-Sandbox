@@ -6,26 +6,6 @@ state={
 	history={
 		owner = THA
 		add_core_of = THA
-	
-		###Victory Points Start###
-		victory_points = { 12054 1 }
-		victory_points = { 12071 1 }
-		victory_points = { 12072 1 }
-		victory_points = { 12170 1 }
-		victory_points = { 12187 1 }
-		victory_points = { 12196 1 }
-		victory_points = { 12215 1 }
-		victory_points = { 12228 3 }
-		victory_points = { 12295 1 }
-		victory_points = { 12296 1 }
-		victory_points = { 12302 1 }
-		victory_points = { 12334 1 }
-		victory_points = { 12414 1 }
-		victory_points = { 12415 1 }
-		victory_points = { 12427 1 }
-		victory_points = { 12437 2 }
-		victory_points = { 12457 2 }
-		###Victory Points End###
 	}
 	provinces={
 		12019 12054 12071 12072 12115 12170 12187 12196 12215 12228 12271 12295 12296 12301 12302 12316 12325 12334 12356 12414 12415 12426 12427 12437 12457 12485 12512 

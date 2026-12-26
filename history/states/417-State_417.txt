@@ -8,10 +8,6 @@ state={
 		add_core_of = KOS
 		add_core_of = SRB
 		set_variable = { sq_km = 2150.93 }
-	
-		###Victory Points Start###
-		victory_points = { 6477 1 }
-		###Victory Points End###
 	}
 	provinces={
 		6477 

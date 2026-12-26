@@ -6,12 +6,6 @@ state={
 	history={
 		owner = TML
 		add_core_of = TML
-	
-		###Victory Points Start###
-		victory_points = { 14997 1 }
-		victory_points = { 14998 1 }
-		victory_points = { 15027 3 }
-		###Victory Points End###
 	}
 	provinces={
 		14997 14998 15027 

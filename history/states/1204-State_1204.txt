@@ -7,29 +7,6 @@ state={
 		owner = AST
 		add_core_of = AST
 		set_variable = { sq_km = 539835.46 }
-	
-		###Victory Points Start###
-		victory_points = { 16168 1 }
-		victory_points = { 16200 1 }
-		victory_points = { 16209 1 }
-		victory_points = { 16263 1 }
-		victory_points = { 16276 1 }
-		victory_points = { 16291 1 }
-		victory_points = { 16324 1 }
-		victory_points = { 16352 1 }
-		victory_points = { 16357 2 }
-		victory_points = { 16386 1 }
-		victory_points = { 16399 4 }
-		victory_points = { 16402 1 }
-		victory_points = { 16407 1 }
-		victory_points = { 16414 1 }
-		victory_points = { 16415 44 }
-		victory_points = { 16424 1 }
-		victory_points = { 16434 2 }
-		victory_points = { 16449 1 }
-		victory_points = { 16455 1 }
-		victory_points = { 16474 1 }
-		###Victory Points End###
 	}
 	provinces={
 		16168 16188 16189 16200 16209 16227 16242 16254 16263 16276 16291 16292 16304 16324 16339 16350 16352 16355 16357 16379 16384 16386 16399 16401 16402 16407 16414 16415 16417 16424 16428 16434 16438 16439 16444 16449 16452 16455 16460 16474 16489 16493 16494 16511 16517 16546 

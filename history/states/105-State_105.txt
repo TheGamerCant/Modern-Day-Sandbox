@@ -7,14 +7,6 @@ state={
 		owner = SWE
 		add_core_of = SWE
 		set_variable = { sq_km = 19323 }
-	
-		###Victory Points Start###
-		victory_points = { 1647 1 }
-		victory_points = { 1736 1 }
-		victory_points = { 1883 1 }
-		victory_points = { 1951 1 }
-		victory_points = { 2103 3 }
-		###Victory Points End###
 	}
 	provinces={
 		1647 1736 1856 1872 1882 1883 1951 2043 2076 2103 

@@ -6,19 +6,6 @@ state={
 	history={
 		owner = PAR
 		add_core_of = PAR
-	
-		###Victory Points Start###
-		victory_points = { 15041 1 }
-		victory_points = { 15042 1 }
-		victory_points = { 15213 1 }
-		victory_points = { 15250 19 }
-		victory_points = { 15260 1 }
-		victory_points = { 15276 1 }
-		victory_points = { 15277 1 }
-		victory_points = { 15278 4 }
-		victory_points = { 15366 1 }
-		victory_points = { 15370 2 }
-		###Victory Points End###
 	}
 	provinces={
 		15041 15042 15118 15157 15176 15213 15239 15250 15256 15260 15276 15277 15278 15303 15338 15366 15370 

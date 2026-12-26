@@ -7,18 +7,6 @@ state={
 		owner = NIC
 		add_core_of = NIC
 		set_variable = { sq_km = 120340 }
-	
-		###Victory Points Start###
-		victory_points = { 10356 1 }
-		victory_points = { 10391 1 }
-		victory_points = { 10573 2 }
-		victory_points = { 10606 2 }
-		victory_points = { 10716 1 }
-		victory_points = { 10766 1 }
-		victory_points = { 10820 1 }
-		victory_points = { 10845 10 }
-		victory_points = { 10855 1 }
-		###Victory Points End###
 	}
 	provinces={
 		10356 10391 10573 10606 10663 10716 10766 10804 10820 10845 10855 10876 

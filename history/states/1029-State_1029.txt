@@ -6,12 +6,6 @@ state={
 	history={
 		owner = DRC
 		add_core_of = DRC
-	
-		###Victory Points Start###
-		victory_points = { 14003 1 }
-		victory_points = { 14032 10 }
-		victory_points = { 14082 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13983 13984 14003 14032 14082 14112 14123 14128 14129 14141 14286 

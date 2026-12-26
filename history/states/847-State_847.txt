@@ -7,24 +7,6 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 104119.53 }
-	
-		###Victory Points Start###
-		victory_points = { 11839 2 }
-		victory_points = { 11855 1 }
-		victory_points = { 11871 3 }
-		victory_points = { 11941 1 }
-		victory_points = { 11951 3 }
-		victory_points = { 11958 3 }
-		victory_points = { 11980 3 }
-		victory_points = { 12024 1 }
-		victory_points = { 12036 6 }
-		victory_points = { 12089 1 }
-		victory_points = { 12124 64 }
-		victory_points = { 12125 3 }
-		victory_points = { 12169 2 }
-		victory_points = { 12205 2 }
-		victory_points = { 12289 4 }
-		###Victory Points End###
 	}
 	provinces={
 		11839 11855 11871 11941 11951 11958 11980 12009 12010 12024 12036 12069 12081 12088 12089 12096 12097 12124 12125 12136 12139 12168 12169 12179 12205 12211 12248 12289 

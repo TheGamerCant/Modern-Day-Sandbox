@@ -7,11 +7,6 @@ state={
 		owner = SPA
 		add_core_of = SPA
 		add_claim_by = MOR
-	
-		###Victory Points Start###
-		victory_points = { 8435 1 }
-		victory_points = { 8603 1 }
-		###Victory Points End###
 	}
 	provinces={
 		8435 8603 

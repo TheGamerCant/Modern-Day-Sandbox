@@ -7,10 +7,6 @@ state={
 		owner = DEN
 		add_core_of = DEN
 		set_variable = { sq_km = 1393 }
-	
-		###Victory Points Start###
-		victory_points = { 584 1 }
-		###Victory Points End###
 	}
 	provinces={
 		584 

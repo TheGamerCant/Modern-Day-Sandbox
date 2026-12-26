@@ -7,10 +7,6 @@ state={
 		owner = ROC
 		add_core_of = ROC
 		set_variable = { sq_km = 126.9 }
-	
-		###Victory Points Start###
-		victory_points = { 11179 1 }
-		###Victory Points End###
 	}
 	provinces={
 		11179 

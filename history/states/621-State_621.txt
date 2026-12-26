@@ -7,10 +7,6 @@ state={
 		owner = TUN
 		add_core_of = TUN
 		set_variable = { sq_km = 22637.85 }
-	
-		###Victory Points Start###
-		victory_points = { 8947 1 }
-		###Victory Points End###
 	}
 	provinces={
 		8947 

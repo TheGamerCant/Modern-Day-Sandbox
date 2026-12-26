@@ -7,10 +7,6 @@ state={
 		owner = VAT
 		add_core_of = VAT
 		set_variable = { sq_km = 0.49 }
-	
-		###Victory Points Start###
-		victory_points = { 6739 1 }
-		###Victory Points End###
 	}
 	provinces={
 		6739 

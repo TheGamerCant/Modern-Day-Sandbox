@@ -7,11 +7,6 @@ state={
 		owner = SLV
 		add_core_of = SLV
 		set_variable = { sq_km = 20271 }
-	
-		###Victory Points Start###
-		victory_points = { 5366 1 }
-		victory_points = { 5594 3 }
-		###Victory Points End###
 	}
 	provinces={
 		5366 5447 5448 5483 5550 5593 5594 5613 5614 5649 5761 

@@ -7,16 +7,6 @@ state={
 		owner = SOV
 		add_core_of = SOV
 		set_variable = { sq_km = 428705 }
-	
-		###Victory Points Start###
-		victory_points = { 2454 1 }
-		victory_points = { 2975 1 }
-		victory_points = { 3103 1 }
-		victory_points = { 3200 3 }
-		victory_points = { 3491 1 }
-		victory_points = { 3873 1 }
-		victory_points = { 4047 1 }
-		###Victory Points End###
 	}
 	provinces={
 		1401 1723 1851 2150 2192 2454 2535 2550 2628 2675 2676 2902 2975 3102 3103 3200 3236 3342 3343 3477 3491 3541 3574 3665 3729 3801 3855 3873 3898 3899 4047 

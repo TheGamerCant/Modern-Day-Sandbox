@@ -7,10 +7,6 @@ state={
 		owner = QAT
 		add_core_of = QAT
 		set_variable = { sq_km = 11586 }
-	
-		###Victory Points Start###
-		victory_points = { 10846 11 }
-		###Victory Points End###
 	}
 	provinces={
 		10740 10846 10894 

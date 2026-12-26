@@ -7,13 +7,6 @@ state={
 		owner = SWI
 		add_core_of = SWI
 		set_variable = { sq_km = 9437.12 }
-	
-		###Victory Points Start###
-		victory_points = { 5180 1 }
-		victory_points = { 5337 3 }
-		victory_points = { 5445 4 }
-		victory_points = { 5480 1 }
-		###Victory Points End###
 	}
 	provinces={
 		5180 5337 5445 5479 5480 

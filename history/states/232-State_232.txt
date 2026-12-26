@@ -7,13 +7,6 @@ state={
 		owner = NLD
 		add_core_of = NLD
 		set_variable = { sq_km = 8827 }
-	
-		###Victory Points Start###
-		victory_points = { 3564 3 }
-		victory_points = { 3593 2 }
-		victory_points = { 3616 2 }
-		victory_points = { 3712 2 }
-		###Victory Points End###
 	}
 	provinces={
 		3564 3592 3593 3615 3616 3712 

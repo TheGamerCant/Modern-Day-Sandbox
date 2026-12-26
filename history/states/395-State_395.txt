@@ -7,10 +7,6 @@ state={
 		owner = SNM
 		add_core_of = SNM
 		set_variable = { sq_km = 61.2 }
-	
-		###Victory Points Start###
-		victory_points = { 6213 1 }
-		###Victory Points End###
 	}
 	provinces={
 		6213 

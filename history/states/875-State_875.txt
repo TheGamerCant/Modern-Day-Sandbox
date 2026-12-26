@@ -6,10 +6,6 @@ state={
 	history={
 		owner = CBV
 		add_core_of = CBV
-	
-		###Victory Points Start###
-		victory_points = { 12165 2 }
-		###Victory Points End###
 	}
 	provinces={
 		12165 

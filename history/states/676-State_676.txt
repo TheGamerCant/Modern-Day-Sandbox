@@ -7,12 +7,6 @@ state={
 		owner = KSA
 		add_core_of = KSA
 		set_variable = { sq_km = 85212 }
-	
-		###Victory Points Start###
-		victory_points = { 9523 1 }
-		victory_points = { 9644 1 }
-		victory_points = { 9904 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9523 9644 9724 9752 9844 9845 9904 9939 10042 

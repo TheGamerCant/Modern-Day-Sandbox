@@ -7,14 +7,6 @@ state={
 		owner = JOR
 		add_core_of = JOR
 		set_variable = { sq_km = 88794 }
-	
-		###Victory Points Start###
-		victory_points = { 9109 1 }
-		victory_points = { 9252 5 }
-		victory_points = { 9392 11 }
-		victory_points = { 9855 1 }
-		victory_points = { 10012 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9109 9209 9252 9253 9266 9316 9327 9392 9402 9451 9461 9498 9499 9556 9557 9572 9690 9703 9723 9855 9856 9972 10012 

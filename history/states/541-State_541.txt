@@ -6,27 +6,6 @@ state={
 	history={
 		owner = ALG
 		add_core_of = ALG
-	
-		###Victory Points Start###
-		victory_points = { 8112 2 }
-		victory_points = { 8113 2 }
-		victory_points = { 8155 4 }
-		victory_points = { 8186 2 }
-		victory_points = { 8187 2 }
-		victory_points = { 8249 3 }
-		victory_points = { 8264 4 }
-		victory_points = { 8325 2 }
-		victory_points = { 8326 2 }
-		victory_points = { 8332 2 }
-		victory_points = { 8333 2 }
-		victory_points = { 8386 1 }
-		victory_points = { 8424 1 }
-		victory_points = { 8425 2 }
-		victory_points = { 8466 3 }
-		victory_points = { 8481 2 }
-		victory_points = { 8482 1 }
-		victory_points = { 8578 2 }
-		###Victory Points End###
 	}
 	provinces={
 		8112 8113 8155 8156 8186 8187 8210 8249 8264 8308 8325 8326 8332 8333 8385 8386 8424 8425 8466 8481 8482 8550 8578 8637 

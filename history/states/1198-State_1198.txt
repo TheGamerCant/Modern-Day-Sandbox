@@ -6,12 +6,6 @@ state={
 	history={
 		owner = RSA
 		add_core_of = RSA
-	
-		###Victory Points Start###
-		victory_points = { 16253 1 }
-		victory_points = { 16287 1 }
-		victory_points = { 16366 1 }
-		###Victory Points End###
 	}
 	provinces={
 		16086 16165 16206 16213 16253 16273 16287 16290 16297 16299 16311 16366 16370 16396 16423 16441 

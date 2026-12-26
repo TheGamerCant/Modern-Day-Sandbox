@@ -8,11 +8,6 @@ state={
 		add_core_of = PAL
 		add_claim_by = HMS
 		set_variable = { sq_km = 2255 }
-	
-		###Victory Points Start###
-		victory_points = { 9314 7 }
-		victory_points = { 9478 4 }
-		###Victory Points End###
 	}
 	provinces={
 		9314 9478 

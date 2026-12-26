@@ -7,12 +7,6 @@ state={
 		owner = GRE
 		add_core_of = GRE
 		set_variable = { sq_km = 13846.18 }
-	
-		###Victory Points Start###
-		victory_points = { 6926 1 }
-		victory_points = { 6963 1 }
-		victory_points = { 6993 1 }
-		###Victory Points End###
 	}
 	provinces={
 		6836 6926 6963 6993 

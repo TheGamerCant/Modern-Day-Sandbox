@@ -6,12 +6,6 @@ state={
 	history={
 		owner = ETH
 		add_core_of = ETH
-	
-		###Victory Points Start###
-		victory_points = { 12526 1 }
-		victory_points = { 12815 1 }
-		victory_points = { 13068 1 }
-		###Victory Points End###
 	}
 	provinces={
 		12526 12643 12717 12815 12883 13068 

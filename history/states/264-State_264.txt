@@ -7,19 +7,6 @@ state={
 		owner = GER
 		add_core_of = GER
 		set_variable = { sq_km = 70542 }
-	
-		###Victory Points Start###
-		victory_points = { 4035 1 }
-		victory_points = { 4082 2 }
-		victory_points = { 4218 1 }
-		victory_points = { 4386 7 }
-		victory_points = { 4412 2 }
-		victory_points = { 4490 1 }
-		victory_points = { 4511 1 }
-		victory_points = { 4691 1 }
-		victory_points = { 4726 4 }
-		victory_points = { 4863 13 }
-		###Victory Points End###
 	}
 	provinces={
 		4035 4060 4082 4083 4187 4218 4260 4288 4338 4358 4386 4400 4401 4412 4432 4490 4511 4592 4626 4627 4691 4726 4801 4802 4833 4834 4863 4873 4888 4956 4997 5013 

@@ -6,11 +6,6 @@ state={
 	history={
 		owner = FIJ
 		add_core_of = FIJ
-	
-		###Victory Points Start###
-		victory_points = { 15560 1 }
-		victory_points = { 15637 2 }
-		###Victory Points End###
 	}
 	provinces={
 		15560 15637 

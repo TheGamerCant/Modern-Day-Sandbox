@@ -6,17 +6,6 @@ state={
 	history={
 		owner = MZB
 		add_core_of = MZB
-	
-		###Victory Points Start###
-		victory_points = { 15502 3 }
-		victory_points = { 15509 1 }
-		victory_points = { 15552 1 }
-		victory_points = { 15624 1 }
-		victory_points = { 15631 1 }
-		victory_points = { 15704 1 }
-		victory_points = { 15719 3 }
-		victory_points = { 15779 4 }
-		###Victory Points End###
 	}
 	provinces={
 		15418 15443 15445 15502 15509 15527 15552 15575 15624 15631 15704 15719 15737 15770 15779 15798 

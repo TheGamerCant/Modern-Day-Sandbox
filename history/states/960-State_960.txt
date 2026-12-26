@@ -6,30 +6,6 @@ state={
 	history={
 		owner = IVO
 		add_core_of = IVO
-	
-		###Victory Points Start###
-		victory_points = { 13067 1 }
-		victory_points = { 13105 3 }
-		victory_points = { 13110 1 }
-		victory_points = { 13173 1 }
-		victory_points = { 13243 1 }
-		victory_points = { 13244 1 }
-		victory_points = { 13262 1 }
-		victory_points = { 13303 1 }
-		victory_points = { 13341 2 }
-		victory_points = { 13385 1 }
-		victory_points = { 13391 1 }
-		victory_points = { 13402 5 }
-		victory_points = { 13408 1 }
-		victory_points = { 13416 1 }
-		victory_points = { 13432 2 }
-		victory_points = { 13460 2 }
-		victory_points = { 13472 2 }
-		victory_points = { 13536 1 }
-		victory_points = { 13596 2 }
-		victory_points = { 13677 2 }
-		victory_points = { 13678 38 }
-		###Victory Points End###
 	}
 	provinces={
 		13067 13105 13110 13173 13190 13243 13244 13262 13303 13341 13385 13391 13402 13408 13416 13432 13460 13472 13526 13536 13537 13596 13643 13648 13658 13677 13678 13679 

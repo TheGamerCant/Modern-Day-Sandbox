@@ -7,25 +7,6 @@ state={
 		owner = TUN
 		add_core_of = TUN
 		set_variable = { sq_km = 92722.15 }
-	
-		###Victory Points Start###
-		victory_points = { 8054 2 }
-		victory_points = { 8114 2 }
-		victory_points = { 8135 1 }
-		victory_points = { 8157 23 }
-		victory_points = { 8408 1 }
-		victory_points = { 8450 5 }
-		victory_points = { 8518 1 }
-		victory_points = { 8621 1 }
-		victory_points = { 8622 1 }
-		victory_points = { 8638 2 }
-		victory_points = { 8714 6 }
-		victory_points = { 8927 2 }
-		victory_points = { 8933 1 }
-		victory_points = { 9012 1 }
-		victory_points = { 9141 1 }
-		victory_points = { 9177 1 }
-		###Victory Points End###
 	}
 	provinces={
 		8054 8100 8114 8135 8136 8157 8227 8228 8265 8289 8334 8387 8408 8450 8497 8517 8518 8563 8621 8622 8638 8714 8745 8762 8853 8926 8927 8933 9012 9131 9141 9177 9338 

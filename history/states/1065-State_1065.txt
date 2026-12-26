@@ -7,12 +7,6 @@ state={
 		owner = BRD
 		add_core_of = BRD
 		set_variable = { sq_km = 25680 }
-	
-		###Victory Points Start###
-		victory_points = { 14431 1 }
-		victory_points = { 14521 6 }
-		victory_points = { 14522 1 }
-		###Victory Points End###
 	}
 	provinces={
 		14431 14521 14522 

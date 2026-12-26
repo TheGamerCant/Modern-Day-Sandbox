@@ -6,13 +6,6 @@ state={
 	history={
 		owner = SOM
 		add_core_of = SOM
-	
-		###Victory Points Start###
-		victory_points = { 13447 1 }
-		victory_points = { 13588 2 }
-		victory_points = { 13730 1 }
-		victory_points = { 13756 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13424 13447 13567 13588 13628 13730 13745 13756 

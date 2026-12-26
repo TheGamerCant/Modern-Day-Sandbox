@@ -7,10 +7,6 @@ state={
 		owner = AST
 		add_core_of = AST
 		set_variable = { sq_km = 263086.77 }
-	
-		###Victory Points Start###
-		victory_points = { 15267 2 }
-		###Victory Points End###
 	}
 	provinces={
 		15201 15206 15208 15217 15267 15295 15314 15318 15343 15356 15378 15429 

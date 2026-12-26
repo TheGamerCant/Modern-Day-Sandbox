@@ -6,13 +6,6 @@ state={
 	history={
 		owner = IRN
 		add_core_of = IRN
-	
-		###Victory Points Start###
-		victory_points = { 8502 1 }
-		victory_points = { 8503 3 }
-		victory_points = { 8705 4 }
-		victory_points = { 8764 2 }
-		###Victory Points End###
 	}
 	provinces={
 		8502 8503 8705 8764 

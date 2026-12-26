@@ -6,30 +6,6 @@ state={
 	history={
 		owner = PHI
 		add_core_of = PHI
-	
-		###Victory Points Start###
-		victory_points = { 13145 3 }
-		victory_points = { 13213 3 }
-		victory_points = { 13280 2 }
-		victory_points = { 13299 1 }
-		victory_points = { 13334 2 }
-		victory_points = { 13335 2 }
-		victory_points = { 13363 7 }
-		victory_points = { 13364 1 }
-		victory_points = { 13393 3 }
-		victory_points = { 13411 1 }
-		victory_points = { 13419 12 }
-		victory_points = { 13457 1 }
-		victory_points = { 13458 3 }
-		victory_points = { 13485 14 }
-		victory_points = { 13506 8 }
-		victory_points = { 13507 2 }
-		victory_points = { 13532 2 }
-		victory_points = { 13544 1 }
-		victory_points = { 13571 1 }
-		victory_points = { 13598 1 }
-		victory_points = { 13614 4 }
-		###Victory Points End###
 	}
 	provinces={
 		13145 13213 13280 13299 13334 13335 13363 13364 13393 13411 13419 13456 13457 13458 13485 13495 13506 13507 13532 13544 13571 13598 13614 

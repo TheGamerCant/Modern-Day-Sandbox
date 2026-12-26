@@ -7,14 +7,6 @@ state={
 		owner = CRO
 		add_core_of = CRO
 		set_variable = { sq_km = 29080.78 }
-	
-		###Victory Points Start###
-		victory_points = { 5484 1 }
-		victory_points = { 5650 7 }
-		victory_points = { 5714 1 }
-		victory_points = { 5744 1 }
-		victory_points = { 5773 2 }
-		###Victory Points End###
 	}
 	provinces={
 		5484 5575 5615 5633 5650 5675 5714 5725 5744 5773 5799 5875 5987 

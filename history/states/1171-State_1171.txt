@@ -6,12 +6,6 @@ state={
 	history={
 		owner = NMB
 		add_core_of = NMB
-	
-		###Victory Points Start###
-		victory_points = { 15733 1 }
-		victory_points = { 15756 1 }
-		victory_points = { 15860 1 }
-		###Victory Points End###
 	}
 	provinces={
 		15733 15756 15757 15800 15825 15860 

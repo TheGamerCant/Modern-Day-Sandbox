@@ -7,10 +7,6 @@ state={
 		owner = LUX
 		add_core_of = LUX
 		set_variable = { sq_km = 2586 }
-	
-		###Victory Points Start###
-		victory_points = { 4217 2 }
-		###Victory Points End###
 	}
 	provinces={
 		4217 

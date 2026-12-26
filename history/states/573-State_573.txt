@@ -7,23 +7,6 @@ state={
 		owner = CUB
 		add_core_of = CUB
 		set_variable = { sq_km = 109884 }
-	
-		###Victory Points Start###
-		victory_points = { 8492 22 }
-		victory_points = { 8493 1 }
-		victory_points = { 8494 2 }
-		victory_points = { 8514 1 }
-		victory_points = { 8530 2 }
-		victory_points = { 8574 2 }
-		victory_points = { 8634 3 }
-		victory_points = { 8644 2 }
-		victory_points = { 8865 3 }
-		victory_points = { 8880 2 }
-		victory_points = { 8969 4 }
-		victory_points = { 8993 2 }
-		victory_points = { 9068 2 }
-		victory_points = { 9171 5 }
-		###Victory Points End###
 	}
 	provinces={
 		8480 8492 8493 8494 8514 8530 8574 8634 8644 8865 8880 8969 8993 9068 9171 

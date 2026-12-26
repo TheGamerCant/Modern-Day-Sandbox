@@ -6,28 +6,6 @@ state={
 	history={
 		owner = ETH
 		add_core_of = ETH
-	
-		###Victory Points Start###
-		victory_points = { 13114 1 }
-		victory_points = { 13130 1 }
-		victory_points = { 13174 1 }
-		victory_points = { 13191 3 }
-		victory_points = { 13202 1 }
-		victory_points = { 13209 1 }
-		victory_points = { 13224 1 }
-		victory_points = { 13238 2 }
-		victory_points = { 13256 31 }
-		victory_points = { 13292 3 }
-		victory_points = { 13308 2 }
-		victory_points = { 13316 1 }
-		victory_points = { 13317 3 }
-		victory_points = { 13345 3 }
-		victory_points = { 13374 1 }
-		victory_points = { 13423 1 }
-		victory_points = { 13512 1 }
-		victory_points = { 13565 2 }
-		victory_points = { 13613 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13114 13130 13174 13191 13202 13209 13224 13238 13248 13249 13256 13271 13281 13285 13292 13308 13309 13316 13317 13345 13346 13374 13423 13477 13512 13565 13613 13700 13750 

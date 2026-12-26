@@ -7,11 +7,6 @@ state={
 		owner = JAM
 		add_core_of = JAM
 		set_variable = { sq_km = 10830 }
-	
-		###Victory Points Start###
-		victory_points = { 9599 2 }
-		victory_points = { 9674 6 }
-		###Victory Points End###
 	}
 	provinces={
 		9599 9674 

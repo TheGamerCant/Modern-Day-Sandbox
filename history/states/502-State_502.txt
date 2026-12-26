@@ -7,10 +7,6 @@ state={
 		owner = BAH
 		add_core_of = BAH
 		set_variable = { sq_km = 10010 }
-	
-		###Victory Points Start###
-		victory_points = { 7559 3 }
-		###Victory Points End###
 	}
 	provinces={
 		7559 

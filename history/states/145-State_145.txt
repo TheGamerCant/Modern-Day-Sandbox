@@ -7,12 +7,6 @@ state={
 		owner = LIT
 		add_core_of = LIT
 		set_variable = { sq_km = 12114 }
-	
-		###Victory Points Start###
-		victory_points = { 2322 1 }
-		victory_points = { 2450 4 }
-		victory_points = { 2509 1 }
-		###Victory Points End###
 	}
 	provinces={
 		2322 2408 2409 2450 2478 2479 2509 2596 

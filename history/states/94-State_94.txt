@@ -7,12 +7,6 @@ state={
 		owner = LAT
 		add_core_of = LAT
 		set_variable = { sq_km = 22364.47 }
-	
-		###Victory Points Start###
-		victory_points = { 1585 1 }
-		victory_points = { 1707 6 }
-		victory_points = { 1730 1 }
-		###Victory Points End###
 	}
 	provinces={
 		1470 1496 1516 1585 1586 1632 1673 1685 1707 1730 1738 

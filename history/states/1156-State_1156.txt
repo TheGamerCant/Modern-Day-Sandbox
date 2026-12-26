@@ -6,22 +6,6 @@ state={
 	history={
 		owner = ZIM
 		add_core_of = ZIM
-	
-		###Victory Points Start###
-		victory_points = { 15526 1 }
-		victory_points = { 15629 1 }
-		victory_points = { 15630 16 }
-		victory_points = { 15644 1 }
-		victory_points = { 15663 1 }
-		victory_points = { 15671 1 }
-		victory_points = { 15729 1 }
-		victory_points = { 15748 2 }
-		victory_points = { 15783 1 }
-		victory_points = { 15797 4 }
-		victory_points = { 15836 1 }
-		victory_points = { 15873 1 }
-		victory_points = { 15874 1 }
-		###Victory Points End###
 	}
 	provinces={
 		15519 15526 15549 15574 15581 15611 15615 15623 15629 15630 15636 15644 15663 15671 15703 15709 15710 15729 15747 15748 15783 15792 15797 15821 15836 15873 15874 

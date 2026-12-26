@@ -7,13 +7,6 @@ state={
 		owner = UZB
 		add_core_of = UZB
 		set_variable = { sq_km = 28470 }
-	
-		###Victory Points Start###
-		victory_points = { 7502 1 }
-		victory_points = { 7511 3 }
-		victory_points = { 7610 5 }
-		victory_points = { 7670 1 }
-		###Victory Points End###
 	}
 	provinces={
 		7488 7502 7511 7525 7610 7670 

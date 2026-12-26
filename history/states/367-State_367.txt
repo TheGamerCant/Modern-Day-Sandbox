@@ -7,11 +7,6 @@ state={
 		owner = KAZ
 		add_core_of = KAZ
 		set_variable = { sq_km = 116324 }
-	
-		###Victory Points Start###
-		victory_points = { 6074 2 }
-		victory_points = { 6570 10 }
-		###Victory Points End###
 	}
 	provinces={
 		5656 5657 6074 6075 6433 6434 6453 6570 6625 6651 6674 6764 6765 6775 6785 6826 6858 6916 

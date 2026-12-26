@@ -7,10 +7,6 @@ state={
 		owner = MLT
 		add_core_of = MLT
 		set_variable = { sq_km = 315 }
-	
-		###Victory Points Start###
-		victory_points = { 8388 4 }
-		###Victory Points End###
 	}
 	provinces={
 		8388 

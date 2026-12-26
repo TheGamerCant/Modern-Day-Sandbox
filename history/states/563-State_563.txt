@@ -7,16 +7,6 @@ state={
 		owner = ROK
 		add_core_of = ROK
 		set_variable = { sq_km = 20820.2 }
-	
-		###Victory Points Start###
-		victory_points = { 8381 2 }
-		victory_points = { 8405 3 }
-		victory_points = { 8416 7 }
-		victory_points = { 8528 3 }
-		victory_points = { 8543 1 }
-		victory_points = { 8558 15 }
-		victory_points = { 8672 1 }
-		###Victory Points End###
 	}
 	provinces={
 		8381 8405 8416 8528 8543 8558 8672 

@@ -6,23 +6,6 @@ state={
 	history={
 		owner = IRN
 		add_core_of = IRN
-	
-		###Victory Points Start###
-		victory_points = { 9558 1 }
-		victory_points = { 9705 1 }
-		victory_points = { 9795 1 }
-		victory_points = { 9905 8 }
-		victory_points = { 9974 2 }
-		victory_points = { 9988 1 }
-		victory_points = { 10001 13 }
-		victory_points = { 10015 1 }
-		victory_points = { 10054 1 }
-		victory_points = { 10079 8 }
-		victory_points = { 10137 1 }
-		victory_points = { 10196 2 }
-		victory_points = { 10301 1 }
-		victory_points = { 10374 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9558 9705 9777 9787 9795 9905 9974 9988 10001 10015 10027 10054 10079 10137 10196 10276 10301 10374 

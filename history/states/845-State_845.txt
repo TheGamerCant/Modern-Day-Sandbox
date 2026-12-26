@@ -7,10 +7,6 @@ state={
 		owner = OMA
 		add_core_of = OMA
 		set_variable = { sq_km = 99062 }
-	
-		###Victory Points Start###
-		victory_points = { 12158 2 }
-		###Victory Points End###
 	}
 	provinces={
 		11820 11869 11993 12067 12158 

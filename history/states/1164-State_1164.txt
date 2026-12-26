@@ -6,22 +6,6 @@ state={
 	history={
 		owner = URG
 		add_core_of = URG
-	
-		###Victory Points Start###
-		victory_points = { 15618 1 }
-		victory_points = { 15657 1 }
-		victory_points = { 15675 1 }
-		victory_points = { 15735 1 }
-		victory_points = { 15744 1 }
-		victory_points = { 15778 1 }
-		victory_points = { 15785 1 }
-		victory_points = { 15831 1 }
-		victory_points = { 15865 1 }
-		victory_points = { 15872 1 }
-		victory_points = { 15904 2 }
-		victory_points = { 15941 1 }
-		victory_points = { 15949 16 }
-		###Victory Points End###
 	}
 	provinces={
 		15618 15657 15675 15695 15735 15740 15744 15778 15785 15799 15803 15831 15853 15865 15872 15890 15904 15936 15941 15949 

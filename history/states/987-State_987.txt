@@ -6,14 +6,6 @@ state={
 	history={
 		owner = SSD
 		add_core_of = SSD
-	
-		###Victory Points Start###
-		victory_points = { 13530 1 }
-		victory_points = { 13645 1 }
-		victory_points = { 13709 3 }
-		victory_points = { 13710 2 }
-		victory_points = { 13749 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13522 13530 13581 13626 13645 13646 13708 13709 13710 13737 13749 

@@ -6,15 +6,6 @@ state={
 	history={
 		owner = MAD
 		add_core_of = MAD
-	
-		###Victory Points Start###
-		victory_points = { 15477 1 }
-		victory_points = { 15616 1 }
-		victory_points = { 15666 1 }
-		victory_points = { 15746 1 }
-		victory_points = { 15861 1 }
-		victory_points = { 15964 1 }
-		###Victory Points End###
 	}
 	provinces={
 		15477 15616 15666 15746 15861 15964 

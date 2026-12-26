@@ -6,16 +6,6 @@ state={
 	history={
 		owner = VEN
 		add_core_of = VEN
-	
-		###Victory Points Start###
-		victory_points = { 11117 18 }
-		victory_points = { 11185 30 }
-		victory_points = { 11186 4 }
-		victory_points = { 11199 2 }
-		victory_points = { 11212 2 }
-		victory_points = { 11213 2 }
-		victory_points = { 11214 3 }
-		###Victory Points End###
 	}
 	provinces={
 		11117 11185 11186 11199 11212 11213 11214 

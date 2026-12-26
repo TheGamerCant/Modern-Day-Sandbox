@@ -7,10 +7,6 @@ state={
 		owner = FRA
 		add_core_of = FRA
 		set_variable = { sq_km = 12012 }
-	
-		###Victory Points Start###
-		victory_points = { 4623 99 }
-		###Victory Points End###
 	}
 	provinces={
 		4527 4549 4566 4580 4623 4624 4638 4674 4675 4725 4756 

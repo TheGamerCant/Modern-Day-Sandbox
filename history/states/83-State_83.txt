@@ -7,10 +7,6 @@ state={
 		owner = EST
 		add_core_of = EST
 		set_variable = { sq_km = 12407 }
-	
-		###Victory Points Start###
-		victory_points = { 1320 1 }
-		###Victory Points End###
 	}
 	provinces={
 		1267 1268 1320 1392 1438 1471 

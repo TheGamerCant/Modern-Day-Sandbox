@@ -7,15 +7,6 @@ state={
 		owner = HUN
 		add_core_of = HUN
 		set_variable = { sq_km = 36612 }
-	
-		###Victory Points Start###
-		victory_points = { 4939 1 }
-		victory_points = { 5014 1 }
-		victory_points = { 5070 1 }
-		victory_points = { 5367 1 }
-		victory_points = { 5459 1 }
-		victory_points = { 5537 2 }
-		###Victory Points End###
 	}
 	provinces={
 		4939 5014 5048 5070 5200 5201 5237 5323 5324 5367 5412 5413 5459 5537 

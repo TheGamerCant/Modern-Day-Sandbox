@@ -7,12 +7,6 @@ state={
 		owner = LEB
 		add_core_of = LEB
 		set_variable = { sq_km = 5348.4 }
-	
-		###Victory Points Start###
-		victory_points = { 8813 3 }
-		victory_points = { 8949 19 }
-		victory_points = { 9013 2 }
-		###Victory Points End###
 	}
 	provinces={
 		8782 8813 8949 9013 

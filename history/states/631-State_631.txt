@@ -8,10 +8,6 @@ state={
 		add_core_of = HEZ
 		add_core_of = LEB
 		set_variable = { sq_km = 2027.6 }
-	
-		###Victory Points Start###
-		victory_points = { 9073 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9073 

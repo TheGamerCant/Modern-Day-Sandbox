@@ -7,13 +7,6 @@ state={
 		owner = AUS
 		add_core_of = AUS
 		set_variable = { sq_km = 29338 }
-	
-		###Victory Points Start###
-		victory_points = { 4957 2 }
-		victory_points = { 5102 2 }
-		victory_points = { 5214 1 }
-		victory_points = { 5322 1 }
-		###Victory Points End###
 	}
 	provinces={
 		4957 5082 5102 5124 5182 5214 5235 5236 5322 5380 

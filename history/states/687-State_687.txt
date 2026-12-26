@@ -7,11 +7,6 @@ state={
 		owner = BLZ
 		add_core_of = BLZ
 		set_variable = { sq_km = 22810 }
-	
-		###Victory Points Start###
-		victory_points = { 9598 1 }
-		victory_points = { 9852 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9598 9852 

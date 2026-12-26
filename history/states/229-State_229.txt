@@ -7,12 +7,6 @@ state={
 		owner = UKR
 		add_core_of = UKR
 		set_variable = { sq_km = 20144 }
-	
-		###Victory Points Start###
-		victory_points = { 3642 1 }
-		victory_points = { 3779 1 }
-		victory_points = { 3839 3 }
-		###Victory Points End###
 	}
 	provinces={
 		3531 3549 3642 3697 3779 3794 3839 3865 

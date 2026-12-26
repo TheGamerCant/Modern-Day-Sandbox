@@ -7,11 +7,6 @@ state={
 		owner = FRA
 		add_core_of = FRA
 		add_core_of = CAY
-	
-		###Victory Points Start###
-		victory_points = { 11898 1 }
-		victory_points = { 11968 1 }
-		###Victory Points End###
 	}
 	provinces={
 		11898 11968 12092 

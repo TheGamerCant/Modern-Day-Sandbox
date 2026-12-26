@@ -8,16 +8,6 @@ state={
 		add_core_of = CAN
 		
 		set_variable = { sq_km = 394363.1 }
-	
-		###Victory Points Start###
-		victory_points = { 345 1 }
-		victory_points = { 493 11 }
-		victory_points = { 643 1 }
-		victory_points = { 781 1 }
-		victory_points = { 794 12 }
-		victory_points = { 906 1 }
-		victory_points = { 1009 1 }
-		###Victory Points End###
 	}
 	provinces={
 		324 328 329 332 345 364 375 399 425 430 458 468 478 488 493 506 523 527 528 537 540 547 552 565 566 576 612 643 660 666 688 708 713 753 758 770 771 781 794 795 839 868 906 938 1009 1010 

@@ -7,13 +7,6 @@ state={
 		owner = TMS
 		add_core_of = TMS
 		set_variable = { sq_km = 93730 }
-	
-		###Victory Points Start###
-		victory_points = { 7461 1 }
-		victory_points = { 7570 2 }
-		victory_points = { 7785 1 }
-		victory_points = { 7811 1 }
-		###Victory Points End###
 	}
 	provinces={
 		7009 7100 7247 7461 7570 7609 7619 7620 7785 7811 7935 

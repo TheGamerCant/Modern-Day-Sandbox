@@ -7,11 +7,6 @@ state={
 		owner = EGY
 		add_core_of = EGY
 		set_variable = { sq_km = 58776 }
-	
-		###Victory Points Start###
-		victory_points = { 9664 1 }
-		victory_points = { 10207 1 }
-		###Victory Points End###
 	}
 	provinces={
 		9642 9663 9664 9735 9824 9842 9843 9970 9971 10000 10134 10207 

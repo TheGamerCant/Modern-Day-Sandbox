@@ -7,36 +7,6 @@ state={
 		owner = PRC
 		add_core_of = PRC
 		set_variable = { sq_km = 91741 }
-	
-		###Victory Points Start###
-		victory_points = { 7398 1 }
-		victory_points = { 7480 2 }
-		victory_points = { 7481 3 }
-		victory_points = { 7515 2 }
-		victory_points = { 7587 1 }
-		victory_points = { 7588 12 }
-		victory_points = { 7613 1 }
-		victory_points = { 7624 1 }
-		victory_points = { 7625 5 }
-		victory_points = { 7656 3 }
-		victory_points = { 7675 1 }
-		victory_points = { 7676 2 }
-		victory_points = { 7710 2 }
-		victory_points = { 7727 2 }
-		victory_points = { 7770 3 }
-		victory_points = { 7787 25 }
-		victory_points = { 7799 3 }
-		victory_points = { 7818 6 }
-		victory_points = { 7832 1 }
-		victory_points = { 7940 1 }
-		victory_points = { 7955 2 }
-		victory_points = { 8063 6 }
-		victory_points = { 8076 2 }
-		victory_points = { 8146 2 }
-		victory_points = { 8200 2 }
-		victory_points = { 8218 2 }
-		victory_points = { 8258 17 }
-		###Victory Points End###
 	}
 	provinces={
 		7398 7465 7480 7481 7515 7527 7587 7588 7613 7624 7625 7656 7675 7676 7696 7710 7727 7769 7770 7787 7799 7818 7832 7939 7940 7955 7983 8063 8076 8146 8200 8218 8258 

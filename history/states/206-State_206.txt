@@ -8,14 +8,6 @@ state={
 		add_core_of = GBR
 		add_core_of = ENG
 		set_variable = { sq_km = 19116 }
-	
-		###Victory Points Start###
-		victory_points = { 3137 1 }
-		victory_points = { 3169 2 }
-		victory_points = { 3314 3 }
-		victory_points = { 3390 2 }
-		victory_points = { 3563 3 }
-		###Victory Points End###
 	}
 	provinces={
 		3061 3136 3137 3169 3208 3314 3370 3390 3511 3563 

@@ -6,20 +6,6 @@ state={
 	history={
 		owner = GAB
 		add_core_of = GAB
-	
-		###Victory Points Start###
-		victory_points = { 13982 1 }
-		victory_points = { 14040 1 }
-		victory_points = { 14073 1 }
-		victory_points = { 14152 6 }
-		victory_points = { 14165 1 }
-		victory_points = { 14186 1 }
-		victory_points = { 14213 1 }
-		victory_points = { 14219 1 }
-		victory_points = { 14320 1 }
-		victory_points = { 14326 2 }
-		victory_points = { 14409 1 }
-		###Victory Points End###
 	}
 	provinces={
 		13982 14040 14073 14111 14152 14165 14186 14193 14213 14219 14278 14320 14326 14409 

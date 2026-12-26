@@ -6,34 +6,6 @@ state={
 	history={
 		owner = BRA
 		add_core_of = BRA
-	
-		###Victory Points Start###
-		victory_points = { 14813 1 }
-		victory_points = { 14821 1 }
-		victory_points = { 14835 3 }
-		victory_points = { 14866 1 }
-		victory_points = { 14915 6 }
-		victory_points = { 14942 2 }
-		victory_points = { 14943 2 }
-		victory_points = { 14968 4 }
-		victory_points = { 14991 1 }
-		victory_points = { 15008 2 }
-		victory_points = { 15033 2 }
-		victory_points = { 15046 4 }
-		victory_points = { 15054 2 }
-		victory_points = { 15066 2 }
-		victory_points = { 15076 4 }
-		victory_points = { 15104 28 }
-		victory_points = { 15120 1 }
-		victory_points = { 15127 1 }
-		victory_points = { 15135 118 }
-		victory_points = { 15141 1 }
-		victory_points = { 15145 3 }
-		victory_points = { 15160 8 }
-		victory_points = { 15177 188 }
-		victory_points = { 15178 1 }
-		victory_points = { 15207 1 }
-		###Victory Points End###
 	}
 	provinces={
 		14813 14821 14835 14866 14902 14903 14915 14942 14943 14944 14968 14969 14991 15008 15033 15046 15054 15055 15066 15076 15098 15104 15114 15120 15126 15127 15133 15134 15135 15140 15141 15145 15154 15160 15161 15166 15177 15178 15207 
