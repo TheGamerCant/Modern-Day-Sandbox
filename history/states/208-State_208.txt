@@ -7,6 +7,14 @@ state={
 		owner = USA
 		add_core_of = USA
 		set_variable = { sq_km = 284332 }
+	
+		###Victory Points Start###
+		victory_points = { 3326 1 }
+		victory_points = { 3346 1 }
+		victory_points = { 3826 1 }
+		victory_points = { 3845 4 }
+		victory_points = { 4991 19 }
+		###Victory Points End###
 	}
 	provinces={
 		3074 3075 3076 3077 3078 3266 3325 3326 3346 3387 3556 3608 3687 3688 3705 3804 3826 3845 4001 4052 4092 4093 4176 4250 4303 4367 4463 4484 4524 4635 4671 4740 4783 4969 4991 5040 

@@ -7,6 +7,58 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 293312.03 }
+	
+		###Victory Points Start###
+		victory_points = { 11550 2 }
+		victory_points = { 11586 1 }
+		victory_points = { 11595 2 }
+		victory_points = { 11596 2 }
+		victory_points = { 11609 2 }
+		victory_points = { 11635 2 }
+		victory_points = { 11636 6 }
+		victory_points = { 11637 2 }
+		victory_points = { 11653 6 }
+		victory_points = { 11664 25 }
+		victory_points = { 11668 5 }
+		victory_points = { 11681 1 }
+		victory_points = { 11682 1 }
+		victory_points = { 11689 2 }
+		victory_points = { 11699 5 }
+		victory_points = { 11700 3 }
+		victory_points = { 11701 1 }
+		victory_points = { 11702 1 }
+		victory_points = { 11733 4 }
+		victory_points = { 11739 3 }
+		victory_points = { 11751 2 }
+		victory_points = { 11761 1 }
+		victory_points = { 11762 1 }
+		victory_points = { 11763 1 }
+		victory_points = { 11773 3 }
+		victory_points = { 11782 12 }
+		victory_points = { 11801 2 }
+		victory_points = { 11803 15 }
+		victory_points = { 11821 6 }
+		victory_points = { 11825 4 }
+		victory_points = { 11838 1 }
+		victory_points = { 11846 2 }
+		victory_points = { 11854 4 }
+		victory_points = { 11877 3 }
+		victory_points = { 11878 1 }
+		victory_points = { 11900 189 }
+		victory_points = { 11909 2 }
+		victory_points = { 11947 4 }
+		victory_points = { 11964 2 }
+		victory_points = { 11979 47 }
+		victory_points = { 11994 2 }
+		victory_points = { 12062 3 }
+		victory_points = { 12068 11 }
+		victory_points = { 12080 1 }
+		victory_points = { 12112 3 }
+		victory_points = { 12138 2 }
+		victory_points = { 12194 6 }
+		victory_points = { 12203 6 }
+		victory_points = { 12247 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11550 11567 11586 11594 11595 11596 11609 11635 11636 11637 11653 11654 11664 11668 11672 11681 11682 11683 11689 11699 11700 11701 11702 11729 11733 11739 11751 11760 11761 11762 11763 11773 11782 11791 11792 11801 11803 11821 11825 11836 11837 11838 11846 11847 11854 11870 11877 11878 11888 11900 11909 11914 11923 11931 11940 11947 11963 11964 11969 11979 11988 11989 11994 12008 12016 12034 12035 12062 12068 12080 12112 12138 12149 12194 12203 12247 

@@ -7,6 +7,10 @@ state={
 		owner = SPA
 		add_core_of = SPA
 		set_variable = { sq_km = 5321 }
+	
+		###Victory Points Start###
+		victory_points = { 6379 2 }
+		###Victory Points End###
 	}
 	provinces={
 		6379 

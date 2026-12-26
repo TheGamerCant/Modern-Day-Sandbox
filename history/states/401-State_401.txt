@@ -7,6 +7,10 @@ state={
 		owner = MCO
 		add_core_of = MCO
 		set_variable = { sq_km = 2.08 }
+	
+		###Victory Points Start###
+		victory_points = { 6265 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6265 

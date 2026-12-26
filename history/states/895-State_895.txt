@@ -7,6 +7,11 @@ state={
 		owner = YEM
 		add_core_of = YEM
 		set_variable = { sq_km = 39000 }
+	
+		###Victory Points Start###
+		victory_points = { 12391 1 }
+		victory_points = { 12473 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12375 12391 12472 12473 12510 

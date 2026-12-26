@@ -7,6 +7,18 @@ state={
 		owner = ALB
 		add_core_of = ALB
 		set_variable = { sq_km = 28748 }
+	
+		###Victory Points Start###
+		victory_points = { 6633 1 }
+		victory_points = { 6895 2 }
+		victory_points = { 6896 1 }
+		victory_points = { 6925 1 }
+		victory_points = { 6979 8 }
+		victory_points = { 7005 1 }
+		victory_points = { 7096 1 }
+		victory_points = { 7128 1 }
+		victory_points = { 7173 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6633 6649 6822 6895 6896 6925 6979 7005 7096 7128 7173 

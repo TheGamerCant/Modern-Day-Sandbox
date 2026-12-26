@@ -6,6 +6,13 @@ state={
 	history={
 		owner = COS
 		add_core_of = COS
+	
+		###Victory Points Start###
+		victory_points = { 11065 1 }
+		victory_points = { 11126 1 }
+		victory_points = { 11240 1 }
+		victory_points = { 11272 13 }
+		###Victory Points End###
 	}
 	provinces={
 		11065 11094 11126 11240 11266 11272 11304 11371 

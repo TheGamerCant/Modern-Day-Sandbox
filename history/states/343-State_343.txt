@@ -7,6 +7,10 @@ state={
 		owner = ITA
 		add_core_of = ITA
 		set_variable = { sq_km = 7398 }
+	
+		###Victory Points Start###
+		victory_points = { 5321 2 }
+		###Victory Points End###
 	}
 	provinces={
 		5306 5321 5365 

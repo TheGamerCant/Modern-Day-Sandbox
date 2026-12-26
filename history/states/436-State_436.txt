@@ -7,6 +7,14 @@ state={
 		owner = NMA
 		add_core_of = NMA
 		set_variable = { sq_km = 25713 }
+	
+		###Victory Points Start###
+		victory_points = { 6714 4 }
+		victory_points = { 6724 1 }
+		victory_points = { 6741 1 }
+		victory_points = { 6800 1 }
+		victory_points = { 6940 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6714 6715 6724 6741 6781 6800 6880 6909 6940 

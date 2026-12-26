@@ -7,6 +7,10 @@ state={
 		owner = BUL
 		add_core_of = BUL
 		set_variable = { sq_km = 7388.20 }
+	
+		###Victory Points Start###
+		victory_points = { 6236 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6214 6236 

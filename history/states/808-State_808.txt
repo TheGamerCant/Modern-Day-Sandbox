@@ -6,6 +6,23 @@ state={
 	history={
 		owner = MAU
 		add_core_of = MAU
+	
+		###Victory Points Start###
+		victory_points = { 11295 1 }
+		victory_points = { 11632 1 }
+		victory_points = { 11661 1 }
+		victory_points = { 11749 1 }
+		victory_points = { 11886 1 }
+		victory_points = { 12021 9 }
+		victory_points = { 12093 1 }
+		victory_points = { 12102 1 }
+		victory_points = { 12103 1 }
+		victory_points = { 12118 1 }
+		victory_points = { 12174 1 }
+		victory_points = { 12226 1 }
+		victory_points = { 12241 1 }
+		victory_points = { 12308 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11295 11546 11632 11661 11662 11749 11779 11843 11886 11913 11943 11973 11974 12006 12021 12043 12050 12093 12102 12103 12118 12174 12226 12241 12262 12308 

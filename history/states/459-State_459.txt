@@ -7,6 +7,14 @@ state={
 		owner = ARM
 		add_core_of = ARM
 		set_variable = { sq_km = 28470 }
+	
+		###Victory Points Start###
+		victory_points = { 7025 1 }
+		victory_points = { 7059 1 }
+		victory_points = { 7191 1 }
+		victory_points = { 7206 1 }
+		victory_points = { 7216 12 }
+		###Victory Points End###
 	}
 	provinces={
 		7008 7025 7059 7156 7191 7205 7206 7216 7217 7289 7363 7460 

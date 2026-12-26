@@ -6,6 +6,13 @@ state={
 	history={
 		owner = CHL
 		add_core_of = CHL
+	
+		###Victory Points Start###
+		victory_points = { 15557 1 }
+		victory_points = { 15627 1 }
+		victory_points = { 15718 58 }
+		victory_points = { 15790 3 }
+		###Victory Points End###
 	}
 	provinces={
 		15557 15595 15627 15718 15790 15809 15830 

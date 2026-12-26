@@ -7,6 +7,20 @@ state={
 		owner = ALG
 		add_core_of = ALG
 		set_variable = { sq_km = 60545.7 }
+	
+		###Victory Points Start###
+		victory_points = { 8277 2 }
+		victory_points = { 8287 1 }
+		victory_points = { 8423 2 }
+		victory_points = { 8436 8 }
+		victory_points = { 8437 2 }
+		victory_points = { 8463 1 }
+		victory_points = { 8464 2 }
+		victory_points = { 8496 2 }
+		victory_points = { 8577 1 }
+		victory_points = { 8619 3 }
+		victory_points = { 8636 2 }
+		###Victory Points End###
 	}
 	provinces={
 		8277 8287 8423 8436 8437 8463 8464 8496 8576 8577 8619 8636 8677 8733 8761 

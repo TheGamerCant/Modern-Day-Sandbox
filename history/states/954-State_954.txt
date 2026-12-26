@@ -6,6 +6,18 @@ state={
 	history={
 		owner = NGA
 		add_core_of = NGA
+	
+		###Victory Points Start###
+		victory_points = { 13035 2 }
+		victory_points = { 13127 1 }
+		victory_points = { 13223 4 }
+		victory_points = { 13236 2 }
+		victory_points = { 13254 1 }
+		victory_points = { 13255 2 }
+		victory_points = { 13331 1 }
+		victory_points = { 13342 1 }
+		victory_points = { 13438 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13035 13127 13223 13236 13254 13255 13331 13342 13438 

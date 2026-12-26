@@ -6,6 +6,32 @@ state={
 	history={
 		owner = ARG
 		add_core_of = ARG
+	
+		###Victory Points Start###
+		victory_points = { 15871 1 }
+		victory_points = { 15916 1 }
+		victory_points = { 15924 1 }
+		victory_points = { 15939 1 }
+		victory_points = { 15940 128 }
+		victory_points = { 15966 7 }
+		victory_points = { 15971 1 }
+		victory_points = { 15979 1 }
+		victory_points = { 15989 1 }
+		victory_points = { 15996 1 }
+		victory_points = { 16013 1 }
+		victory_points = { 16024 1 }
+		victory_points = { 16038 1 }
+		victory_points = { 16040 1 }
+		victory_points = { 16059 1 }
+		victory_points = { 16077 3 }
+		victory_points = { 16095 1 }
+		victory_points = { 16106 6 }
+		victory_points = { 16111 1 }
+		victory_points = { 16115 1 }
+		victory_points = { 16128 1 }
+		victory_points = { 16163 1 }
+		victory_points = { 16199 1 }
+		###Victory Points End###
 	}
 	provinces={
 		15859 15871 15905 15916 15924 15925 15926 15939 15940 15945 15960 15961 15966 15971 15974 15977 15979 15989 15996 16013 16024 16029 16038 16040 16058 16059 16077 16095 16106 16111 16115 16128 16135 16163 16199 

@@ -7,6 +7,63 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 223099.33 }
+	
+		###Victory Points Start###
+		victory_points = { 9910 9 }
+		victory_points = { 9966 2 }
+		victory_points = { 10004 2 }
+		victory_points = { 10018 6 }
+		victory_points = { 10105 4 }
+		victory_points = { 10115 14 }
+		victory_points = { 10153 8 }
+		victory_points = { 10166 3 }
+		victory_points = { 10187 4 }
+		victory_points = { 10198 3 }
+		victory_points = { 10213 4 }
+		victory_points = { 10214 3 }
+		victory_points = { 10286 9 }
+		victory_points = { 10287 4 }
+		victory_points = { 10333 9 }
+		victory_points = { 10341 5 }
+		victory_points = { 10364 3 }
+		victory_points = { 10365 1 }
+		victory_points = { 10377 2 }
+		victory_points = { 10386 3 }
+		victory_points = { 10395 4 }
+		victory_points = { 10413 4 }
+		victory_points = { 10421 2 }
+		victory_points = { 10459 4 }
+		victory_points = { 10460 3 }
+		victory_points = { 10461 4 }
+		victory_points = { 10474 3 }
+		victory_points = { 10501 1 }
+		victory_points = { 10502 4 }
+		victory_points = { 10513 16 }
+		victory_points = { 10514 6 }
+		victory_points = { 10560 27 }
+		victory_points = { 10568 6 }
+		victory_points = { 10587 4 }
+		victory_points = { 10589 7 }
+		victory_points = { 10601 4 }
+		victory_points = { 10614 4 }
+		victory_points = { 10630 2 }
+		victory_points = { 10631 2 }
+		victory_points = { 10658 32 }
+		victory_points = { 10679 1 }
+		victory_points = { 10703 4 }
+		victory_points = { 10704 4 }
+		victory_points = { 10709 4 }
+		victory_points = { 10748 2 }
+		victory_points = { 10749 4 }
+		victory_points = { 10758 12 }
+		victory_points = { 10781 1 }
+		victory_points = { 10795 2 }
+		victory_points = { 10807 5 }
+		victory_points = { 10830 5 }
+		victory_points = { 10840 14 }
+		victory_points = { 10880 2 }
+		victory_points = { 10945 2 }
+		###Victory Points End###
 	}
 	provinces={
 		9910 9966 10004 10018 10082 10105 10115 10153 10165 10166 10187 10198 10213 10214 10233 10247 10285 10286 10287 10333 10341 10364 10365 10377 10386 10395 10413 10421 10459 10460 10461 10474 10501 10502 10513 10514 10515 10516 10526 10560 10567 10568 10576 10587 10588 10589 10601 10614 10630 10631 10658 10679 10703 10704 10709 10748 10749 10758 10781 10795 10807 10829 10830 10840 10880 10882 10895 10945 

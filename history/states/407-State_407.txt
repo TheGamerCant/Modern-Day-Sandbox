@@ -8,6 +8,10 @@ state={
 		add_core_of = ABK
 		add_claim_by = GEO
 		set_variable = { sq_km = 8664.59 }
+	
+		###Victory Points Start###
+		victory_points = { 6366 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6366 6464 

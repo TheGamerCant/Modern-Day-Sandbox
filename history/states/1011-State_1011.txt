@@ -7,6 +7,24 @@ state={
 		owner = UGA
 		add_core_of = UGA
 		set_variable = { sq_km = 200520 }
+	
+		###Victory Points Start###
+		victory_points = { 13818 1 }
+		victory_points = { 13851 1 }
+		victory_points = { 13859 1 }
+		victory_points = { 13877 1 }
+		victory_points = { 13917 1 }
+		victory_points = { 13979 1 }
+		victory_points = { 13995 1 }
+		victory_points = { 14011 2 }
+		victory_points = { 14074 2 }
+		victory_points = { 14083 1 }
+		victory_points = { 14153 2 }
+		victory_points = { 14170 1 }
+		victory_points = { 14175 15 }
+		victory_points = { 14195 1 }
+		victory_points = { 14200 2 }
+		###Victory Points End###
 	}
 	provinces={
 		13818 13851 13859 13877 13917 13928 13979 13988 13995 14011 14049 14074 14083 14100 14125 14153 14154 14170 14175 14195 14200 

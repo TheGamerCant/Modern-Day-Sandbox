@@ -7,6 +7,10 @@ state={
 		owner = SUD
 		add_core_of = SUD
 		add_core_of = SSD
+	
+		###Victory Points Start###
+		victory_points = { 13139 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13139 

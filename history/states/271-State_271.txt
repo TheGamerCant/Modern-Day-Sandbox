@@ -7,6 +7,13 @@ state={
 		owner = CZE
 		add_core_of = CZE
 		set_variable = { sq_km = 28707.54 }
+	
+		###Victory Points Start###
+		victory_points = { 4241 2 }
+		victory_points = { 4360 1 }
+		victory_points = { 4492 1 }
+		victory_points = { 4512 4 }
+		###Victory Points End###
 	}
 	provinces={
 		4124 4162 4241 4275 4339 4360 4387 4433 4453 4491 4492 4512 4551 

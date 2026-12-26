@@ -7,6 +7,13 @@ state={
 		owner = KEN
 		add_core_of = KEN
 		set_variable = { sq_km = 153328 }
+	
+		###Victory Points Start###
+		victory_points = { 13860 1 }
+		victory_points = { 14044 1 }
+		victory_points = { 14142 1 }
+		victory_points = { 14296 2 }
+		###Victory Points End###
 	}
 	provinces={
 		13785 13795 13860 13895 13972 14044 14142 14222 14296 14359 

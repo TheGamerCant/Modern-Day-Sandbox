@@ -7,6 +7,17 @@ state={
 		owner = MON
 		add_core_of = MON
 		set_variable = { sq_km = 458593.16 }
+	
+		###Victory Points Start###
+		victory_points = { 4091 1 }
+		victory_points = { 4133 1 }
+		victory_points = { 4442 1 }
+		victory_points = { 4499 1 }
+		victory_points = { 4559 1 }
+		victory_points = { 4738 1 }
+		victory_points = { 4906 1 }
+		victory_points = { 4926 9 }
+		###Victory Points End###
 	}
 	provinces={
 		3631 3978 4046 4091 4133 4170 4171 4197 4210 4211 4271 4331 4391 4392 4442 4443 4480 4481 4498 4499 4500 4518 4539 4559 4612 4682 4700 4718 4719 4738 4781 4870 4905 4906 4925 4926 4927 4928 4945 4963 4986 4987 4988 5089 5090 5130 5148 5169 5222 5288 5343 

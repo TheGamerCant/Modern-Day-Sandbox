@@ -7,6 +7,10 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 1474 }
+	
+		###Victory Points Start###
+		victory_points = { 10212 159 }
+		###Victory Points End###
 	}
 	provinces={
 		10212 

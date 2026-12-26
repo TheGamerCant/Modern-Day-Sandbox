@@ -6,6 +6,17 @@ state={
 	history={
 		owner = TUR
 		add_core_of = TUR
+	
+		###Victory Points Start###
+		victory_points = { 7591 1 }
+		victory_points = { 7680 1 }
+		victory_points = { 7762 2 }
+		victory_points = { 7842 1 }
+		victory_points = { 7890 1 }
+		victory_points = { 7918 10 }
+		victory_points = { 7931 1 }
+		victory_points = { 8041 1 }
+		###Victory Points End###
 	}
 	provinces={
 		7567 7591 7592 7632 7680 7718 7762 7763 7842 7859 7860 7890 7918 7919 7931 7960 7992 8041 8118 

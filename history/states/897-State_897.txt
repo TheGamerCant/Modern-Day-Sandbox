@@ -6,6 +6,10 @@ state={
 	history={
 		owner = THA
 		add_core_of = THA
+	
+		###Victory Points Start###
+		victory_points = { 12656 2 }
+		###Victory Points End###
 	}
 	provinces={
 		12392 12397 12475 12494 12582 12656 12729 

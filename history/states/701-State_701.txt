@@ -7,6 +7,19 @@ state={
 		owner = GUA
 		add_core_of = GUA
 		set_variable = { sq_km = 107160 }
+	
+		###Victory Points Start###
+		victory_points = { 9747 1 }
+		victory_points = { 9748 1 }
+		victory_points = { 9958 1 }
+		victory_points = { 10119 2 }
+		victory_points = { 10132 2 }
+		victory_points = { 10133 1 }
+		victory_points = { 10294 1 }
+		victory_points = { 10319 1 }
+		victory_points = { 10381 11 }
+		victory_points = { 10425 1 }
+		###Victory Points End###
 	}
 	provinces={
 		9747 9748 9958 10119 10132 10133 10271 10294 10319 10355 10381 10425 

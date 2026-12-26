@@ -7,6 +7,14 @@ state={
 		owner = MOR
 		add_core_of = MOR
 		set_variable = { sq_km = 41633.6 }
+	
+		###Victory Points Start###
+		victory_points = { 8811 2 }
+		victory_points = { 8882 10 }
+		victory_points = { 8902 6 }
+		victory_points = { 8923 1 }
+		victory_points = { 9049 1 }
+		###Victory Points End###
 	}
 	provinces={
 		8692 8731 8811 8852 8866 8882 8902 8903 8923 9049 9050 

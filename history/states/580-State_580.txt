@@ -7,6 +7,11 @@ state={
 		owner = SYR
 		add_core_of = SYR
 		set_variable = { sq_km = 8883 }
+	
+		###Victory Points Start###
+		victory_points = { 8520 1 }
+		victory_points = { 8623 3 }
+		###Victory Points End###
 	}
 	provinces={
 		8520 8564 8623 

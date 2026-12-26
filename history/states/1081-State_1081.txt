@@ -6,6 +6,15 @@ state={
 	history={
 		owner = BRA
 		add_core_of = BRA
+	
+		###Victory Points Start###
+		victory_points = { 14672 1 }
+		victory_points = { 14732 2 }
+		victory_points = { 14810 1 }
+		victory_points = { 14831 2 }
+		victory_points = { 14849 1 }
+		victory_points = { 14878 2 }
+		###Victory Points End###
 	}
 	provinces={
 		14672 14732 14809 14810 14831 14849 14878 

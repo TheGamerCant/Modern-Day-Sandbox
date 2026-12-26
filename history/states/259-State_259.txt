@@ -8,6 +8,12 @@ state={
 		add_core_of = BLG
 		add_core_of = WAL
 		set_variable = { sq_km = 16047 }
+	
+		###Victory Points Start###
+		victory_points = { 3967 1 }
+		victory_points = { 3986 4 }
+		victory_points = { 4081 3 }
+		###Victory Points End###
 	}
 	provinces={
 		3954 3967 3968 3985 3986 3987 4058 4081 4257 

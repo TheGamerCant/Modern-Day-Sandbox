@@ -8,6 +8,38 @@ state={
 		add_core_of = PRC
 		add_core_of = UYG
 		set_variable = { sq_km = 769480.98 }
+	
+		###Victory Points Start###
+		victory_points = { 4574 1 }
+		victory_points = { 4780 1 }
+		victory_points = { 4807 1 }
+		victory_points = { 4962 1 }
+		victory_points = { 5168 1 }
+		victory_points = { 5260 1 }
+		victory_points = { 5261 1 }
+		victory_points = { 5330 1 }
+		victory_points = { 5435 1 }
+		victory_points = { 5703 3 }
+		victory_points = { 5855 1 }
+		victory_points = { 5893 2 }
+		victory_points = { 5949 1 }
+		victory_points = { 6018 4 }
+		victory_points = { 6122 1 }
+		victory_points = { 6137 1 }
+		victory_points = { 6149 3 }
+		victory_points = { 6204 3 }
+		victory_points = { 6258 3 }
+		victory_points = { 6274 1 }
+		victory_points = { 6275 1 }
+		victory_points = { 6276 1 }
+		victory_points = { 6328 22 }
+		victory_points = { 6371 2 }
+		victory_points = { 6470 1 }
+		victory_points = { 6483 1 }
+		victory_points = { 6589 1 }
+		victory_points = { 6653 6 }
+		victory_points = { 6827 2 }
+		###Victory Points End###
 	}
 	provinces={
 		4574 4780 4807 4904 4962 5055 5167 5168 5260 5261 5329 5330 5341 5435 5602 5639 5661 5662 5703 5838 5855 5893 5894 5921 5948 5949 5950 6010 6018 6059 6122 6137 6149 6150 6187 6204 6205 6242 6243 6258 6274 6275 6276 6290 6305 6306 6307 6328 6371 6389 6456 6457 6470 6482 6483 6484 6511 6512 6513 6534 6561 6589 6607 6608 6653 6654 6691 6731 6745 6808 6809 6827 6828 6862 6900 6998 

@@ -7,6 +7,20 @@ state={
 		owner = HON
 		add_core_of = HON
 		set_variable = { sq_km = 111890 }
+	
+		###Victory Points Start###
+		victory_points = { 10146 2 }
+		victory_points = { 10147 1 }
+		victory_points = { 10159 2 }
+		victory_points = { 10205 9 }
+		victory_points = { 10219 1 }
+		victory_points = { 10255 1 }
+		victory_points = { 10306 1 }
+		victory_points = { 10320 1 }
+		victory_points = { 10321 1 }
+		victory_points = { 10453 10 }
+		victory_points = { 10509 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10146 10147 10159 10205 10219 10255 10306 10320 10321 10426 10453 10509 

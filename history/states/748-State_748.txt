@@ -6,6 +6,10 @@ state={
 	history={
 		owner = FRA
 		add_core_of = FRA
+	
+		###Victory Points Start###
+		victory_points = { 10372 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10372 

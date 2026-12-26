@@ -8,6 +8,10 @@ state={
 		add_core_of = PRC
 		add_core_of = UYG
 		set_variable = { sq_km = 254037.14 }
+	
+		###Victory Points Start###
+		victory_points = { 7306 1 }
+		###Victory Points End###
 	}
 	provinces={
 		7119 7120 7306 

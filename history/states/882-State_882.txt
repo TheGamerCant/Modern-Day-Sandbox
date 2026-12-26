@@ -6,6 +6,20 @@ state={
 	history={
 		owner = SEN
 		add_core_of = SEN
+	
+		###Victory Points Start###
+		victory_points = { 12240 1 }
+		victory_points = { 12261 2 }
+		victory_points = { 12299 2 }
+		victory_points = { 12341 2 }
+		victory_points = { 12395 1 }
+		victory_points = { 12439 3 }
+		victory_points = { 12440 7 }
+		victory_points = { 12449 1 }
+		victory_points = { 12466 26 }
+		victory_points = { 12498 3 }
+		victory_points = { 12513 3 }
+		###Victory Points End###
 	}
 	provinces={
 		12240 12261 12299 12341 12395 12439 12440 12449 12460 12466 12467 12498 12509 12513 

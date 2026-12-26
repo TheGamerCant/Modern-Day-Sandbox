@@ -8,6 +8,11 @@ state={
 		add_core_of = TRZ
 		add_core_of = MOL
 		set_variable = { sq_km = 4163 }
+	
+		###Victory Points Start###
+		victory_points = { 4893 1 }
+		victory_points = { 5185 1 }
+		###Victory Points End###
 	}
 	provinces={
 		4893 5185 

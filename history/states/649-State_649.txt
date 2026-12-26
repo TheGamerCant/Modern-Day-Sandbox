@@ -6,6 +6,10 @@ state={
 	history={
 		owner = POR
 		add_core_of = POR
+	
+		###Victory Points Start###
+		victory_points = { 9190 2 }
+		###Victory Points End###
 	}
 	provinces={
 		9190 

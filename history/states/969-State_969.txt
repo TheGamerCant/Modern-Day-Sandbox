@@ -6,6 +6,10 @@ state={
 	history={
 		owner = FSM
 		add_core_of = FSM
+	
+		###Victory Points Start###
+		victory_points = { 13171 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13171 

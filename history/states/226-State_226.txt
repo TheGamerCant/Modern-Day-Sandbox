@@ -8,6 +8,13 @@ state={
 		add_core_of = GBR
 		add_core_of = WLS
 		set_variable = { sq_km = 3630.8 }
+	
+		###Victory Points Start###
+		victory_points = { 3525 1 }
+		victory_points = { 3526 2 }
+		victory_points = { 3547 2 }
+		victory_points = { 3612 4 }
+		###Victory Points End###
 	}
 	provinces={
 		3464 3525 3526 3547 3560 3591 3612 

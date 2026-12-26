@@ -7,6 +7,12 @@ state={
 		owner = IRQ
 		add_core_of = IRQ
 		set_variable = { sq_km = 19070 }
+	
+		###Victory Points Start###
+		victory_points = { 9646 3 }
+		victory_points = { 9826 17 }
+		victory_points = { 9857 1 }
+		###Victory Points End###
 	}
 	provinces={
 		9646 9736 9764 9794 9826 9857 9871 

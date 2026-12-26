@@ -7,6 +7,10 @@ state={
 		owner = GUY
 		add_core_of = GUY
 		add_claim_by = VEN
+	
+		###Victory Points Start###
+		victory_points = { 11584 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11584 11748 11789 12144 

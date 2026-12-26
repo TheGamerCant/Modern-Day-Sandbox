@@ -6,6 +6,11 @@ state={
 	history={
 		owner = PHI
 		add_core_of = PHI
+	
+		###Victory Points Start###
+		victory_points = { 12777 1 }
+		victory_points = { 13005 2 }
+		###Victory Points End###
 	}
 	provinces={
 		12636 12777 13005 

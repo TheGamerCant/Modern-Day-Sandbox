@@ -8,6 +8,10 @@ state={
 		add_core_of = MOR
 		add_claim_by = SHW
 		set_variable = { sq_km = 99103.9 }
+	
+		###Victory Points Start###
+		victory_points = { 11136 2 }
+		###Victory Points End###
 	}
 	provinces={
 		11054 11136 11326 11392 

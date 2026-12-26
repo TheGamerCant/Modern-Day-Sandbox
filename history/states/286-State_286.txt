@@ -7,6 +7,12 @@ state={
 		owner = SVK
 		add_core_of = SVK
 		set_variable = { sq_km = 17601.19 }
+	
+		###Victory Points Start###
+		victory_points = { 4475 1 }
+		victory_points = { 4493 1 }
+		victory_points = { 4567 1 }
+		###Victory Points End###
 	}
 	provinces={
 		4414 4475 4476 4493 4567 4607 

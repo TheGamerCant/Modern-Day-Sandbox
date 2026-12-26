@@ -6,6 +6,16 @@ state={
 	history={
 		owner = LBA
 		add_core_of = LBA
+	
+		###Victory Points Start###
+		victory_points = { 9774 1 }
+		victory_points = { 9999 1 }
+		victory_points = { 10025 1 }
+		victory_points = { 10228 1 }
+		victory_points = { 10534 2 }
+		victory_points = { 10607 1 }
+		victory_points = { 10685 1 }
+		###Victory Points End###
 	}
 	provinces={
 		9774 9869 9886 9999 10025 10075 10183 10228 10307 10468 10534 10607 10685 10718 10938 

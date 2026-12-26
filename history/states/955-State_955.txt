@@ -6,6 +6,29 @@ state={
 	history={
 		owner = CAR
 		add_core_of = CAR
+	
+		###Victory Points Start###
+		victory_points = { 13237 1 }
+		victory_points = { 13362 1 }
+		victory_points = { 13372 1 }
+		victory_points = { 13409 1 }
+		victory_points = { 13430 1 }
+		victory_points = { 13474 1 }
+		victory_points = { 13494 1 }
+		victory_points = { 13541 1 }
+		victory_points = { 13549 1 }
+		victory_points = { 13550 1 }
+		victory_points = { 13564 1 }
+		victory_points = { 13587 1 }
+		victory_points = { 13606 1 }
+		victory_points = { 13607 1 }
+		victory_points = { 13672 1 }
+		victory_points = { 13680 1 }
+		victory_points = { 13681 1 }
+		victory_points = { 13754 9 }
+		victory_points = { 13794 4 }
+		victory_points = { 13812 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13037 13128 13167 13237 13270 13306 13362 13372 13404 13405 13406 13409 13430 13474 13475 13494 13541 13549 13550 13564 13587 13606 13607 13672 13680 13681 13691 13698 13736 13754 13767 13794 13812 

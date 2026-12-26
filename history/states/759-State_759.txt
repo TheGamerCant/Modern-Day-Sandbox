@@ -7,6 +7,58 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 294319 }
+	
+		###Victory Points Start###
+		victory_points = { 10559 3 }
+		victory_points = { 10600 2 }
+		victory_points = { 10657 1 }
+		victory_points = { 10670 3 }
+		victory_points = { 10678 10 }
+		victory_points = { 10725 1 }
+		victory_points = { 10742 2 }
+		victory_points = { 10757 2 }
+		victory_points = { 10879 1 }
+		victory_points = { 10881 2 }
+		victory_points = { 10913 2 }
+		victory_points = { 10914 1 }
+		victory_points = { 10930 4 }
+		victory_points = { 10958 2 }
+		victory_points = { 10995 1 }
+		victory_points = { 11030 1 }
+		victory_points = { 11044 1 }
+		victory_points = { 11059 1 }
+		victory_points = { 11073 2 }
+		victory_points = { 11074 3 }
+		victory_points = { 11099 1 }
+		victory_points = { 11122 3 }
+		victory_points = { 11146 1 }
+		victory_points = { 11170 1 }
+		victory_points = { 11190 1 }
+		victory_points = { 11208 1 }
+		victory_points = { 11217 3 }
+		victory_points = { 11218 2 }
+		victory_points = { 11268 18 }
+		victory_points = { 11283 2 }
+		victory_points = { 11284 1 }
+		victory_points = { 11310 2 }
+		victory_points = { 11311 13 }
+		victory_points = { 11329 4 }
+		victory_points = { 11355 1 }
+		victory_points = { 11356 1 }
+		victory_points = { 11357 1 }
+		victory_points = { 11358 1 }
+		victory_points = { 11395 1 }
+		victory_points = { 11407 1 }
+		victory_points = { 11416 21 }
+		victory_points = { 11424 1 }
+		victory_points = { 11441 4 }
+		victory_points = { 11501 2 }
+		victory_points = { 11502 2 }
+		victory_points = { 11503 2 }
+		victory_points = { 11519 3 }
+		victory_points = { 11539 1 }
+		victory_points = { 11540 3 }
+		###Victory Points End###
 	}
 	provinces={
 		10559 10600 10644 10657 10670 10678 10725 10742 10757 10865 10879 10881 10913 10914 10915 10930 10958 10995 10996 11030 11031 11032 11044 11059 11073 11074 11085 11099 11107 11122 11146 11170 11190 11208 11217 11218 11244 11245 11268 11283 11284 11310 11311 11321 11329 11330 11341 11354 11355 11356 11357 11358 11377 11387 11395 11396 11407 11416 11424 11425 11441 11455 11501 11502 11503 11519 11539 11540 

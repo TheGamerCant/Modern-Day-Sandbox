@@ -7,6 +7,20 @@ state={
 		owner = KYR
 		add_core_of = KYR
 		set_variable = { sq_km = 191800 }
+	
+		###Victory Points Start###
+		victory_points = { 6481 1 }
+		victory_points = { 6510 9 }
+		victory_points = { 6547 1 }
+		victory_points = { 6559 1 }
+		victory_points = { 6560 1 }
+		victory_points = { 6588 1 }
+		victory_points = { 6859 1 }
+		victory_points = { 6929 1 }
+		victory_points = { 6948 1 }
+		victory_points = { 6968 1 }
+		victory_points = { 7159 4 }
+		###Victory Points End###
 	}
 	provinces={
 		6481 6491 6510 6533 6546 6547 6559 6560 6571 6572 6588 6606 6626 6652 6665 6719 6729 6730 6744 6786 6787 6841 6859 6898 6929 6947 6948 6968 7159 7194 7260 7291 7322 7323 7334 7395 

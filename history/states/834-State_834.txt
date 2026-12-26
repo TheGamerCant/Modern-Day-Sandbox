@@ -6,6 +6,11 @@ state={
 	history={
 		owner = COL
 		add_core_of = COL
+	
+		###Victory Points Start###
+		victory_points = { 11850 1 }
+		victory_points = { 11967 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11667 11850 11967 

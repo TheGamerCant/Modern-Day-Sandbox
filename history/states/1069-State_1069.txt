@@ -6,6 +6,10 @@ state={
 	history={
 		owner = BOL
 		add_core_of = BOL
+	
+		###Victory Points Start###
+		victory_points = { 14571 3 }
+		###Victory Points End###
 	}
 	provinces={
 		14571 14604 14612 14638 14696 

@@ -6,6 +6,18 @@ state={
 	history={
 		owner = NGR
 		add_core_of = NGR
+	
+		###Victory Points Start###
+		victory_points = { 12373 1 }
+		victory_points = { 12411 1 }
+		victory_points = { 12461 1 }
+		victory_points = { 12483 1 }
+		victory_points = { 12532 1 }
+		victory_points = { 12604 2 }
+		victory_points = { 12622 1 }
+		victory_points = { 12630 10 }
+		victory_points = { 12691 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12373 12411 12412 12461 12483 12532 12577 12603 12604 12622 12630 12639 12691 

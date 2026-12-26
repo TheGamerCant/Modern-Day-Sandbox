@@ -7,6 +7,42 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 175197.16 }
+	
+		###Victory Points Start###
+		victory_points = { 11019 2 }
+		victory_points = { 11160 3 }
+		victory_points = { 11161 2 }
+		victory_points = { 11206 1 }
+		victory_points = { 11243 3 }
+		victory_points = { 11281 1 }
+		victory_points = { 11282 3 }
+		victory_points = { 11307 2 }
+		victory_points = { 11308 54 }
+		victory_points = { 11319 3 }
+		victory_points = { 11353 2 }
+		victory_points = { 11368 1 }
+		victory_points = { 11394 5 }
+		victory_points = { 11415 1 }
+		victory_points = { 11423 18 }
+		victory_points = { 11468 13 }
+		victory_points = { 11469 1 }
+		victory_points = { 11478 5 }
+		victory_points = { 11485 2 }
+		victory_points = { 11499 2 }
+		victory_points = { 11500 1 }
+		victory_points = { 11515 1 }
+		victory_points = { 11517 3 }
+		victory_points = { 11566 3 }
+		victory_points = { 11573 2 }
+		victory_points = { 11606 1 }
+		victory_points = { 11607 6 }
+		victory_points = { 11618 2 }
+		victory_points = { 11634 39 }
+		victory_points = { 11670 2 }
+		victory_points = { 11671 3 }
+		victory_points = { 11698 1 }
+		victory_points = { 11738 5 }
+		###Victory Points End###
 	}
 	provinces={
 		11009 11019 11043 11098 11106 11121 11160 11161 11188 11189 11205 11206 11243 11281 11282 11301 11307 11308 11309 11319 11320 11353 11368 11386 11394 11406 11415 11423 11440 11468 11469 11478 11485 11499 11500 11515 11516 11517 11518 11566 11573 11606 11607 11608 11618 11634 11652 11670 11671 11680 11698 11738 

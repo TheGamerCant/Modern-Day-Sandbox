@@ -8,6 +8,24 @@ state={
 		add_core_of = PRC
 		add_core_of = UYG
 		set_variable = { sq_km = 587188.87 }
+	
+		###Victory Points Start###
+		victory_points = { 6638 1 }
+		victory_points = { 6766 1 }
+		victory_points = { 6860 1 }
+		victory_points = { 6986 3 }
+		victory_points = { 7221 2 }
+		victory_points = { 7275 4 }
+		victory_points = { 7350 1 }
+		victory_points = { 7377 1 }
+		victory_points = { 7526 1 }
+		victory_points = { 7552 1 }
+		victory_points = { 7553 2 }
+		victory_points = { 7739 1 }
+		victory_points = { 7997 2 }
+		victory_points = { 8006 1 }
+		victory_points = { 8046 1 }
+		###Victory Points End###
 	}
 	provinces={
 		6638 6766 6860 6861 6899 6969 6970 6986 7048 7060 7075 7208 7220 7221 7275 7276 7335 7350 7377 7438 7463 7464 7490 7504 7513 7526 7552 7553 7598 7671 7695 7725 7738 7739 7813 7907 7908 7980 7981 7997 8004 8005 8006 8046 8161 8162 8197 

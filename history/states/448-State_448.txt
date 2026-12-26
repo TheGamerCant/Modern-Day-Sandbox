@@ -7,6 +7,19 @@ state={
 		owner = DPK
 		add_core_of = DPK
 		set_variable = { sq_km = 44036 }
+	
+		###Victory Points Start###
+		victory_points = { 6874 1 }
+		victory_points = { 7064 3 }
+		victory_points = { 7224 1 }
+		victory_points = { 7294 2 }
+		victory_points = { 7295 2 }
+		victory_points = { 7412 12 }
+		victory_points = { 7413 1 }
+		victory_points = { 7530 3 }
+		victory_points = { 7574 33 }
+		victory_points = { 7628 3 }
+		###Victory Points End###
 	}
 	provinces={
 		6874 7064 7144 7178 7224 7294 7295 7412 7413 7530 7554 7574 7628 

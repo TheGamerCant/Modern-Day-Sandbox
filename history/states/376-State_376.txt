@@ -7,6 +7,10 @@ state={
 		owner = BIH
 		add_core_of = BIH
 		set_variable = { sq_km = 12012.85 }
+	
+		###Victory Points Start###
+		victory_points = { 5890 1 }
+		###Victory Points End###
 	}
 	provinces={
 		5890 5916 6003 

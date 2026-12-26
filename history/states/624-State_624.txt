@@ -7,6 +7,10 @@ state={
 		owner = PAK
 		add_core_of = PAK
 		set_variable = { sq_km = 895 }
+	
+		###Victory Points Start###
+		victory_points = { 8976 19 }
+		###Victory Points End###
 	}
 	provinces={
 		8976 

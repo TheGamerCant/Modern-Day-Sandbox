@@ -6,6 +6,16 @@ state={
 	history={
 		owner = TOG
 		add_core_of = TOG
+	
+		###Victory Points Start###
+		victory_points = { 13017 2 }
+		victory_points = { 13112 1 }
+		victory_points = { 13245 2 }
+		victory_points = { 13370 1 }
+		victory_points = { 13461 1 }
+		victory_points = { 13546 1 }
+		victory_points = { 13576 15 }
+		###Victory Points End###
 	}
 	provinces={
 		13017 13112 13245 13370 13461 13546 13553 13576 

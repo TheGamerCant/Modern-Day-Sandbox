@@ -7,6 +7,10 @@ state={
 		owner = TZN
 		add_core_of = TZN
 		set_variable = { sq_km = 2460 }
+	
+		###Victory Points Start###
+		victory_points = { 14699 5 }
+		###Victory Points End###
 	}
 	provinces={
 		14699 

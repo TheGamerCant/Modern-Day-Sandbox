@@ -6,6 +6,16 @@ state={
 	history={
 		owner = BOT
 		add_core_of = BOT
+	
+		###Victory Points Start###
+		victory_points = { 15769 1 }
+		victory_points = { 15808 1 }
+		victory_points = { 15850 1 }
+		victory_points = { 15891 1 }
+		victory_points = { 15913 1 }
+		victory_points = { 15927 1 }
+		victory_points = { 15984 1 }
+		###Victory Points End###
 	}
 	provinces={
 		15659 15677 15678 15753 15758 15769 15774 15808 15850 15891 15913 15927 15984 

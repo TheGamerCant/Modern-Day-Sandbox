@@ -7,6 +7,11 @@ state={
 		owner = MNT
 		add_core_of = MNT
 		set_variable = { sq_km = 13810 }
+	
+		###Victory Points Start###
+		victory_points = { 6450 1 }
+		victory_points = { 6648 2 }
+		###Victory Points End###
 	}
 	provinces={
 		6383 6450 6463 6583 6648 

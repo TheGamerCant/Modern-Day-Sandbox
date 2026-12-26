@@ -7,6 +7,14 @@ state={
 		owner = NWY
 		add_core_of = NWY
 		set_variable = { sq_km = 11718.3 }
+	
+		###Victory Points Start###
+		victory_points = { 994 1 }
+		victory_points = { 995 1 }
+		victory_points = { 1029 9 }
+		victory_points = { 1048 1 }
+		victory_points = { 1058 1 }
+		###Victory Points End###
 	}
 	provinces={
 		898 942 994 995 1004 1029 1048 1058 1115 

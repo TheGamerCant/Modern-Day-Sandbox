@@ -6,6 +6,16 @@ state={
 	history={
 		owner = ALG
 		add_core_of = ALG
+	
+		###Victory Points Start###
+		victory_points = { 8961 2 }
+		victory_points = { 9095 1 }
+		victory_points = { 9172 1 }
+		victory_points = { 9207 2 }
+		victory_points = { 9208 2 }
+		victory_points = { 9298 1 }
+		victory_points = { 9676 1 }
+		###Victory Points End###
 	}
 	provinces={
 		8961 9095 9172 9207 9208 9297 9298 9388 9459 9638 9676 9868 9925 

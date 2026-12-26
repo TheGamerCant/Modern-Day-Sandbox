@@ -7,6 +7,57 @@ state={
 		owner = PRC
 		add_core_of = PRC
 		set_variable = { sq_km = 383195 }
+	
+		###Victory Points Start###
+		victory_points = { 10155 2 }
+		victory_points = { 10224 1 }
+		victory_points = { 10398 1 }
+		victory_points = { 10415 3 }
+		victory_points = { 10462 3 }
+		victory_points = { 10479 1 }
+		victory_points = { 10489 1 }
+		victory_points = { 10506 1 }
+		victory_points = { 10618 1 }
+		victory_points = { 10659 1 }
+		victory_points = { 10682 1 }
+		victory_points = { 10694 1 }
+		victory_points = { 10696 3 }
+		victory_points = { 10736 1 }
+		victory_points = { 10774 1 }
+		victory_points = { 10832 1 }
+		victory_points = { 10833 5 }
+		victory_points = { 10869 1 }
+		victory_points = { 10884 9 }
+		victory_points = { 10885 1 }
+		victory_points = { 10897 1 }
+		victory_points = { 10918 2 }
+		victory_points = { 10962 2 }
+		victory_points = { 10976 4 }
+		victory_points = { 10977 30 }
+		victory_points = { 10986 1 }
+		victory_points = { 10999 3 }
+		victory_points = { 11000 1 }
+		victory_points = { 11015 1 }
+		victory_points = { 11023 1 }
+		victory_points = { 11061 6 }
+		victory_points = { 11062 1 }
+		victory_points = { 11076 1 }
+		victory_points = { 11089 1 }
+		victory_points = { 11124 1 }
+		victory_points = { 11177 1 }
+		victory_points = { 11194 2 }
+		victory_points = { 11210 4 }
+		victory_points = { 11259 1 }
+		victory_points = { 11260 2 }
+		victory_points = { 11261 2 }
+		victory_points = { 11287 1 }
+		victory_points = { 11288 3 }
+		victory_points = { 11365 1 }
+		victory_points = { 11399 2 }
+		victory_points = { 11410 1 }
+		victory_points = { 11506 1 }
+		victory_points = { 11529 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10155 10224 10268 10398 10415 10462 10479 10489 10506 10618 10659 10682 10694 10695 10696 10736 10744 10774 10800 10832 10833 10843 10852 10869 10870 10884 10885 10886 10897 10918 10934 10962 10976 10977 10986 10999 11000 11015 11023 11061 11062 11076 11089 11124 11140 11177 11194 11195 11210 11259 11260 11261 11287 11288 11345 11365 11399 11410 11506 11529 

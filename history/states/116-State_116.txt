@@ -8,6 +8,13 @@ state={
 		add_core_of = GBR
 		add_core_of = SCO
 		set_variable = { sq_km = 10606.26 }
+	
+		###Victory Points Start###
+		victory_points = { 1817 1 }
+		victory_points = { 1881 1 }
+		victory_points = { 2007 1 }
+		victory_points = { 2008 5 }
+		###Victory Points End###
 	}
 	provinces={
 		1817 1881 1993 2007 2008 2009 2074 2118 

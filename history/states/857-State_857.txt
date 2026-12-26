@@ -6,6 +6,24 @@ state={
 	history={
 		owner = COL
 		add_core_of = COL
+	
+		###Victory Points Start###
+		victory_points = { 11904 4 }
+		victory_points = { 11905 2 }
+		victory_points = { 11928 5 }
+		victory_points = { 12003 1 }
+		victory_points = { 12013 78 }
+		victory_points = { 12049 5 }
+		victory_points = { 12099 4 }
+		victory_points = { 12173 23 }
+		victory_points = { 12190 3 }
+		victory_points = { 12199 2 }
+		victory_points = { 12231 1 }
+		victory_points = { 12253 2 }
+		victory_points = { 12273 1 }
+		victory_points = { 12381 1 }
+		victory_points = { 12394 3 }
+		###Victory Points End###
 	}
 	provinces={
 		11904 11905 11928 11991 11995 12003 12004 12013 12020 12040 12049 12059 12074 12099 12173 12190 12199 12208 12231 12253 12273 12381 12394 

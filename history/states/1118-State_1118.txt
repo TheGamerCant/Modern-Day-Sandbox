@@ -6,6 +6,19 @@ state={
 	history={
 		owner = MLW
 		add_core_of = MLW
+	
+		###Victory Points Start###
+		victory_points = { 15091 1 }
+		victory_points = { 15212 2 }
+		victory_points = { 15311 1 }
+		victory_points = { 15364 1 }
+		victory_points = { 15371 1 }
+		victory_points = { 15387 1 }
+		victory_points = { 15390 6 }
+		victory_points = { 15419 1 }
+		victory_points = { 15520 1 }
+		victory_points = { 15532 5 }
+		###Victory Points End###
 	}
 	provinces={
 		15091 15212 15311 15364 15371 15387 15390 15405 15419 15520 15531 15532 

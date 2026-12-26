@@ -6,6 +6,10 @@ state={
 	history={
 		owner = SPA
 		add_core_of = SPA
+	
+		###Victory Points Start###
+		victory_points = { 10112 4 }
+		###Victory Points End###
 	}
 	provinces={
 		10112 

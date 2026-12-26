@@ -6,6 +6,10 @@ state={
 	history={
 		owner = CMS
 		add_core_of = CMS
+	
+		###Victory Points Start###
+		victory_points = { 15225 2 }
+		###Victory Points End###
 	}
 	provinces={
 		15225 

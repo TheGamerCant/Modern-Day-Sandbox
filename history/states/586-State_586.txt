@@ -6,6 +6,11 @@ state={
 	history={
 		owner = AFG
 		add_core_of = AFG
+	
+		###Victory Points Start###
+		victory_points = { 8684 1 }
+		victory_points = { 8874 1 }
+		###Victory Points End###
 	}
 	provinces={
 		8595 8606 8684 8874 8875 

@@ -7,6 +7,27 @@ state={
 		owner = PAK
 		add_core_of = PAK
 		set_variable = { sq_km = 136687 }
+	
+		###Victory Points Start###
+		victory_points = { 10260 3 }
+		victory_points = { 10325 2 }
+		victory_points = { 10326 2 }
+		victory_points = { 10392 6 }
+		victory_points = { 10419 2 }
+		victory_points = { 10432 5 }
+		victory_points = { 10511 2 }
+		victory_points = { 10611 2 }
+		victory_points = { 10654 2 }
+		victory_points = { 10724 4 }
+		victory_points = { 10770 3 }
+		victory_points = { 10806 2 }
+		victory_points = { 10838 1 }
+		victory_points = { 10861 15 }
+		victory_points = { 10903 1 }
+		victory_points = { 10943 121 }
+		victory_points = { 10957 4 }
+		victory_points = { 10994 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10260 10325 10326 10392 10405 10419 10432 10498 10511 10558 10611 10641 10654 10724 10769 10770 10806 10827 10838 10839 10861 10902 10903 10904 10927 10943 10956 10957 10994 11008 11018 11084 

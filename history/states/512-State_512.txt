@@ -7,6 +7,26 @@ state={
 		owner = SPA
 		add_core_of = SPA
 		set_variable = { sq_km = 87598 }
+	
+		###Victory Points Start###
+		victory_points = { 7733 1 }
+		victory_points = { 7759 1 }
+		victory_points = { 7853 3 }
+		victory_points = { 7872 1 }
+		victory_points = { 7973 2 }
+		victory_points = { 7974 1 }
+		victory_points = { 7999 7 }
+		victory_points = { 8040 1 }
+		victory_points = { 8051 1 }
+		victory_points = { 8052 4 }
+		victory_points = { 8053 1 }
+		victory_points = { 8111 2 }
+		victory_points = { 8134 2 }
+		victory_points = { 8154 6 }
+		victory_points = { 8208 2 }
+		victory_points = { 8225 2 }
+		victory_points = { 8247 2 }
+		###Victory Points End###
 	}
 	provinces={
 		7687 7732 7733 7759 7823 7837 7838 7853 7854 7872 7886 7929 7930 7973 7974 7989 7990 7999 8012 8040 8051 8052 8053 8087 8111 8133 8134 8154 8208 8225 8247 

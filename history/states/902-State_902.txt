@@ -6,6 +6,11 @@ state={
 	history={
 		owner = BKF
 		add_core_of = BKF
+	
+		###Victory Points Start###
+		victory_points = { 12450 1 }
+		victory_points = { 12482 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12450 12482 12541 

@@ -7,6 +7,13 @@ state={
 		owner = IRE
 		add_core_of = IRE
 		set_variable = { sq_km = 16935 }
+	
+		###Victory Points Start###
+		victory_points = { 2493 1 }
+		victory_points = { 2554 1 }
+		victory_points = { 2573 1 }
+		victory_points = { 2790 1 }
+		###Victory Points End###
 	}
 	provinces={
 		2493 2554 2573 2652 2664 2790 2843 

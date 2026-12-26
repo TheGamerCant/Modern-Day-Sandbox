@@ -6,6 +6,25 @@ state={
 	history={
 		owner = LAO
 		add_core_of = LAO
+	
+		###Victory Points Start###
+		victory_points = { 11645 1 }
+		victory_points = { 11656 1 }
+		victory_points = { 11707 1 }
+		victory_points = { 11719 1 }
+		victory_points = { 11771 1 }
+		victory_points = { 11858 1 }
+		victory_points = { 11872 1 }
+		victory_points = { 11890 1 }
+		victory_points = { 11927 1 }
+		victory_points = { 12055 2 }
+		victory_points = { 12141 2 }
+		victory_points = { 12303 1 }
+		victory_points = { 12361 1 }
+		victory_points = { 12393 1 }
+		victory_points = { 12410 1 }
+		victory_points = { 12505 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11490 11601 11645 11656 11691 11707 11719 11734 11771 11778 11796 11813 11814 11858 11872 11890 11927 11953 11971 11983 11990 12026 12027 12028 12055 12116 12141 12188 12229 12283 12303 12361 12393 12410 12477 12505 

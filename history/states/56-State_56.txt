@@ -7,6 +7,12 @@ state={
 		owner = CAN
 		add_core_of = CAN
 		set_variable = { sq_km = 79542 }
+	
+		###Victory Points Start###
+		victory_points = { 746 1 }
+		victory_points = { 862 1 }
+		victory_points = { 1344 1 }
+		###Victory Points End###
 	}
 	provinces={
 		746 862 1229 1258 1344 

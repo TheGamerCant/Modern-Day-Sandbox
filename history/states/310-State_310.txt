@@ -7,6 +7,11 @@ state={
 		owner = MOL
 		add_core_of = MOL
 		set_variable = { sq_km = 28470.6 }
+	
+		###Victory Points Start###
+		victory_points = { 4853 1 }
+		victory_points = { 5326 5 }
+		###Victory Points End###
 	}
 	provinces={
 		4803 4853 4892 4981 5104 5141 5241 5272 5308 5326 5383 5505 

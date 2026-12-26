@@ -6,6 +6,11 @@ state={
 	history={
 		owner = MLI
 		add_core_of = MLI
+	
+		###Victory Points Start###
+		victory_points = { 12175 1 }
+		victory_points = { 12327 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12175 12209 12232 12242 12327 12365 

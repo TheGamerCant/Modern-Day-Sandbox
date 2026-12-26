@@ -6,6 +6,23 @@ state={
 	history={
 		owner = ZAM
 		add_core_of = ZAM
+	
+		###Victory Points Start###
+		victory_points = { 15199 1 }
+		victory_points = { 15249 1 }
+		victory_points = { 15261 1 }
+		victory_points = { 15305 1 }
+		victory_points = { 15348 1 }
+		victory_points = { 15349 1 }
+		victory_points = { 15355 1 }
+		victory_points = { 15417 1 }
+		victory_points = { 15490 1 }
+		victory_points = { 15498 1 }
+		victory_points = { 15517 1 }
+		victory_points = { 15525 1 }
+		victory_points = { 15551 1 }
+		victory_points = { 15568 2 }
+		###Victory Points End###
 	}
 	provinces={
 		15199 15240 15249 15261 15305 15348 15349 15355 15417 15490 15498 15517 15525 15545 15551 15568 

@@ -6,6 +6,34 @@ state={
 	history={
 		owner = INS
 		add_core_of = INS
+	
+		###Victory Points Start###
+		victory_points = { 13824 1 }
+		victory_points = { 13833 1 }
+		victory_points = { 13900 3 }
+		victory_points = { 14051 1 }
+		victory_points = { 14134 2 }
+		victory_points = { 14143 1 }
+		victory_points = { 14157 1 }
+		victory_points = { 14183 2 }
+		victory_points = { 14214 1 }
+		victory_points = { 14232 6 }
+		victory_points = { 14251 5 }
+		victory_points = { 14258 9 }
+		victory_points = { 14299 1 }
+		victory_points = { 14328 1 }
+		victory_points = { 14352 1 }
+		victory_points = { 14361 1 }
+		victory_points = { 14380 1 }
+		victory_points = { 14402 1 }
+		victory_points = { 14414 2 }
+		victory_points = { 14433 1 }
+		victory_points = { 14450 1 }
+		victory_points = { 14477 1 }
+		victory_points = { 14506 1 }
+		victory_points = { 14523 2 }
+		victory_points = { 14536 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13823 13824 13833 13899 13900 13942 13943 13944 13967 13999 14027 14051 14052 14068 14075 14086 14095 14096 14097 14118 14134 14135 14143 14144 14149 14157 14158 14171 14183 14197 14204 14214 14215 14216 14232 14236 14241 14251 14257 14258 14259 14266 14274 14288 14289 14291 14298 14299 14308 14328 14333 14350 14351 14352 14361 14380 14396 14402 14410 14414 14433 14434 14450 14477 14486 14506 14523 14536 

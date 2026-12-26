@@ -8,6 +8,12 @@ state={
 		add_core_of = ISR
 		add_claim_by = HMS
 		set_variable = { sq_km = 5005 }
+	
+		###Victory Points Start###
+		victory_points = { 9142 2 }
+		victory_points = { 9194 11 }
+		victory_points = { 9360 32 }
+		###Victory Points End###
 	}
 	provinces={
 		9142 9194 9360 9391 9460 

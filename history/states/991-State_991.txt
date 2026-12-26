@@ -6,6 +6,22 @@ state={
 	history={
 		owner = CMR
 		add_core_of = CMR
+	
+		###Victory Points Start###
+		victory_points = { 13605 1 }
+		victory_points = { 13625 2 }
+		victory_points = { 13636 2 }
+		victory_points = { 13715 1 }
+		victory_points = { 13728 1 }
+		victory_points = { 13791 1 }
+		victory_points = { 13810 19 }
+		victory_points = { 13811 1 }
+		victory_points = { 13836 16 }
+		victory_points = { 13856 1 }
+		victory_points = { 13858 1 }
+		victory_points = { 13868 1 }
+		victory_points = { 13891 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13605 13625 13636 13637 13715 13728 13774 13789 13790 13791 13793 13801 13810 13811 13817 13828 13836 13843 13856 13857 13858 13868 13869 13887 13891 13905 

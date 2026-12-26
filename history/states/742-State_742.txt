@@ -7,6 +7,10 @@ state={
 		owner = BHU
 		add_core_of = BHU
 		set_variable = { sq_km = 38140 }
+	
+		###Victory Points Start###
+		victory_points = { 10422 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10312 10366 10407 10422 10447 10478 

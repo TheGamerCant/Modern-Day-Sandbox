@@ -8,6 +8,10 @@ state={
 		add_core_of = EGY
 		add_claim_by = SUD
 		set_variable = { sq_km = 20580 }
+	
+		###Victory Points Start###
+		victory_points = { 11351 1 }
+		###Victory Points End###
 	}
 	provinces={
 		11351 

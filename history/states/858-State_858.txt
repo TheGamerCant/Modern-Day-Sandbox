@@ -7,6 +7,39 @@ state={
 		owner = IND
 		add_core_of = IND
 		set_variable = { sq_km = 149443.49 }
+	
+		###Victory Points Start###
+		victory_points = { 11924 2 }
+		victory_points = { 11952 3 }
+		victory_points = { 11982 1 }
+		victory_points = { 12053 1 }
+		victory_points = { 12090 1 }
+		victory_points = { 12091 16 }
+		victory_points = { 12098 4 }
+		victory_points = { 12140 1 }
+		victory_points = { 12150 5 }
+		victory_points = { 12195 3 }
+		victory_points = { 12212 1 }
+		victory_points = { 12237 2 }
+		victory_points = { 12249 12 }
+		victory_points = { 12256 2 }
+		victory_points = { 12257 2 }
+		victory_points = { 12276 6 }
+		victory_points = { 12315 1 }
+		victory_points = { 12332 2 }
+		victory_points = { 12348 2 }
+		victory_points = { 12349 2 }
+		victory_points = { 12408 1 }
+		victory_points = { 12425 3 }
+		victory_points = { 12455 3 }
+		victory_points = { 12456 1 }
+		victory_points = { 12493 2 }
+		victory_points = { 12511 5 }
+		victory_points = { 12544 2 }
+		victory_points = { 12579 2 }
+		victory_points = { 12605 4 }
+		victory_points = { 12708 2 }
+		###Victory Points End###
 	}
 	provinces={
 		11924 11952 11982 12053 12070 12090 12091 12098 12140 12150 12195 12212 12237 12249 12256 12257 12276 12315 12332 12348 12349 12368 12403 12408 12425 12454 12455 12456 12493 12511 12527 12544 12553 12579 12605 12655 12708 

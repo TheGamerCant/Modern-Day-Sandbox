@@ -6,6 +6,18 @@ state={
 	history={
 		owner = SUD
 		add_core_of = SUD
+	
+		###Victory Points Start###
+		victory_points = { 12543 5 }
+		victory_points = { 12616 2 }
+		victory_points = { 12632 2 }
+		victory_points = { 12706 1 }
+		victory_points = { 12745 1 }
+		victory_points = { 12907 1 }
+		victory_points = { 12945 1 }
+		victory_points = { 12995 1 }
+		victory_points = { 13019 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12265 12266 12329 12396 12418 12470 12543 12616 12632 12706 12715 12745 12755 12845 12907 12945 12995 13019 

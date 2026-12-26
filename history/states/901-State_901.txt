@@ -6,6 +6,13 @@ state={
 	history={
 		owner = ECU
 		add_core_of = ECU
+	
+		###Victory Points Start###
+		victory_points = { 12446 2 }
+		victory_points = { 12496 2 }
+		victory_points = { 12547 5 }
+		victory_points = { 12661 17 }
+		###Victory Points End###
 	}
 	provinces={
 		12446 12496 12547 12629 12661 12687 

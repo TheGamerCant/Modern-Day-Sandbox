@@ -6,6 +6,16 @@ state={
 	history={
 		owner = ARG
 		add_core_of = ARG
+	
+		###Victory Points Start###
+		victory_points = { 15579 15 }
+		victory_points = { 15587 1 }
+		victory_points = { 15645 1 }
+		victory_points = { 15681 1 }
+		victory_points = { 15723 1 }
+		victory_points = { 15728 2 }
+		victory_points = { 15843 1 }
+		###Victory Points End###
 	}
 	provinces={
 		15579 15587 15588 15645 15681 15682 15688 15689 15702 15712 15723 15728 15767 15791 15806 15843 15852 15877 

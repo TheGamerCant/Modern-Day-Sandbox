@@ -6,6 +6,10 @@ state={
 	history={
 		owner = ATB
 		add_core_of = ATB
+	
+		###Victory Points Start###
+		victory_points = { 9763 1 }
+		###Victory Points End###
 	}
 	provinces={
 		9763 

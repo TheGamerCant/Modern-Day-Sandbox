@@ -7,6 +7,17 @@ state={
 		owner = DEN
 		add_core_of = DEN
 		set_variable = { sq_km = 29586.5 }
+	
+		###Victory Points Start###
+		victory_points = { 1549 1 }
+		victory_points = { 1657 1 }
+		victory_points = { 1758 1 }
+		victory_points = { 1846 1 }
+		victory_points = { 1871 1 }
+		victory_points = { 1908 3 }
+		victory_points = { 1969 1 }
+		victory_points = { 2057 1 }
+		###Victory Points End###
 	}
 	provinces={
 		1549 1657 1682 1719 1758 1846 1871 1908 1969 1979 2057 2181 2236 

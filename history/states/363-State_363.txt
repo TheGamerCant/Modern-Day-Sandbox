@@ -7,6 +7,11 @@ state={
 		owner = SRB
 		add_core_of = SRB
 		set_variable = { sq_km = 10670.33 }
+	
+		###Victory Points Start###
+		victory_points = { 5784 1 }
+		victory_points = { 5962 1 }
+		###Victory Points End###
 	}
 	provinces={
 		5576 5784 5876 5962 

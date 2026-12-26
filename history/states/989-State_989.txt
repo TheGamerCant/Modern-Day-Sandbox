@@ -6,6 +6,27 @@ state={
 	history={
 		owner = MLY
 		add_core_of = MLY
+	
+		###Victory Points Start###
+		victory_points = { 13570 2 }
+		victory_points = { 13629 5 }
+		victory_points = { 13654 1 }
+		victory_points = { 13686 2 }
+		victory_points = { 13701 6 }
+		victory_points = { 13741 2 }
+		victory_points = { 13759 7 }
+		victory_points = { 13760 1 }
+		victory_points = { 13839 2 }
+		victory_points = { 13861 2 }
+		victory_points = { 13910 1 }
+		victory_points = { 13913 15 }
+		victory_points = { 13923 2 }
+		victory_points = { 13933 10 }
+		victory_points = { 13939 3 }
+		victory_points = { 13941 4 }
+		victory_points = { 13990 2 }
+		victory_points = { 14062 6 }
+		###Victory Points End###
 	}
 	provinces={
 		13570 13629 13654 13662 13686 13701 13712 13741 13758 13759 13760 13786 13809 13815 13838 13839 13861 13910 13913 13923 13933 13939 13941 13950 13953 13990 13998 14062 

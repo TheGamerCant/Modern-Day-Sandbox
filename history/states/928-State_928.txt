@@ -6,6 +6,10 @@ state={
 	history={
 		owner = IND
 		add_core_of = IND
+	
+		###Victory Points Start###
+		victory_points = { 12678 2 }
+		###Victory Points End###
 	}
 	provinces={
 		12678 

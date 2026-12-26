@@ -6,6 +6,10 @@ state={
 	history={
 		owner = TRI
 		add_core_of = TRI
+	
+		###Victory Points Start###
+		victory_points = { 11016 5 }
+		###Victory Points End###
 	}
 	provinces={
 		11016 

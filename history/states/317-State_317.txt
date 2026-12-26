@@ -7,6 +7,20 @@ state={
 		owner = ROM
 		add_core_of = ROM
 		set_variable = { sq_km = 45707.61 }
+	
+		###Victory Points Start###
+		victory_points = { 4941 2 }
+		victory_points = { 5074 1 }
+		victory_points = { 5126 1 }
+		victory_points = { 5184 1 }
+		victory_points = { 5217 4 }
+		victory_points = { 5240 1 }
+		victory_points = { 5354 2 }
+		victory_points = { 5370 1 }
+		victory_points = { 5432 1 }
+		victory_points = { 5599 1 }
+		victory_points = { 5746 3 }
+		###Victory Points End###
 	}
 	provinces={
 		4891 4941 4980 5074 5126 5184 5203 5217 5240 5354 5369 5370 5432 5564 5598 5599 5745 5746 

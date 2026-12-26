@@ -6,6 +6,10 @@ state={
 	history={
 		owner = SVG
 		add_core_of = SVG
+	
+		###Victory Points Start###
+		victory_points = { 10648 1 }
+		###Victory Points End###
 	}
 	provinces={
 		10648 

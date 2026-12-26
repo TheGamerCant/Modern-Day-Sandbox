@@ -6,6 +6,16 @@ state={
 	history={
 		owner = NZL
 		add_core_of = NZL
+	
+		###Victory Points Start###
+		victory_points = { 16478 1 }
+		victory_points = { 16574 1 }
+		victory_points = { 16604 3 }
+		victory_points = { 16640 1 }
+		victory_points = { 16645 1 }
+		victory_points = { 16664 1 }
+		victory_points = { 16670 1 }
+		###Victory Points End###
 	}
 	provinces={
 		16478 16523 16537 16574 16594 16604 16615 16620 16640 16645 16664 16667 16669 16670 

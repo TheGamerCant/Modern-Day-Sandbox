@@ -6,6 +6,16 @@ state={
 	history={
 		owner = JAP
 		add_core_of = JAP
+	
+		###Victory Points Start###
+		victory_points = { 8345 6 }
+		victory_points = { 8560 2 }
+		victory_points = { 8688 21 }
+		victory_points = { 8725 9 }
+		victory_points = { 8797 2 }
+		victory_points = { 8824 2 }
+		victory_points = { 8862 1 }
+		###Victory Points End###
 	}
 	provinces={
 		8345 8560 8571 8688 8725 8773 8774 8797 8808 8824 8862 

@@ -8,6 +8,11 @@ state={
 		add_core_of = BLG
 		add_core_of = VLA
 		set_variable = { sq_km = 13626 }
+	
+		###Victory Points Start###
+		victory_points = { 3755 10 }
+		victory_points = { 3813 3 }
+		###Victory Points End###
 	}
 	provinces={
 		3711 3732 3755 3756 3772 3790 3813 3833 3883 3884 

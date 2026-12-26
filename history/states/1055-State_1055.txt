@@ -6,6 +6,11 @@ state={
 	history={
 		owner = PNG
 		add_core_of = PNG
+	
+		###Victory Points Start###
+		victory_points = { 14340 1 }
+		victory_points = { 14467 1 }
+		###Victory Points End###
 	}
 	provinces={
 		14340 14467 

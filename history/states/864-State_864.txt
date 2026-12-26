@@ -6,6 +6,13 @@ state={
 	history={
 		owner = BUR
 		add_core_of = BUR
+	
+		###Victory Points Start###
+		victory_points = { 12017 1 }
+		victory_points = { 12113 2 }
+		victory_points = { 12180 2 }
+		victory_points = { 12227 2 }
+		###Victory Points End###
 	}
 	provinces={
 		12017 12113 12180 12227 

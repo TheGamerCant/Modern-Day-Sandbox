@@ -7,6 +7,10 @@ state={
 		owner = BHR
 		add_core_of = BHR
 		set_variable = { sq_km = 778 }
+	
+		###Victory Points Start###
+		victory_points = { 10701 9 }
+		###Victory Points End###
 	}
 	provinces={
 		10701 

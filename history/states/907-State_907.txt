@@ -6,6 +6,26 @@ state={
 	history={
 		owner = CAM
 		add_core_of = CAM
+	
+		###Victory Points Start###
+		victory_points = { 12555 2 }
+		victory_points = { 12572 2 }
+		victory_points = { 12573 1 }
+		victory_points = { 12599 1 }
+		victory_points = { 12607 1 }
+		victory_points = { 12648 1 }
+		victory_points = { 12697 1 }
+		victory_points = { 12722 1 }
+		victory_points = { 12748 1 }
+		victory_points = { 12802 1 }
+		victory_points = { 12803 1 }
+		victory_points = { 12828 1 }
+		victory_points = { 12861 1 }
+		victory_points = { 12879 1 }
+		victory_points = { 12926 15 }
+		victory_points = { 13024 8 }
+		victory_points = { 13038 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12518 12554 12555 12572 12573 12599 12607 12648 12657 12685 12697 12698 12709 12722 12730 12748 12759 12776 12802 12803 12827 12828 12861 12879 12888 12916 12924 12925 12926 12939 12972 12973 13024 13038 

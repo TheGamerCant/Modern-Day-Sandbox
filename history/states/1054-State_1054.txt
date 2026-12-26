@@ -7,6 +7,12 @@ state={
 		owner = RWA
 		add_core_of = RWA
 		set_variable = { sq_km = 24670 }
+	
+		###Victory Points Start###
+		victory_points = { 14310 1 }
+		victory_points = { 14339 1 }
+		victory_points = { 14375 9 }
+		###Victory Points End###
 	}
 	provinces={
 		14310 14339 14375 

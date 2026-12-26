@@ -7,6 +7,10 @@ state={
 		owner = POR
 		add_core_of = POR
 		set_variable = { sq_km = 2802 }
+	
+		###Victory Points Start###
+		victory_points = { 7646 29 }
+		###Victory Points End###
 	}
 	provinces={
 		7560 7561 7646 

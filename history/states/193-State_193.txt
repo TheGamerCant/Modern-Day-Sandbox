@@ -8,6 +8,15 @@ state={
 		add_core_of = POL
 		
 		set_variable = { sq_km = 35558 }
+	
+		###Victory Points Start###
+		victory_points = { 3066 1 }
+		victory_points = { 3174 1 }
+		victory_points = { 3295 1 }
+		victory_points = { 3296 1 }
+		victory_points = { 3375 18 }
+		victory_points = { 3624 2 }
+		###Victory Points End###
 	}
 	provinces={
 		2950 3027 3066 3111 3174 3175 3213 3279 3295 3296 3335 3336 3375 3376 3393 3450 3467 3486 3568 3624 

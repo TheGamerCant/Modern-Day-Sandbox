@@ -7,6 +7,13 @@ state={
 		owner = BLR
 		add_core_of = BLR
 		set_variable = { sq_km = 25125 }
+	
+		###Victory Points Start###
+		victory_points = { 2670 1 }
+		victory_points = { 2757 4 }
+		victory_points = { 2850 1 }
+		victory_points = { 2936 1 }
+		###Victory Points End###
 	}
 	provinces={
 		2362 2524 2578 2670 2741 2757 2758 2849 2850 2936 

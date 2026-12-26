@@ -7,6 +7,20 @@ state={
 		owner = LBA
 		add_core_of = LBA
 		set_variable = { sq_km = 170697.34 }
+	
+		###Victory Points Start###
+		victory_points = { 9151 1 }
+		victory_points = { 9191 22 }
+		victory_points = { 9220 2 }
+		victory_points = { 9221 1 }
+		victory_points = { 9237 1 }
+		victory_points = { 9251 2 }
+		victory_points = { 9278 1 }
+		victory_points = { 9313 1 }
+		victory_points = { 9324 3 }
+		victory_points = { 9348 1 }
+		victory_points = { 9349 1 }
+		###Victory Points End###
 	}
 	provinces={
 		9151 9191 9220 9221 9222 9237 9251 9278 9313 9323 9324 9348 9349 9371 9412 9430 9476 9497 9569 9657 9658 9750 

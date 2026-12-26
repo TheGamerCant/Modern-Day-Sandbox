@@ -6,6 +6,10 @@ state={
 	history={
 		owner = PLU
 		add_core_of = PLU
+	
+		###Victory Points Start###
+		victory_points = { 13357 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13357 

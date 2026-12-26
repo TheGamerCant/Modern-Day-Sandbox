@@ -6,6 +6,10 @@ state={
 	history={
 		owner = MSH
 		add_core_of = MSH
+	
+		###Victory Points Start###
+		victory_points = { 12903 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12903 

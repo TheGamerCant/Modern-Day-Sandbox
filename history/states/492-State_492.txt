@@ -7,6 +7,16 @@ state={
 		owner = TAJ
 		add_core_of = TAJ
 		set_variable = { sq_km = 53410 }
+	
+		###Victory Points Start###
+		victory_points = { 7612 1 }
+		victory_points = { 7682 10 }
+		victory_points = { 7694 1 }
+		victory_points = { 7737 2 }
+		victory_points = { 7768 1 }
+		victory_points = { 7812 1 }
+		victory_points = { 7879 1 }
+		###Victory Points End###
 	}
 	provinces={
 		7477 7512 7551 7597 7612 7682 7694 7737 7767 7768 7812 7879 

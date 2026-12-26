@@ -7,6 +7,14 @@ state={
 		owner = POL
 		add_core_of = POL
 		set_variable = { sq_km = 25122 }
+	
+		###Victory Points Start###
+		victory_points = { 3434 1 }
+		victory_points = { 3718 4 }
+		victory_points = { 3793 1 }
+		victory_points = { 3838 1 }
+		victory_points = { 3939 1 }
+		###Victory Points End###
 	}
 	provinces={
 		3434 3487 3625 3626 3718 3793 3838 3887 3939 

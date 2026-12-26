@@ -6,6 +6,10 @@ state={
 	history={
 		owner = SNG
 		add_core_of = SNG
+	
+		###Victory Points Start###
+		victory_points = { 14108 45 }
+		###Victory Points End###
 	}
 	provinces={
 		14085 14108 

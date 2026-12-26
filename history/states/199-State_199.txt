@@ -8,6 +8,18 @@ state={
 		add_core_of = PRC
 		
 		set_variable = { sq_km = 234545 }
+	
+		###Victory Points Start###
+		victory_points = { 3874 1 }
+		victory_points = { 3927 2 }
+		victory_points = { 4048 1 }
+		victory_points = { 4152 1 }
+		victory_points = { 4347 2 }
+		victory_points = { 4364 4 }
+		victory_points = { 4377 1 }
+		victory_points = { 4483 1 }
+		victory_points = { 4751 1 }
+		###Victory Points End###
 	}
 	provinces={
 		3001 3309 3323 3575 3666 3686 3745 3802 3824 3874 3927 4026 4048 4072 4152 4172 4230 4316 4347 4348 4349 4364 4377 4421 4482 4483 4519 4540 4560 4576 4587 4613 4633 4701 4702 4720 4739 4751 4765 4830 4965 5022 

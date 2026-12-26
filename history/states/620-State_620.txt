@@ -7,6 +7,52 @@ state={
 		owner = PAK
 		add_core_of = PAK
 		set_variable = { sq_km = 197131.2 }
+	
+		###Victory Points Start###
+		victory_points = { 8938 2 }
+		victory_points = { 9078 2 }
+		victory_points = { 9116 2 }
+		victory_points = { 9155 3 }
+		victory_points = { 9174 2 }
+		victory_points = { 9199 3 }
+		victory_points = { 9200 6 }
+		victory_points = { 9232 13 }
+		victory_points = { 9256 3 }
+		victory_points = { 9282 1 }
+		victory_points = { 9284 16 }
+		victory_points = { 9306 3 }
+		victory_points = { 9318 4 }
+		victory_points = { 9331 8 }
+		victory_points = { 9341 3 }
+		victory_points = { 9353 3 }
+		victory_points = { 9417 6 }
+		victory_points = { 9465 1 }
+		victory_points = { 9483 4 }
+		victory_points = { 9484 66 }
+		victory_points = { 9544 2 }
+		victory_points = { 9561 27 }
+		victory_points = { 9578 3 }
+		victory_points = { 9591 3 }
+		victory_points = { 9606 2 }
+		victory_points = { 9630 4 }
+		victory_points = { 9666 2 }
+		victory_points = { 9681 5 }
+		victory_points = { 9727 2 }
+		victory_points = { 9737 2 }
+		victory_points = { 9756 2 }
+		victory_points = { 9768 4 }
+		victory_points = { 9808 2 }
+		victory_points = { 9809 3 }
+		victory_points = { 9874 16 }
+		victory_points = { 9909 2 }
+		victory_points = { 9917 2 }
+		victory_points = { 9952 2 }
+		victory_points = { 9990 1 }
+		victory_points = { 10043 5 }
+		victory_points = { 10103 1 }
+		victory_points = { 10138 5 }
+		victory_points = { 10261 3 }
+		###Victory Points End###
 	}
 	provinces={
 		8937 8938 8954 9032 9078 9116 9117 9155 9174 9199 9200 9232 9241 9256 9282 9283 9284 9306 9318 9331 9341 9353 9377 9404 9417 9465 9466 9467 9483 9484 9508 9544 9545 9561 9577 9578 9579 9590 9591 9606 9630 9666 9681 9727 9737 9756 9768 9808 9809 9874 9875 9909 9917 9930 9952 9990 10003 10029 10043 10057 10103 10138 10197 10261 

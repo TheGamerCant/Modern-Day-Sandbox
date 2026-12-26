@@ -6,6 +6,11 @@ state={
 	history={
 		owner = GNB
 		add_core_of = GNB
+	
+		###Victory Points Start###
+		victory_points = { 12779 1 }
+		victory_points = { 12873 4 }
+		###Victory Points End###
 	}
 	provinces={
 		12778 12779 12873 

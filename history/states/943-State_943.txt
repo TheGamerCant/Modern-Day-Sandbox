@@ -6,6 +6,23 @@ state={
 	history={
 		owner = VIE
 		add_core_of = VIE
+	
+		###Victory Points Start###
+		victory_points = { 12917 2 }
+		victory_points = { 12949 3 }
+		victory_points = { 12974 3 }
+		victory_points = { 13050 2 }
+		victory_points = { 13073 3 }
+		victory_points = { 13074 53 }
+		victory_points = { 13102 4 }
+		victory_points = { 13116 4 }
+		victory_points = { 13117 3 }
+		victory_points = { 13132 2 }
+		victory_points = { 13169 11 }
+		victory_points = { 13192 1 }
+		victory_points = { 13199 2 }
+		victory_points = { 13273 1 }
+		###Victory Points End###
 	}
 	provinces={
 		12880 12917 12949 12974 13039 13050 13057 13058 13073 13074 13102 13116 13117 13132 13169 13192 13199 13273 

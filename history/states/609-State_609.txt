@@ -7,6 +7,16 @@ state={
 		owner = MEX
 		add_core_of = MEX
 		set_variable = { sq_km = 30608 }
+	
+		###Victory Points Start###
+		victory_points = { 8826 1 }
+		victory_points = { 8946 1 }
+		victory_points = { 8987 15 }
+		victory_points = { 8988 1 }
+		victory_points = { 9024 2 }
+		victory_points = { 9091 4 }
+		victory_points = { 9149 3 }
+		###Victory Points End###
 	}
 	provinces={
 		8826 8921 8946 8987 8988 9024 9091 9149 

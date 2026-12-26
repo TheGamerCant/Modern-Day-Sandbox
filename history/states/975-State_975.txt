@@ -6,6 +6,17 @@ state={
 	history={
 		owner = LIB
 		add_core_of = LIB
+	
+		###Victory Points Start###
+		victory_points = { 13340 1 }
+		victory_points = { 13421 1 }
+		victory_points = { 13428 1 }
+		victory_points = { 13552 1 }
+		victory_points = { 13563 11 }
+		victory_points = { 13575 1 }
+		victory_points = { 13595 1 }
+		victory_points = { 13670 1 }
+		###Victory Points End###
 	}
 	provinces={
 		13340 13421 13428 13517 13525 13552 13563 13575 13595 13670 
