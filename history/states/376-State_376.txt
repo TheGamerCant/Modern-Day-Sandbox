@@ -1,11 +1,12 @@
 state={
 	id=376
 	name="STATE_376"
-	manpower=1000
+	manpower=414935
 	state_category=rural
 	history={
 		owner = BIH
 		add_core_of = BIH
+		set_variable = { sq_km = 12012.85 }
 	}
 	provinces={
 		5890 5916 6003 

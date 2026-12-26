@@ -1,11 +1,12 @@
 state={
 	id=431
 	name="STATE_431"
-	manpower=1000
+	manpower=80706
 	state_category=rural
 	history={
 		owner = ADR
 		add_core_of = ADR
+		set_variable = { sq_km = 467.6 }
 	}
 	provinces={
 		6618 

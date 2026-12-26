@@ -1,11 +1,12 @@
 state={
 	id=495
 	name="STATE_495"
-	manpower=1000
+	manpower=1321800
 	state_category=rural
 	history={
 		owner = TMS
 		add_core_of = TMS
+		set_variable = { sq_km = 87150 }
 	}
 	provinces={
 		7501 7647 7766 7798 7893 8075 8094 8159 8354 

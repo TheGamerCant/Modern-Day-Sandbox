@@ -1,12 +1,13 @@
 state={
 	id=361
 	name="STATE_361"
-	manpower=1000
+	manpower=139247
 	state_category=rural
 	history={
 		owner = MOL
 		add_core_of = MOL
 		add_core_of = GGZ
+		set_variable = { sq_km = 1848 }
 	}
 	provinces={
 		5552 

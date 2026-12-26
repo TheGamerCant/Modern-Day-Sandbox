@@ -1,11 +1,12 @@
 state={
 	id=51
 	name="STATE_51"
-	manpower=1000
+	manpower=1066448
 	state_category=rural
 	history={
 		owner = NWY
 		add_core_of = NWY
+		set_variable = { sq_km = 91831 }
 	}
 	provinces={
 		605 624 638 645 655 714 725 740 741 774 811 812 819 856 863 888 889 910 941 952 976 993 1003 1056 1087 1088 1099 1128 1148 1219 1253 1266 1280 1346 1382 

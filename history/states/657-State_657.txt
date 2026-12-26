@@ -1,11 +1,12 @@
 state={
 	id=657
 	name="STATE_657"
-	manpower=1000
+	manpower=9445281
 	state_category=rural
 	history={
 		owner = DMR
 		add_core_of = DMR
+		set_variable = { sq_km = 48320 }
 	}
 	provinces={
 		9247 9312 9368 9369 9428 9517 9537 9552 

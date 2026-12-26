@@ -1,11 +1,12 @@
 state={
 	id=290
 	name="STATE_290"
-	manpower=1000
+	manpower=12647272
 	state_category=rural
 	history={
 		owner = FRA
 		add_core_of = FRA
+		set_variable = { sq_km = 12012 }
 	}
 	provinces={
 		4527 4549 4566 4580 4623 4624 4638 4674 4675 4725 4756 

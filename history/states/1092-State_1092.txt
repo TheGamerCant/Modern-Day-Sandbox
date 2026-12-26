@@ -1,11 +1,12 @@
 state={
 	id=1092
 	name="STATE_1092"
-	manpower=1000
+	manpower=9435281
 	state_category=rural
 	history={
 		owner = TZN
 		add_core_of = TZN
+		set_variable = { sq_km = 187314 }
 	}
 	provinces={
 		14759 14775 14811 14832 14843 14858 14883 14951 14958 14994 15020 15048 15106 15123 

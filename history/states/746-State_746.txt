@@ -1,11 +1,12 @@
 state={
 	id=746
 	name="STATE_746"
-	manpower=1000
+	manpower=5522641
 	state_category=rural
 	history={
 		owner = NIC
 		add_core_of = NIC
+		set_variable = { sq_km = 120340 }
 	}
 	provinces={
 		10356 10391 10573 10606 10663 10716 10766 10804 10820 10845 10855 10876 

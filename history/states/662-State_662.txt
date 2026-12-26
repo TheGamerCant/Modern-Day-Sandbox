@@ -1,12 +1,13 @@
 state={
 	id=662
 	name="STATE_662"
-	manpower=1000
+	manpower=2094055
 	state_category=rural
 	history={
 		owner = PAL
 		add_core_of = PAL
 		add_claim_by = HMS
+		set_variable = { sq_km = 2255 }
 	}
 	provinces={
 		9314 9478 

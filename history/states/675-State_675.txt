@@ -1,12 +1,13 @@
 state={
 	id=675
 	name="STATE_675"
-	manpower=1000
+	manpower=1087078
 	state_category=rural
 	history={
 		owner = ISR
 		add_core_of = ISR
 		add_claim_by = HMS
+		set_variable = { sq_km = 14185 }
 	}
 	provinces={
 		9522 9643 9785 9964 

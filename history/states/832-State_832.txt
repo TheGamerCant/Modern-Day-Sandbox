@@ -1,11 +1,12 @@
 state={
 	id=832
 	name="STATE_832"
-	manpower=1000
+	manpower=42111
 	state_category=rural
 	history={
 		owner = OMA
 		add_core_of = OMA
+		set_variable = { sq_km = 82471 }
 	}
 	provinces={
 		11641 11651 11810 
