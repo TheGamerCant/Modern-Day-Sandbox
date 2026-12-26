@@ -15,205 +15,75 @@ TDA_toggle_pop_dens_state_country_view = {
 }
 
 TDA_update_every_state_population_density = {
-	clear_array = ZZZ.arr
-	clear_array = ZZZ.pop_dens_ranked
-	clear_array = ZZZ.pop_dens_indexes
+	# Get population density - use log(2.71828) for the colour scale
+	set_variable = { population_density_log_mean = 0 }
+	set_variable = { population_density_states_count = 0 }
 	
 	every_state = {
-		set_variable = { pop_dens_r = 0 }
-		set_variable = { pop_dens_g = 0 }
-		set_variable = { pop_dens_b = 0 }
-		set_variable = { pop_per_sq_km = 0 }
+		limit = { has_variable = sq_km }
 		
-		#Get the population per square km of every state
-		if = {
-			limit = { check_variable = { var = sq_km value = 0 compare = greater_than } }
-			
-			set_variable = { pop_per_sq_km = state_population }
-			divide_variable = { pop_per_sq_km = sq_km }
-			add_to_array = { ZZZ.arr = pop_per_sq_km }
-		}
+		set_variable = { pop_per_sq_km = { value = state_population divide = sq_km } }
+		set_variable = { pop_per_sq_km_logged = { value = pop_per_sq_km log = 2.71828 } }
+
+		add_to_variable = { PREV.population_density_log_mean = pop_per_sq_km_logged }
+		add_to_variable = { PREV.population_density_states_count = 1 } 
 	}
 	
-	ZZZ = {
-		#Get the list of every pop density variable in order
-		set_variable = { low = 0 }
-		set_variable = { high = ZZZ.arr^num }
-		subtract_from_variable = { high = 1 }
-		quicksort = yes
-
-		#Create a second array of all the indexes in order of pop density, as well as renaming the original array
-		resize_array = {
-			array = ZZZ.pop_dens_ranked
-			value = 0
-			size = ZZZ.arr^num
-		}
-		resize_array = {
-			array = ZZZ.pop_dens_indexes
-			value = 0
-			size = ZZZ.arr^num
-		}
-		
-		for_each_loop = {
-			array = ZZZ.arr
-			value = v
-			index = i
-			break = break
-			
-			set_variable = { ZZZ.pop_dens_ranked^i = v }
-		}
-		
-		clear_array = ZZZ.arr
-		
-		clear_variable = high
-		clear_variable = low
-	}
-
-	#Binary search doesn't work if two states have the same pop_per_sq_km variable, maybe update later?
+	divide_variable = { population_density_log_mean = population_density_states_count }
+	
+	set_variable = { std_deviation = 0 }
 	every_state = {
-		if = {
-			limit = { check_variable = { var = THIS.sq_km value = 0 compare = greater_than } }
-			
-			#Get a sq_km value for the owner
-			
-			set_variable = { upper_bound = ZZZ.pop_dens_ranked^num }
-			subtract_from_variable = { upper_bound = 1 }
-			set_variable = { lower_bound = 0 }
-			
-			while_loop_effect = {
-				limit = { always = yes }
-				break = break
-				
-				set_variable = { middle = upper_bound }
-				subtract_from_variable = { middle = lower_bound }
-				divide_variable = { middle = 2 }
-				round_variable = middle
-				add_to_variable = { middle = lower_bound }
-				
-				if = { 
-					limit = { check_variable = { pop_per_sq_km = ZZZ.pop_dens_ranked^middle } }
-					
-					meta_effect = {
-						text = { set_variable = { ZZZ.pop_dens_indexes^middle = [THIS_ID] } }
-						THIS_ID = "[THIS.GetID]"
-					}
-					set_temp_variable = { break = 1 }
-				}
-				#This state has higher pop -> Look higher in array
-				else_if = {
-					limit = { check_variable = { pop_per_sq_km > ZZZ.pop_dens_ranked^middle } }
-					
-					set_variable = { lower_bound = middle }
-					add_to_variable = { lower_bound = 1 }
-				}
-				#This state has lower pop -> Look lower in array
-				else= {
-					set_variable = { upper_bound = middle }
-					subtract_from_variable = { upper_bound = 1 }
-				}
-			}
-			
-			clear_variable = upper_bound
-			clear_variable = middle
-			clear_variable = lower_bound
-		}
+		limit = { has_variable = sq_km }
+		
+		add_to_variable = { PREV.std_deviation = { value = pop_per_sq_km_logged subtract = PREV.population_density_log_mean pow = 2 } } 
 	}
+	divide_variable = { std_deviation = { value = population_density_states_count subtract = 1 } }
+	set_variable = { std_deviation = { value = std_deviation root = 2 } }
+	set_temp_variable = { two_std_deviation = { value = std_deviation multiply = 1.5 } }
 	
-	ZZZ = { 
-		set_variable = { ZZZ.index_low = ZZZ.pop_dens_ranked^num }
-		subtract_from_variable = { ZZZ.index_low = 1 }
-		set_variable = { ZZZ.index_high = ZZZ.index_low }
-		multiply_variable = { ZZZ.index_low = @states_lower_bound }
-		round_variable = ZZZ.index_low
-		set_variable = { ZZZ.value_low = ZZZ.pop_dens_ranked^index_low }
+	log = "Mean: [?population_density_log_mean] Std Dev: [?std_deviation]"
+	
+	set_variable = { lower_bound = { value = population_density_log_mean subtract = two_std_deviation } }
+	set_variable = { upper_bound = { value = population_density_log_mean add = two_std_deviation } }
+	set_variable = { range_global = { value = upper_bound subtract = lower_bound } }
 
-		multiply_variable = { ZZZ.index_high = @states_upper_bound }
-		round_variable = ZZZ.index_high
-		set_variable = { ZZZ.value_high = ZZZ.pop_dens_ranked^index_high }
-
-		set_variable = { ZZZ.value_low_log = { value = ZZZ.value_low log = 2.71828 } }
-		set_variable = { ZZZ.value_high_log = { value = ZZZ.value_high log = 2.71828 } }
+	every_state = {
+		limit = { has_variable = sq_km }
 		
-		set_variable = { ZZZ.range_log = ZZZ.value_high_log }
-		subtract_from_variable = { ZZZ.range_log = ZZZ.value_low_log }
+		# Get this state's pop_dens_score on a global scale of 0.0-1.0
+		set_temp_variable = { pop_dens_score =  { 
+			value = pop_per_sq_km_logged
+			
+			subtract = PREV.lower_bound 
+			divide = PREV.range_global 
+			clamp = { min = 0.0 max = 1.0 }
+		} }
 		
-		#Get RGB values for each country -> maybe change to for scope loop on index
-		for_each_loop = {
-			array = ZZZ.pop_dens_ranked
-			value = v
-			index = i
-			break = break
-			
-			set_variable = { x =  { value = v log = 2.71828 } }
-			subtract_from_variable = { x = ZZZ.value_low_log }
-			divide_variable = { x = ZZZ.range_log }
+		#log = "[?pop_dens_score]"
 
-			if = { 
-				limit = { check_variable = { x > 1 } }
-				set_variable = { x = 1 }
-			}
-			else_if = { 
-				limit = { check_variable = { x < 0 } }
-				set_variable = { x = 0 }
-			}
-			
-			#Create a new variable in each state to use to interpolate the rgb colour to
-			#log = "[?ZZZ.pop_dens_indexes^i] - [?ZZZ.pop_dens_indexes^i.GetName]"
-			meta_effect = {
-				text = { 
-					set_variable = { [THIS_ID].pop_dens_prcnt = x } 
-				}
-				THIS_ID = "[?ZZZ.pop_dens_indexes^i]"
-			}
-		}
-	}	
-	
-#	for_each_scope_loop = {
-#		array = ZZZ.pop_dens_indexes
-#		
-#		if = { 
-#			limit = { check_variable = { pop_dens_prcnt < 0.5 } }
-#			
-#			set_variable = { pop_dens_r = pop_dens_prcnt }
-#			multiply_variable = { pop_dens_r = 2 }
-#			set_variable = { pop_dens_g = 1 }
-#			set_variable = { pop_dens_b = 0 }
-#		}
-#		else = {
-#			set_variable = { pop_dens_r = 1 }
-#			set_temp_variable = { t = pop_dens_prcnt }
-#			subtract_from_temp_variable = { t = 0.5 }
-#			multiply_temp_variable = { t = 2 }
-#			set_variable = { pop_dens_g = 1 }
-#			subtract_from_variable = { pop_dens_g = t }
-#			set_variable = { pop_dens_b = 0 }
-#		}
-#		
-#		clear_variable = pop_dens_prcnt
-#	}
-	
-	for_each_scope_loop = {
-		array = ZZZ.pop_dens_indexes
+		set_variable = { pop_dens_r = 0 } 
+		set_variable = { pop_dens_g = 0 } 
+		set_variable = { pop_dens_b = 0 } 
 		
 		if = { 
 			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.5 compare = less_than_or_equals } 
-				check_variable = { var = pop_dens_prcnt value = 0.1 compare = greater_than } 
+				check_variable = { var = pop_dens_score value = 0.5 compare = less_than_or_equals } 
+				check_variable = { var = pop_dens_score value = 0.1 compare = greater_than } 
 			}
 			
-			set_variable = { pop_dens_r = pop_dens_prcnt }
+			set_variable = { pop_dens_r = pop_dens_score }
 			multiply_variable = { pop_dens_r = 2 }
 			set_variable = { pop_dens_g = 1 }
 			set_variable = { pop_dens_b = 0 }
 		}
 		else_if = {
 			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.5 compare = greater_than } 
-				check_variable = { var = pop_dens_prcnt value = 0.9 compare = less_than } 
+				check_variable = { var = pop_dens_score value = 0.5 compare = greater_than } 
+				check_variable = { var = pop_dens_score value = 0.9 compare = less_than } 
 			}
 			
 			set_variable = { pop_dens_r = 1 }
-			set_temp_variable = { t = pop_dens_prcnt }
+			set_temp_variable = { t = pop_dens_score }
 			subtract_from_temp_variable = { t = 0.5 }
 			multiply_temp_variable = { t = 2 }
 			set_variable = { pop_dens_g = 1 }
@@ -222,298 +92,29 @@ TDA_update_every_state_population_density = {
 		}
 		else_if = {
 			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.1 compare = less_than_or_equals } 
+				check_variable = { var = pop_dens_score value = 0.1 compare = less_than_or_equals } 
 			}
 			
-			set_variable = { pop_dens_g = pop_dens_prcnt }
+			set_variable = { pop_dens_g = pop_dens_score }
 			multiply_variable = { pop_dens_g = 5 }
 			add_to_variable = { pop_dens_g = 0.5 }
 		}
 		else = {
 			set_variable = { pop_dens_r = 1 }
-			subtract_from_variable = { pop_dens_r = pop_dens_prcnt }
+			subtract_from_variable = { pop_dens_r = pop_dens_score }
 			multiply_variable = { pop_dens_r = 5 }
 			add_to_variable = { pop_dens_r = 0.5 }
 		}
 		
-		clear_variable = pop_dens_prcnt
-	}
-	
-	clear_variable = ZZZ.x
-	clear_variable = ZZZ.index_low
-	clear_variable = ZZZ.value_low
-	clear_variable = ZZZ.index_high
-	clear_variable = ZZZ.value_high
-	clear_variable = ZZZ.value_low_log
-	clear_variable = ZZZ.value_high_log
-	clear_variable = ZZZ.range_log
-	
-	clear_array = ZZZ.pop_dens_indexes
-	clear_array = ZZZ.pop_dens_ranked
-}
-
-TDA_update_every_country_population_density = {
-	clear_array = ZZZ.arr
-	clear_array = ZZZ.pop_dens_ranked
-	clear_array = ZZZ.pop_dens_indexes
-
-	every_country = {
-		set_variable = { pop_dens_r = 0 }
-		set_variable = { pop_dens_g = 0 }
-		set_variable = { pop_dens_b = 0 }
-
-
-		clear_variable = sq_km
-		clear_variable = total_pop
-		clear_variable = pop_per_sq_km
-
-		#Get the population per square km of every country
-		every_owned_state = {
-            if = {
-                limit = { check_variable = { var = sq_km value = 0 compare = greater_than } }
-
-                add_to_variable = { PREV.total_pop = THIS.state_population_k }
-                add_to_variable = { PREV.sq_km = THIS.sq_km }
-            }
-		}
-
-		if = {
-			limit = { has_variable = sq_km }
-
-			#Try to avoid integer overflows while being as accurate as possible
-			#Max population is ~13 billion before overflow
-
-			multiply_variable = { total_pop = 166.66666 }
-			set_variable = { pop_per_sq_km = total_pop }
-			divide_variable = { pop_per_sq_km = sq_km }
-			multiply_variable = { pop_per_sq_km = 6 }
-
-			add_to_array = { ZZZ.arr = pop_per_sq_km }
-			clear_variable = total_pop
-		}
+		clear_variable = pop_dens_score
+		clear_variable = pop_per_sq_km_logged
 	}
 
-	ZZZ = {
-		#Get the list of every pop density variable in order
-		set_variable = { low = 0 }
-		set_variable = { high = ZZZ.arr^num }
-		subtract_from_variable = { high = 1 }
-		quicksort = yes
 
-		#Create a second array of all the indexes in order of pop density, as well as renaming the original array
-		resize_array = {
-			array = ZZZ.pop_dens_ranked
-			value = 0
-			size = ZZZ.arr^num
-		}
-		resize_array = {
-			array = ZZZ.pop_dens_indexes
-			value = 0
-			size = ZZZ.arr^num
-		}
-
-		for_each_loop = {
-			array = ZZZ.arr
-			value = v
-			index = i
-			break = break
-
-			set_variable = { ZZZ.pop_dens_ranked^i = v }
-			#log= "[?v]"
-		}
-
-		clear_array = ZZZ.arr
-
-		clear_variable = high
-		clear_variable = low
-	}
-
-	every_country = {
-		if = {
-			limit = { check_variable = { var = THIS.sq_km value = 0 compare = greater_than } }
-
-			#Get a sq_km value for the owner
-
-			set_variable = { upper_bound = ZZZ.pop_dens_ranked^num }
-			subtract_from_variable = { upper_bound = 1 }
-			set_variable = { lower_bound = 0 }
-
-			while_loop_effect = {
-				limit = { always = yes }
-				break = break
-
-				set_variable = { middle = upper_bound }
-				subtract_from_variable = { middle = lower_bound }
-				divide_variable = { middle = 2 }
-				round_variable = middle
-				add_to_variable = { middle = lower_bound }
-
-				if = {
-					limit = { check_variable = { pop_per_sq_km = ZZZ.pop_dens_ranked^middle } }
-
-					meta_effect = {
-						text = { set_variable = { ZZZ.pop_dens_indexes^middle = [THIS_TAG] } }
-						THIS_TAG = "[THIS.GetTag]"
-					}
-					set_temp_variable = { break = 1 }
-				}
-				#This country has higher pop -> Look higher in array
-				else_if = {
-					limit = { check_variable = { pop_per_sq_km > ZZZ.pop_dens_ranked^middle } }
-
-					set_variable = { lower_bound = middle }
-					add_to_variable = { lower_bound = 1 }
-				}
-				#This state has lower pop -> Look lower in array
-				else= {
-					set_variable = { upper_bound = middle }
-					subtract_from_variable = { upper_bound = 1 }
-				}
-			}
-
-			clear_variable = upper_bound
-			clear_variable = middle
-			clear_variable = lower_bound
-		}
-	}
-	
-	for_each_loop = {
-		array = ZZZ.pop_dens_indexes
-		value = v
-		index = i
-		
-		#log = "Index: [?i], Value: [?v.GetTag]"
-	}
-
-    #Now have an array of country tags in order of pop dens
-	ZZZ = {
-		set_variable = { ZZZ.index_low = ZZZ.pop_dens_ranked^num }
-		subtract_from_variable = { ZZZ.index_low = 1 }
-		set_variable = { ZZZ.index_high = ZZZ.index_low }
-		multiply_variable = { ZZZ.index_low = @countries_lower_bound }
-		round_variable = ZZZ.index_low
-		set_variable = { ZZZ.value_low = ZZZ.pop_dens_ranked^index_low }
-
-		multiply_variable = { ZZZ.index_high = @countries_upper_bound }
-		round_variable = ZZZ.index_high
-		set_variable = { ZZZ.value_high = ZZZ.pop_dens_ranked^index_high }
-
-		set_variable = { ZZZ.value_low_log = { value = ZZZ.value_low log = 2.71828 } }
-		set_variable = { ZZZ.value_high_log = { value = ZZZ.value_high log = 2.71828 } }
-
-		set_variable = { ZZZ.range_log = ZZZ.value_high_log }
-		subtract_from_variable = { ZZZ.range_log = ZZZ.value_low_log }
-
-		#Get RGB values for each country
-		for_each_loop = {
-			array = ZZZ.pop_dens_ranked
-			value = v
-			index = i
-			break = break
-
-			set_variable = { x =  { value = v log = 2.71828 } }
-			subtract_from_variable = { x = ZZZ.value_low_log }
-			divide_variable = { x = ZZZ.range_log }
-
-			if = {
-				limit = { check_variable = { x > 1 } }
-				set_variable = { x = 1 }
-			}
-			else_if = {
-				limit = { check_variable = { x < 0 } }
-				set_variable = { x = 0 }
-			}
-
-			#Create a new variable in each state to use to interpolate the rgb colour to
-			meta_effect = {
-				text = {
-					set_variable = { [THIS_TAG].pop_dens_prcnt = x }
-				}
-				THIS_TAG = "[?ZZZ.pop_dens_indexes^i.GetTag]"
-			}
-		}
-	}
-
-#	for_each_scope_loop = {
-#		array = ZZZ.pop_dens_indexes
-#		
-#		if = { 
-#			limit = { check_variable = { pop_dens_prcnt < 0.5 } }
-#			
-#			set_variable = { pop_dens_r = pop_dens_prcnt }
-#			multiply_variable = { pop_dens_r = 2 }
-#			set_variable = { pop_dens_g = 1 }
-#			set_variable = { pop_dens_b = 0 }
-#		}
-#		else = {
-#			set_variable = { pop_dens_r = 1 }
-#			set_temp_variable = { t = pop_dens_prcnt }
-#			subtract_from_temp_variable = { t = 0.5 }
-#			multiply_temp_variable = { t = 2 }
-#			set_variable = { pop_dens_g = 1 }
-#			subtract_from_variable = { pop_dens_g = t }
-#			set_variable = { pop_dens_b = 0 }
-#		}
-#		
-#		clear_variable = pop_dens_prcnt
-#	}
-	
-	for_each_scope_loop = {
-		array = ZZZ.pop_dens_indexes
-		
-		if = { 
-			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.5 compare = less_than_or_equals } 
-				check_variable = { var = pop_dens_prcnt value = 0.1 compare = greater_than } 
-			}
-			
-			set_variable = { pop_dens_r = pop_dens_prcnt }
-			multiply_variable = { pop_dens_r = 2 }
-			set_variable = { pop_dens_g = 1 }
-			set_variable = { pop_dens_b = 0 }
-		}
-		else_if = {
-			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.5 compare = greater_than } 
-				check_variable = { var = pop_dens_prcnt value = 0.9 compare = less_than } 
-			}
-			
-			set_variable = { pop_dens_r = 1 }
-			set_temp_variable = { t = pop_dens_prcnt }
-			subtract_from_temp_variable = { t = 0.5 }
-			multiply_temp_variable = { t = 2 }
-			set_variable = { pop_dens_g = 1 }
-			subtract_from_variable = { pop_dens_g = t }
-			set_variable = { pop_dens_b = 0 }
-		}
-		else_if = {
-			limit = { 
-				check_variable = { var = pop_dens_prcnt value = 0.1 compare = less_than_or_equals } 
-			}
-			
-			set_variable = { pop_dens_g = pop_dens_prcnt }
-			multiply_variable = { pop_dens_g = 5 }
-			add_to_variable = { pop_dens_g = 0.5 }
-		}
-		else = {
-			set_variable = { pop_dens_r = 1 }
-			subtract_from_variable = { pop_dens_r = pop_dens_prcnt }
-			multiply_variable = { pop_dens_r = 5 }
-			add_to_variable = { pop_dens_r = 0.5 }
-		}
-		
-		clear_variable = pop_dens_prcnt
-	}
-
-	clear_variable = ZZZ.x
-	clear_variable = ZZZ.index_low
-	clear_variable = ZZZ.value_low
-	clear_variable = ZZZ.index_high
-	clear_variable = ZZZ.value_high
-	clear_variable = ZZZ.value_low_log
-	clear_variable = ZZZ.value_high_log
-	clear_variable = ZZZ.range_log
-
-	clear_array = ZZZ.pop_dens_indexes
-	clear_array = ZZZ.pop_dens_ranked
+	clear_variable = population_density_log_mean
+	clear_variable = population_density_states_count
+	clear_variable = std_deviation
+	clear_variable = lower_bound
+	clear_variable = upper_bound
+	clear_variable = range_global
 }

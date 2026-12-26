@@ -1,9 +1,30 @@
 {
 	"victory_point_names": [
 		{
-			"id": 9604,
-			"population": 100000,
-			"default_name": "Imperatorskaya Gavan",
+			"id": 2169,
+			"population": 301779,
+			"default_name": "Halifax",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1892,
+			"population": 22234,
+			"default_name": "Truro",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1459,
+			"population": 30528,
+			"default_name": "Sydney",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1597,
+			"population": 43649,
+			"default_name": "Charlottetown",
 			"comment": "",
 			"custom_names": []
 		}

@@ -1,8 +1,14 @@
 {
 	"state_names": [
 		{
-			"id": 1,
-			"default_name": "Corsica",
+			"id": 93,
+			"default_name": "Nova Scotia",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 102,
+			"default_name": "Prince Edward Island",
 			"comment": "",
 			"custom_names": []
 		}
