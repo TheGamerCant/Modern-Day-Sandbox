@@ -1,12 +1,10 @@
 {
     "game_directory": "D:/SteamLibrary/steamapps/common/Hearts of Iron IV",
-    
-    "generate_unitstacks": true,
+    "generate_buildings": true,
+    "generate_unitstacks": false,
     "unitstack_provinces": [],
     "preset_unitstacks": [],
-	
-	"generate_buildings": true,
+    "sort_buildings_file": false,
     "states": [],
-    "preset_buildings": [],
-	"sort_buildings_file": false
+    "preset_buildings": []
 }

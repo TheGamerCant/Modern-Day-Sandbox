@@ -1694,8 +1694,11 @@ void WriteBuildings(
 //    exactly for a little under half of these stacks and is otherwise a pixel or two out.
 //  - Types 9/10 (attacking/defending) sit 0.36 x the cell width either side of the centre.
 //  - Types 11-18 (sea only) are the moving stacks pushed out to 1.6x as far.
-//  - Type 21 is the centre nudged sideways onto the province, 22-29 copy 1-8, 30-37
-//    copy 11-18 and 38 copies 10.
+//  - Type 21 is the centre nudged sideways onto the province, 22-29 copy 1-8 and 30-37
+//    copy 11-18.
+//  - Type 38 (the victory point) is where the game puts type 10, except that this tool
+//    moves it into the province when that spot falls outside it, as it can in a bent
+//    or hollow province. This is the one deliberate departure from the game's output.
 //  - Heights are the heightmap sampled bilinearly (pixel centres at +0.5), x0.1f, never
 //    below sea level. Values are printed the way the game does: converted to fixed point
 //    with (int64)(v * 100000.0f) and then cut, not rounded, to two decimals.
@@ -2036,7 +2039,44 @@ void GenerateUnitstacks(
                 emit(static_cast<UnsignedInteger8>(30 + i), centreX + 1.6f * (moving[i].x - centreX), centreZ + 1.6f * (moving[i].z - centreZ), moving[i].rotation);
             }
         }
-        emit(38, defenderX, centreZ, -1.57079632679f);
+        // The victory point: the game's spot when that is inside the province, otherwise
+        // the nearest pixel of the province that sits clear of its border
+        Float32 victoryPointX = defenderX, victoryPointZ = centreZ;
+        {
+            const SignedInteger64 spotX = static_cast<SignedInteger64>(std::floor(defenderX));
+            const SizeT spotColumn = static_cast<SizeT>(((spotX % static_cast<SignedInteger64>(width)) + width) % width);
+            const SizeT spotRow = height - 1 - static_cast<SizeT>(cz);
+
+            if (pixelMap.provinceIdMap[spotRow * width + spotColumn] != p) {
+                // Insist on a few pixels of clearance where the province is deep enough
+                // to offer it, so the marker does not sit right on the edge
+                const UnsignedInteger16 clearance = std::max<UnsignedInteger16>(1,
+                    std::min<UnsignedInteger16>(3, provincesVector[p].interiorPixelDepth));
+
+                Boolean found = false;
+                SignedInteger64 bestDistance = 0;
+                UnsignedInteger32 bestPixel = 0;
+                for (const auto& pixel : provincesVector[p].pixelIndexes) {
+                    if (pixelMap.borderDistance[pixel] < clearance) { continue; }
+
+                    SignedInteger64 dx = std::abs(worldX(pixel) - spotX);
+                    if (dx > static_cast<SignedInteger64>(width / 2)) { dx = width - dx; }
+                    const SignedInteger64 dz = worldZ(pixel) - cz;
+                    const SignedInteger64 distance = dx * dx + dz * dz;
+
+                    // Ties go to the lower pixel index, so every run picks the same spot
+                    if (!found || distance < bestDistance || (distance == bestDistance && pixel < bestPixel)) {
+                        found = true; bestDistance = distance; bestPixel = pixel;
+                    }
+                }
+
+                if (found) {
+                    victoryPointX = static_cast<Float32>(worldX(bestPixel));
+                    victoryPointZ = static_cast<Float32>(worldZ(bestPixel));
+                }
+            }
+        }
+        emit(38, victoryPointX, victoryPointZ, -1.57079632679f);
     }
 
     const SizeT generatedCount = lines.size();
@@ -2156,6 +2196,9 @@ int main() {
         provinceColourToIndexMap
     );
 
+    // Get the province interiors (the victory point placement needs the border distances)
+    FindProvinceInteriors(provincesVector, pixelMap);
+
     if (generateUnitstacks) {
         GenerateUnitstacks(
             modDirectory / "map/unitstacks.txt",
@@ -2173,8 +2216,6 @@ int main() {
     // Update province coastal status
     UpdateCoastalStatuses(provincesVector, pixelMap);
 
-    // Get the province interiors
-    FindProvinceInteriors(provincesVector, pixelMap);
 
     // Load state files
     Vector<State> statesVector;
