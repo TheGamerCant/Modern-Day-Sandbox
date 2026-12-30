@@ -11,4 +11,6 @@ state={
 	provinces={
 		148 
 	}
+	impassable = yes
+	force_link_ownership_to = 56
 }

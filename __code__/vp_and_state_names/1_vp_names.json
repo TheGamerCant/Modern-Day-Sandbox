@@ -2,29 +2,253 @@
 	"victory_point_names": [
 		{
 			"id": 2169,
-			"population": 301779,
+			"population": 304979,
 			"default_name": "Halifax",
 			"comment": "",
 			"custom_names": []
 		},
 		{
 			"id": 1892,
-			"population": 22234,
+			"population": 22470,
 			"default_name": "Truro",
 			"comment": "",
 			"custom_names": []
 		},
 		{
 			"id": 1459,
-			"population": 30528,
+			"population": 30175,
 			"default_name": "Sydney",
 			"comment": "",
 			"custom_names": []
 		},
 		{
 			"id": 1597,
-			"population": 43649,
+			"population": 44112,
 			"default_name": "Charlottetown",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1583,
+			"population": 103926,
+			"default_name": "Moncton",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1793,
+			"population": 60459,
+			"default_name": "Saint John",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1670,
+			"population": 56663,
+			"default_name": "Fredericton",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1344,
+			"population": 172312,
+			"default_name": "St John's",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1923,
+			"population": 133673,
+			"default_name": "Sherbrooke",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1629,
+			"population": 681804,
+			"default_name": "Québec City",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1966,
+			"population": 3387653,
+			"default_name": "Montréal",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1768,
+			"population": 78716,
+			"default_name": "Saint-Jérôme",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1654,
+			"population": 119030,
+			"default_name": "Trois-Rivières",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1792,
+			"population": 65341,
+			"default_name": "Drummondville",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1356,
+			"population": 104589,
+			"default_name": "Saguenay",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1286,
+			"population": 35437,
+			"default_name": "Rimouski",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1727,
+			"population": 42850,
+			"default_name": "Joliette",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1964,
+			"population": 945592,
+			"default_name": "Ottawa",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1965,
+			"victory_points": 2,
+			"default_name": "Ottawa International Airport",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2927,
+			"population": 277970,
+			"default_name": "Windsor",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2682,
+			"population": 365715,
+			"default_name": "London",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2650,
+			"population": 672484,
+			"default_name": "Hamilton",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 16675,
+			"population": 73044,
+			"default_name": "Sarnia",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 16676,
+			"population": 446295,
+			"default_name": "Kitchener",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2462,
+			"population": 5144412,
+			"default_name": "Toronto",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2518,
+			"victory_points": 5,
+			"default_name": "Toronto Pearson International Airport",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2388,
+			"population": 290704,
+			"default_name": "Oshawa",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2177,
+			"population": 140383,
+			"default_name": "Barrie",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2651,
+			"population": 94269,
+			"default_name": "Brantford",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2271,
+			"population": 122457,
+			"default_name": "Guelph",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2160,
+			"population": 114928,
+			"default_name": "Kingston",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 2305,
+			"population": 79863,
+			"default_name": "Peterborough",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1595,
+			"population": 52405,
+			"default_name": "North Bay",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1544,
+			"population": 87950,
+			"default_name": "Greater Sudbury",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1582,
+			"population": 68143,
+			"default_name": "Sault Ste. Marie",
+			"comment": "",
+			"custom_names": []
+		},
+		{
+			"id": 1226,
+			"population": 95251,
+			"default_name": "Thunder Bay",
 			"comment": "",
 			"custom_names": []
 		}

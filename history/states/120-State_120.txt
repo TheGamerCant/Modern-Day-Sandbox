@@ -7,6 +7,13 @@ state={
 		owner = CAN
 		add_core_of = CAN
 		set_variable = { sq_km = 2834.12 }
+		
+		buildings = { air_base = 4 }
+	
+		###Victory Points Start###
+		victory_points = { 1964 10 }
+		victory_points = { 1965 2 }
+		###Victory Points End###
 	}
 	provinces={
 		1878 1906 1963 1964 1965 
