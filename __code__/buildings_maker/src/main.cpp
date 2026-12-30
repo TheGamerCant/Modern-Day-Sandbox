@@ -1696,9 +1696,10 @@ void WriteBuildings(
 //  - Types 11-18 (sea only) are the moving stacks pushed out to 1.6x as far.
 //  - Type 21 is the centre nudged sideways onto the province, 22-29 copy 1-8 and 30-37
 //    copy 11-18.
-//  - Type 38 (the victory point) is where the game puts type 10, except that this tool
-//    moves it into the province when that spot falls outside it, as it can in a bent
-//    or hollow province. This is the one deliberate departure from the game's output.
+//  - Type 38 (the victory point and its name) is NOT the game's: the game copies type
+//    10, which can land outside a bent province. This tool puts it in the middle of
+//    the province instead, always on one of its pixels. This is the one deliberate
+//    departure from the game's output.
 //  - Heights are the heightmap sampled bilinearly (pixel centres at +0.5), x0.1f, never
 //    below sea level. Values are printed the way the game does: converted to fixed point
 //    with (int64)(v * 100000.0f) and then cut, not rounded, to two decimals.
@@ -2039,41 +2040,49 @@ void GenerateUnitstacks(
                 emit(static_cast<UnsignedInteger8>(30 + i), centreX + 1.6f * (moving[i].x - centreX), centreZ + 1.6f * (moving[i].z - centreZ), moving[i].rotation);
             }
         }
-        // The victory point: the game's spot when that is inside the province, otherwise
-        // the nearest pixel of the province that sits clear of its border
-        Float32 victoryPointX = defenderX, victoryPointZ = centreZ;
+        // The victory point (and its name, which is drawn from it) goes in the middle of
+        // the province and always on it. The plain centre of mass can fall outside a bent
+        // or hollow province, and the deepest pixel can sit at one end of a long thin one,
+        // so take the pixels that are well inside (at least 60% as far from the border as
+        // the deepest one) and of those the one nearest the centre of mass
+        Float32 victoryPointX = centreX, victoryPointZ = centreZ;
         {
-            const SignedInteger64 spotX = static_cast<SignedInteger64>(std::floor(defenderX));
-            const SizeT spotColumn = static_cast<SizeT>(((spotX % static_cast<SignedInteger64>(width)) + width) % width);
-            const SizeT spotRow = height - 1 - static_cast<SizeT>(cz);
+            const auto& pixels = provincesVector[p].pixelIndexes;
+            const UnsignedInteger16 deepest = provincesVector[p].interiorPixelDepth;
+            const UnsignedInteger16 minimumDepth = std::max<UnsignedInteger16>(1,
+                static_cast<UnsignedInteger16>(std::ceil(static_cast<Float64>(deepest) * 0.6)));
 
-            if (pixelMap.provinceIdMap[spotRow * width + spotColumn] != p) {
-                // Insist on a few pixels of clearance where the province is deep enough
-                // to offer it, so the marker does not sit right on the edge
-                const UnsignedInteger16 clearance = std::max<UnsignedInteger16>(1,
-                    std::min<UnsignedInteger16>(3, provincesVector[p].interiorPixelDepth));
+            // Exact centre of mass, unwrapped across the map seam around the first pixel
+            const SignedInteger64 originX = worldX(pixels.front());
+            auto unwrapX = [&](SignedInteger64 x) -> SignedInteger64 {
+                if (x - originX > static_cast<SignedInteger64>(width / 2)) { x -= width; }
+                else if (originX - x > static_cast<SignedInteger64>(width / 2)) { x += width; }
+                return x;
+            };
+            Float64 meanX = 0, meanZ = 0;
+            for (const auto& pixel : pixels) { meanX += static_cast<Float64>(unwrapX(worldX(pixel))); meanZ += static_cast<Float64>(worldZ(pixel)); }
+            meanX /= static_cast<Float64>(pixels.size());
+            meanZ /= static_cast<Float64>(pixels.size());
 
-                Boolean found = false;
-                SignedInteger64 bestDistance = 0;
-                UnsignedInteger32 bestPixel = 0;
-                for (const auto& pixel : provincesVector[p].pixelIndexes) {
-                    if (pixelMap.borderDistance[pixel] < clearance) { continue; }
+            Boolean found = false;
+            Float64 bestDistance = 0;
+            UnsignedInteger32 bestPixel = 0;
+            for (const auto& pixel : pixels) {
+                if (pixelMap.borderDistance[pixel] < minimumDepth) { continue; }
 
-                    SignedInteger64 dx = std::abs(worldX(pixel) - spotX);
-                    if (dx > static_cast<SignedInteger64>(width / 2)) { dx = width - dx; }
-                    const SignedInteger64 dz = worldZ(pixel) - cz;
-                    const SignedInteger64 distance = dx * dx + dz * dz;
+                const Float64 dx = static_cast<Float64>(unwrapX(worldX(pixel))) - meanX;
+                const Float64 dz = static_cast<Float64>(worldZ(pixel)) - meanZ;
+                const Float64 distance = dx * dx + dz * dz;
 
-                    // Ties go to the lower pixel index, so every run picks the same spot
-                    if (!found || distance < bestDistance || (distance == bestDistance && pixel < bestPixel)) {
-                        found = true; bestDistance = distance; bestPixel = pixel;
-                    }
+                // Ties go to the lower pixel index, so every run picks the same spot
+                if (!found || distance < bestDistance || (distance == bestDistance && pixel < bestPixel)) {
+                    found = true; bestDistance = distance; bestPixel = pixel;
                 }
+            }
 
-                if (found) {
-                    victoryPointX = static_cast<Float32>(worldX(bestPixel));
-                    victoryPointZ = static_cast<Float32>(worldZ(bestPixel));
-                }
+            if (found) {
+                victoryPointX = static_cast<Float32>(worldX(bestPixel));
+                victoryPointZ = static_cast<Float32>(worldZ(bestPixel));
             }
         }
         emit(38, victoryPointX, victoryPointZ, -1.57079632679f);
